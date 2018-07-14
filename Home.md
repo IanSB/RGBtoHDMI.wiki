@@ -6,16 +6,26 @@ The RGBtoHDMI interface converts the "digital" RGB video signal from the BBC Mic
 
 [[images/IMG_1390.JPG]]
 
+## Purchasing
+
+RGBtoHDMI is currently at the prototype stage - just 10 have been hand-built and [https://stardot.org.uk/forums/viewtopic.php?p=208470#p208470](allocated to keen Stardot members)).
+
 ## Documentation
 
 [[User Guide]]
 
-## Purchasing
-
-RGBtoHDMI is currently at the prototype stage (10 have been built and allocated to stardot members).
-
 ## Support
 
 For support, please use the [Stardot Thread](https://stardot.org.uk/forums/viewtopic.php?f=3&t=14430])
+
+## Technical Challenge
+
+The main challenge with this project was successfully sampling Mode 7 on the Beeb.
+
+The difficulty here is that the pixel spacing is very uneven:
+
+[[images/IMG_0913.JPG]]
+ 
+This is because of the way the Beeb generates the 6MHz clock from 2, 4 and 8MHz clocks:
 
 
