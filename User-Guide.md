@@ -15,15 +15,21 @@ Note: It should be possible to use the Pi Zero W, but this is currently untested
 
 Note: The Pi 1, 2 and 3 models will not work.
 
+# Adding the reset header (optional)
+
+If you want the reset button on the right of the hat to work, you will need to populate the 2-pin reset header on the Pi. One of these is supplied with the RGBtoHDMI hat.
+
 # Download the software
 
 * Start with a blank Micro SD Card (it should be FAT32 formatted)
 * Download the latest release zip file from [here](https://github.com/hoglet67/RGBtoHDMI/releases)
 * Unzip this to the SD Card (so all the files are in the root directory of the SD Card)
 
-# Configure the software to match your monitor resolution
+# Configure the software
 
-* On the SD Card, edit config.txt and make sure the section that matches your monitor resolution is uncommented:
+## Monitor resolution
+
+* On the SD Card, edit **config.txt** and make sure the section that matches your monitor resolution is uncommented:
 ```
 # 720x576p @ 50Hz
 #hdmi_group=1
@@ -55,9 +61,18 @@ framebuffer_aspect=-1
 ```
 If you need a different resolution, let me know and I'll add it. 
 
-# Adding the reset header (optional)
+## Electron
 
-If you want the reset button on the right of the hat to work, you will need to populate the 2-pin reset header on the Pi. One of these is supplied with the RGBtoHDMI hat.
+Electron users need to also edit **cmdline.txt** on the SD Card.
+
+Specifically:
+- If you are using an Electron, set elk=1
+- If the Electron is Issue 2 or 4 (i.e. with low video levels), also set mux=1
+```
+# Important: All the properties must be on a single line!
+
+sampling06=0 sampling7=0,6,6,6,6,6,6,0 info=1 palette=0 scanlines=0 mux=1 elk=1 debug=0
+```
 
 # Connecting everything together
 
