@@ -163,6 +163,18 @@ TODO: Write this section
 
 # Known Issues
 
+## Mode 7 on some Model B has twittering pixels
+
+Some Model B's have a truly dreadful 6MHz clock, such that sampling certain pixels reliably is impossible. The can be improved greatly by reducing the value of C48 from 270pF to 100pF. See [this Stardot post](https://stardot.org.uk/forums/viewtopic.php?p=208126#p208126) for more details.
+
+## HDMI Vsync not genlocked to the Beeb
+
+RGBtoHDMI's HDMI VSync is not currently "genlocked" to the Beeb's Vsync. This means occasionally (approx every 30s) a frame will need to be dropped or replicated. This can cause a small stutter in games that smoothly scroll.
+
+Tricky's RallyX is a good test for this.
+
+If you find this bothersome, you can create a custom hdmi_timings that will more closely match the timing of your specific Beeb. See [this Stardot post](https://stardot.org.uk/forums/viewtopic.php?p=208834#p208834) for more details.
+
 # Troubleshooting
 
 My Pi 1, Pi 2, Pi 3 doesn't work
