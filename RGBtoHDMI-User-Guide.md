@@ -1,21 +1,23 @@
 # Overview
 
-The RGBtoHDMI interface converts the "digital" RGB video signal from the BBC Micro or Electron to HDMI compatible with most modern TV/Monitors. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample each of the Beeb's video modes to give a pixel-perfect rendition.
+The RGBtoHDMI interface converts the RGB video from the BBC Micro or Electron to HDMI video compatible with most modern TV/Monitors. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample each of the Beeb's video modes to give a pixel-perfect rendition.
 
-# Components Needed
+# Parts Needed
 
-* A Raspberry Pi Zero (or Zero W, see note below) with the GPIO Headers fitted
+* An RGBtoHDMI hat (first 10 were made by hoglet)
+* A 6-pin DIN to 6-pin Molex KK cable (supplied with the hat)
+* 2x 11mm M2.5 spacered and 4x short M2.5 machine screws (supplied with the hat)
+* A 2-pin 0.1" header (for the reset pins on the Pi) 
+* A Raspberry Pi Zero (or Zero W, see note below) with the GPIO headers fitted
 * A Micro SDHC Card (any size)
-* A RGBtoHDMI hat
-* A 6-pin DIN to 6-pin Molex KK cable (can be supplied with the Hat)
 * A mini-HDMI to HDMI cable (or DVI if that is what your Monitor needs)
 * (Optional) A USB/3.3V Serial cable for debugging
 
-(I've done a small amount of testing of the Pi Zero W and it does seem to work)
+Note: I've done a small amount of testing of the Pi Zero W and it does seem to work.
 
 Note: The Pi 1, 2 and 3 models will not work.
 
-# Adding the reset header (optional)
+# Adding the reset header
 
 If you want the reset button on the right of the hat to work, you will need to populate the 2-pin reset header on the Pi. One of these is supplied with the RGBtoHDMI hat.
 
@@ -29,13 +31,10 @@ If you want the reset button on the right of the hat to work, you will need to p
 
 ## Monitor resolution
 
-* On the SD Card, edit **config.txt** and make sure the section that matches your monitor resolution is uncommented.
+On the SD Card, edit **config.txt** and make sure the section that matches your monitor resolution is uncommented, and the remaining ones are commented.
 
 The default if 1920x1080:
 ```
-# Uncomment the section that matches your monitor resolution
-# (and make sure the remaining ones are commented)
-
 ## 1920x1080 @ 50Hz
 ##
 ## Scale by 1:2 - 672x540 => 1344x1080
@@ -53,15 +52,14 @@ If you need any additional resolutions, let me know and I'll add them.
 
 ## Electron
 
-Electron users need to also edit **cmdline.txt** on the SD Card.
-
-Specifically:
+Electron users need to also edit **cmdline.txt** on the SD Card. Specifically:
 - If you are using an Electron, set elk=1
 - If the Electron is Issue 2 or 4 (i.e. with low video levels), also set mux=1
-```
-# Important: All the properties must be on a single line!
 
-sampling06=0 sampling7=0,6,6,6,6,6,6,0 info=1 palette=0 scanlines=0 mux=1 elk=1 debug=0
+```
+# Important: All the properties must be on a single line, and no blank lines!
+#
+sampling06=3 sampling7=0,2,2,2,2,2,2,0 info=1 palette=0 scanlines=0 mux=1 elk=1 debug=0
 ```
 
 # Connecting everything together
