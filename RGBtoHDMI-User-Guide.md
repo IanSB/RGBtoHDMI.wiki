@@ -4,14 +4,14 @@ The RGBtoHDMI interface converts the RGB video from the BBC Micro or Electron to
 
 # Parts Needed
 
-* An RGBtoHDMI hat (first 10 were made by hoglet)
-* A 6-pin DIN to 6-pin Molex KK cable (supplied with the hat)
-* 2x 11mm M2.5 spacered and 4x short M2.5 machine screws (supplied with the hat)
-* A 2-pin 0.1" header (for the reset pins on the Pi) 
-* A Raspberry Pi Zero (or Zero W, see note below) with the GPIO headers fitted
-* A Micro SDHC Card (any size)
-* A mini-HDMI to HDMI cable (or DVI if that is what your Monitor needs)
-* (Optional) A USB/3.3V Serial cable for debugging
+* An RGBtoHDMI hat (first 10 were made by hoglet), including:
+   * A 6-pin DIN to 6-pin Molex KK cable (supplied with the hat)
+   * 2x 11mm M2.5 spacered and 4x short M2.5 machine screws (supplied with the hat)
+   * A 2-pin 0.1" header for the reset pins on the Pi (supplied with the hat)
+* A Raspberry Pi Zero (or Zero W, see note below) with the GPIO headers fitted [(PiHut)](https://thepihut.com/collections/raspberry-pi/products/raspberry-pi-zero-wh-with-pre-soldered-header)
+* A Micro SDHC Card (2GB or larger) [(PiHut)](https://thepihut.com/products/blank-micro-sd-cards)
+* A mini-HDMI to HDMI cable (or DVI if that is what your Monitor needs) [(PiHut)](https://thepihut.com/products/adafruit-mini-hdmi-to-hdmi-cable-5-feet)
+* (Optional) A USB/3.3V Serial cable for debugging [(PiHut)](https://thepihut.com/products/adafruit-usb-to-ttl-serial-cable)
 
 Note: I've done a small amount of testing of the Pi Zero W and it does seem to work.
 
@@ -21,11 +21,15 @@ Note: The Pi 1, 2 and 3 models will not work.
 
 If you want the reset button on the right of the hat to work, you will need to populate the 2-pin reset header on the Pi. One of these is supplied with the RGBtoHDMI hat.
 
+TODO: Add Photo
+
 # Download the software
 
 * Start with a blank Micro SD Card (it should be FAT32 formatted)
 * Download the latest release zip file from [here](https://github.com/hoglet67/RGBtoHDMI/releases)
 * Unzip this to the SD Card (so all the files are in the root directory of the SD Card)
+
+TODO: Push initial release
 
 # Configure the software
 
@@ -53,8 +57,8 @@ If you need any additional resolutions, let me know and I'll add them.
 ## Electron
 
 Electron users need to also edit **cmdline.txt** on the SD Card. Specifically:
-- If you are using an Electron, set elk=1
-- If the Electron is Issue 2 or 4 (i.e. with low video levels), also set mux=1
+* If you are using an Electron, set elk=1
+* If the Electron is Issue 2 or 4 (i.e. with low video levels), also set mux=1
 
 ```
 # Important: All the properties must be on a single line, and no blank lines!
@@ -67,7 +71,7 @@ sampling06=3 sampling7=0,2,2,2,2,2,2,0 info=1 palette=0 scanlines=0 mux=1 elk=1 
 * Plug the RGBtoHDMI hat into the Pi, making sure the connectors are aligned
 * Fit the two PCB spacers to the long edge of the Pi away from the connector with the 4x M2.5 machine screws. This is important as it stops the board flexing when the buttons are pressed.
 * Plug the Micro SD Card into the Pi
-* Connect 6-Pin DIN cable between the  Beeb's RGB socket and the RGBtoHDMI hat. The connector is polarised, and the red wire should be nearest the push switches.
+* Connect 6-Pin DIN cable between the Beeb's RGB socket and the RGBtoHDMI hat. The connector is polarised and the red wire should be nearest the push switches.
 * Connect the the Mini HDMI cable between the Pi and the Monitor
 
 # Powering On
@@ -84,12 +88,12 @@ RGBtoHDMI has a simple user interface that supports the following:
 * Manual calibration
 * Automatic calibration
 
-The three buttons support navigation through a simple menu system as follows:
+The three buttons support navigation through a simple menu system.
 
 When there is no menu active the buttons have the following functions:
-- left button: bring up the "Feature Selection" menu
-- middle button: bring up the "Manual Calibration" menu
-- right button: run the Automatic Calibration
+* left button: bring up the "Feature Selection" menu
+* middle button: bring up the "Manual Calibration" menu
+* right button: run the Automatic Calibration
 
 The menu structure is as follows:
 
@@ -115,6 +119,9 @@ The menu structure is as follows:
    * Input Mux
       * (Off)
       * (On)
+   * Elk
+      * (Off)
+      * (On)
    * Debug
       * (Off)
       * (On)
@@ -135,12 +142,48 @@ The menu structure is as follows:
 * Automatic Calibration (run with right button)
 
 When one of the menus is active, the buttons change to:
-- left button: exit from menu
-- middle button: move to next menu item
-- right button: change the value of the current menu item (i.e. cycle through the bracketed values above)
+* left button: exit from menu
+* middle button: move to next menu item
+* right button: change the value of the current menu item (i.e. cycle through the bracketed values above)
 
 None of the settings are persistent (see below), so don't worry about messing something up.
 
 In addition, there are two green status LEDs:
-- the left LED indicates the OSD (on screen display) is active
-- the right LED indicates Mode 7 has been detected, off in Modes 0..6
+* the left LED indicates the OSD (on screen display) is active
+* the right LED indicates Mode 7 has been detected, off in Modes 0..6
+
+# Calibration
+
+TODO: Write this section
+- What is calibration? Different models have different timings
+- Mode 0..6 vs Mode 7 need separate calibration
+- Running a Automatic Calibration
+- Viewing the results in the Calibration Summary and Details info pages
+- Updating cmdline.txt with your calibration
+
+# Known Issues
+
+# Troubleshooting
+
+My Pi 1, Pi 2, Pi 3 doesn't work
+   * that is expected, you need a Pi Zero or Pi Zero W
+
+The Reset button doesn't work
+   * Did you install the reset header on the Pi?
+
+No image on the TV/Monitor:
+   * Check the SD Card is plugged in fully
+   * If pressing the right button (Auto Calibrate) causes the left LED to light for about 10 secs the Pi is running
+   * Check the config.txt monitor resolution setting are appropriate for your monitor
+
+The image is wrong aspect ratio
+   * Check your TV/Monitor Aspect Ratio setting (on LG TVs, the JustScan setting is best)
+   * Check the config.txt monitor resolution setting are appropriate for your monitor
+
+The image is jittering up and down
+   * Check the elk setting in cmdline.txt is set to 0 for a Beeb/Master and 1 for an Elk
+
+After Auto Calibration there are still flickering pixels
+   * If this is in Mode 7 on a Model B, then try reducing C48 on the Beeb board to 100pF
+   * otherwise seek advise from Hoglet
+
