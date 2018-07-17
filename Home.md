@@ -12,7 +12,7 @@ RGBtoHDMI is currently at the prototype stage - just 10 have been hand-built and
 
 ## Documentation
 
-[[User Guide]]
+[[RGBtoHDMI User Guide]]
 
 ## Support
 
