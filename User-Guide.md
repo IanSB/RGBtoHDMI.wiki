@@ -4,14 +4,14 @@ The RGBtoHDMI interface converts the "digital" RGB video signal from the BBC Mic
 
 # Components Needed
 
-* A Raspberry Pi Zero with the GPIO Headers fitted
+* A Raspberry Pi Zero (or Zero W, see note below) with the GPIO Headers fitted
 * A Micro SDHC Card (any size)
 * A RGBtoHDMI hat
 * A 6-pin DIN to 6-pin Molex KK cable (can be supplied with the Hat)
 * A mini-HDMI to HDMI cable (or DVI if that is what your Monitor needs)
 * (Optional) A USB/3.3V Serial cable for debugging
 
-Note: It should be possible to use the Pi Zero W, but this is currently untested.
+(I've done a small amount of testing of the Pi Zero W and it does seem to work)
 
 Note: The Pi 1, 2 and 3 models will not work.
 
@@ -29,37 +29,27 @@ If you want the reset button on the right of the hat to work, you will need to p
 
 ## Monitor resolution
 
-* On the SD Card, edit **config.txt** and make sure the section that matches your monitor resolution is uncommented:
-```
-# 720x576p @ 50Hz
-#hdmi_group=1
-#hdmi_mode=17
-#overscan_top=-14
-#overscan_bottom=-14
-#overscan_left=-8
-#overscan_right=-8
-#framebuffer_aspect=-1
+* On the SD Card, edit **config.txt** and make sure the section that matches your monitor resolution is uncommented.
 
-# 1920x1080p @ 50Hz
+The default if 1920x1080:
+```
+# Uncomment the section that matches your monitor resolution
+# (and make sure the remaining ones are commented)
+
+## 1920x1080 @ 50Hz
+##
+## Scale by 1:2 - 672x540 => 1344x1080
+##   l/r overscan = (1920-1344)/2  = 288
+##   t/b overscan = (1080-1080)/2  =   0
+##
 hdmi_group=1
 hdmi_mode=31
-overscan_top=-48
-overscan_bottom=-48
-overscan_left=240
-overscan_right=240
-framebuffer_aspect=-1
-
-# 1600x1200 @ 50Hz
-#hdmi_group=2
-#hdmi_mode=87
-#hdmi_cvt=1600 1200 50 1 0 0 0
-#overscan_top=12
-#overscan_bottom=12
-#overscan_left=80
-#overscan_right=80
-#framebuffer_aspect=-1
+overscan_left=288
+overscan_right=288
+overscan_top=0
+overscan_bottom=0
 ```
-If you need a different resolution, let me know and I'll add it. 
+If you need any additional resolutions, let me know and I'll add them. 
 
 ## Electron
 
