@@ -1,8 +1,22 @@
+# Contents
+
+* [Overview](#overview)
+* [Parts needed](#parts-needed)
+* [Adding the reset header](#adding-the-reset-header)
+* [Downloading the software](#downloading-the-software)
+* [Configuring the software](#configuring-the-software)
+* [Connecting everything together](#connecting-everything-together)
+* [Powering on](#powering-on)
+* [User interface](#vser-interface)
+* [Calibration](#calibration)
+* [Known issues](#known-issues)
+* [Troubleshooting](#troubleshooting)
+
 # Overview
 
 The RGBtoHDMI interface converts the RGB video from the BBC Micro or Electron to HDMI video compatible with most modern TV/Monitors. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample each of the Beeb's video modes to give a pixel-perfect rendition.
 
-# Parts Needed
+# Parts needed
 
 * An RGBtoHDMI hat (first 10 were made by hoglet), including:
    * A 6-pin DIN to 6-pin Molex KK cable (supplied with the hat)
@@ -23,7 +37,7 @@ If you want the reset button on the right of the hat to work, you will need to p
 
 TODO: Add Photo
 
-# Download the software
+# Downloading the software
 
 * Start with a blank Micro SD Card (it should be FAT32 formatted)
 * Download the latest release zip file from [here](https://github.com/hoglet67/RGBtoHDMI/releases)
@@ -31,7 +45,7 @@ TODO: Add Photo
 
 TODO: Push initial release
 
-# Configure the software
+# Configuring the software
 
 ## Monitor resolution
 
@@ -74,14 +88,14 @@ sampling06=3 sampling7=0,2,2,2,2,2,2,0 info=1 palette=0 scanlines=0 mux=1 elk=1 
 * Connect 6-Pin DIN cable between the Beeb's RGB socket and the RGBtoHDMI hat. The connector is polarised and the red wire should be nearest the push switches.
 * Connect the the Mini HDMI cable between the Pi and the Monitor
 
-# Powering On
+# Powering on
 
 * Switch on the Monitor first and select the HDMI input
 * Switch on the Beeb
 * After about two seconds you should see the "BBC Computer" startup message (possibly slightly fuzzy)
 * Press the right most of the three buttons (SW3) to run the Auto Calibration
 
-# User Interface
+# User interface
 
 RGBtoHDMI has a simple user interface that supports the following:
 * Selection of various features (more below)
@@ -161,7 +175,7 @@ TODO: Write this section
 - Viewing the results in the Calibration Summary and Details info pages
 - Updating cmdline.txt with your calibration
 
-# Known Issues
+# Known issues
 
 ## Mode 7 on some Model B has twittering pixels
 
