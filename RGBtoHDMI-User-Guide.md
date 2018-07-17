@@ -7,7 +7,7 @@
 * [Configuring the software](#configuring-the-software)
 * [Connecting everything together](#connecting-everything-together)
 * [Powering on](#powering-on)
-* [User interface](#vser-interface)
+* [User interface](#user-interface)
 * [Calibration](#calibration)
 * [Known issues](#known-issues)
 * [Troubleshooting](#troubleshooting)
