@@ -87,7 +87,7 @@ The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGB
 # Connecting everything together
 
 * Plug the RGBtoHDMI hat into the Pi, making sure the connectors are aligned
-* Fit the two PCB spacers to the long edge of the Pi away from the connector with the 4x M2.5 machine screws. This is important as it stops the board flexing when the buttons are pressed.
+* Fit the two PCB spacers to the long edge of the Pi away from the connector with the 4x M2.5 machine screws. This is important as it stops the board flexing when the buttons are pressed. If you don't do this, you risk damaging the connector.
 * Plug the Micro SD Card into the Pi
 * Connect 6-Pin DIN cable between the Beeb's RGB socket and the RGBtoHDMI hat. The connector is polarised and the red wire should be nearest the push switches.
 * Connect the the Mini HDMI cable between the Pi and the Monitor
