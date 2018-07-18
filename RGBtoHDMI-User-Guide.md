@@ -9,6 +9,7 @@
 * [Powering on](#powering-on)
 * [User interface](#user-interface)
 * [Calibration](#calibration)
+* [Test programs](#test-programs)
 * [Known issues](#known-issues)
 * [Troubleshooting](#troubleshooting)
 
@@ -232,6 +233,19 @@ Here's an example that shows both formats being used:
 sampling06=3 sampling7=0,2,3,1,2,2,2,0 info=1 palette=0 scanlines=0 mux=0 elk=0 debug=0
 ```
 See the comments in cmdline.txt for further details.
+
+# Test programs
+
+A Beeb .ssd with a few test programs is available here:
+https://github.com/hoglet67/RGBtoHDMI/releases
+
+Here's a quick summary of those programs:
+* ASPTEST - Aspect Ratio Test, Modes 0..6, also varies sync pulse width
+* COLBARS - Colour bars (useful for testing the palette feature)
+* M0TEST - Mode 0 test screen, to check monitor isn't rescaling
+* M7TEST - Mode 7 test screen, text in various colours (use white to calibrate)
+* M7TEST1/2/3/4 - additional Mode 7 tests with "tricky" characters
+* MASTCFG - restores the default configuration of a Master
 
 # Known issues
 
