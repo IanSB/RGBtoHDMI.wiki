@@ -16,6 +16,8 @@
 
 The RGBtoHDMI interface converts the RGB video from the BBC Micro or Electron to HDMI video compatible with most modern TV/Monitors. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample each of the Beeb's video modes to give a pixel-perfect rendition.
 
+[[images/IMG_1390.JPG]]
+
 # Parts needed
 
 * An RGBtoHDMI hat (first 10 were made by hoglet), including:
