@@ -185,25 +185,53 @@ In addition, there are two green status LEDs:
 
 # Calibration
 
-Calibration is a process that allows RGBtoHDMI to optimize the precise pixel sampling points, resulting in as stable as possible image. It's needed because of slight variations in video timing between different machines. The CPLD on the RGBtoHDMI is able to adjust the pixel sampling point at the resolution of ~10ns.
+Calibration is a process that allows RGBtoHDMI to optimise the precise pixel sampling offsets, resulting in as stable as possible an image. It is needed because of slight variations in timing between different machines.
 
-RGBtoHDMI hold two separate calibrations: one for Mode 7, the other for Modes 0..7. When ever a mode change is detected, the CPLD is reloaded with the calibration appropriate for the mode.
+The CPLD on RGBtoHDMI adjusts the pixel sampling offsets in units of 96MHz clocks (i.e. 10.4ns). Consequently, in a Mode 7 pixel (12MHz pixel clock) there are 8 possible sampling offsets, and in a Mode 0 pixel (16MHz pixel clock) there are 6 possible sample points. During calibration, the best value of these offsets is determined.
 
-When the system is initially powered up, the initial calibrations are loaded from cmdline.txt.
+RGBtoHDMI holds two separate calibrations: one for Mode 7, the other for Modes 0..7. Whenever a mode change is detected, the CPLD is reloaded with the calibration appropriate for the mode.
+
+When the system is initially powered up, the initial calibrations are loaded from cmdline.txt in the SD Card.
 
 The steps involved in performing a calibration are:
 * Select the screen mode on the Beeb: use either Mode 0 or Mode 7
 * Bring up some static text / graphics (*HELP is usually sufficient)
 * Press the Auto Calibrate button (the right button)
-* Calibration is automatic, and takes just a few seconds
+* Calibration takes just a few seconds
 
 If you want to view the results of the calibration, navigate to the following pages:
 
 * Feature menu / Info / Calibration Summary
 
+This page shows you the results of the calibration for the current screen mode.
+
+[[images/IMG_1420.JPG]]
+
 * Feature menu / Info / Calibration Details
 
-Updating cmdline.txt with your calibration
+The page shows you the number of errors that occurred at each of the sampling offsets tested.
+
+[[images/IMG_1421.JPG]]
+
+You can see there are a plateau where error-free sampling occurs. The calibration should have picked a value in the middle of this plateau.
+
+You can avoid having to perform a calibration every time the system powers up by copying the calibration results from the Calibration Summary screen into the cmdline.txt file.
+
+There are two properties in that file that relate to calibration:
+* sampling06: this holds the calibration results for Modes 0..6
+* sampling7: this holds the calibration results for Mode 7
+
+The calibration values should be in one of two formats:
+* if all six offsets are the same, then a single number will suffice
+* if some of the offsets are different, then the full calibration (eight numbers) needs to be entered.
+
+Here's an example that shows both formats being used:
+```
+# Important: All the properties must be on a single line, and no blank lines!
+#
+sampling06=3 sampling7=0,2,3,1,2,2,2,0 info=1 palette=0 scanlines=0 mux=0 elk=0 debug=0
+```
+See the comments in cmdline.txt for further details.
 
 # Known issues
 
