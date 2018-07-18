@@ -33,9 +33,9 @@ Note: The Pi 1, 2 and 3 models will not work.
 
 # Adding the reset header
 
-If you want the reset button on the right of the hat to work, you will need to populate the 2-pin reset header on the Pi. One of these is supplied with the RGBtoHDMI hat.
+If you want the reset button on the right of the hat to work, you will need to populate the 2-pin reset header on the Pi. A suitable header is supplied with the RGBtoHDMI hat. The header on the Pi is marked "run" as can be seen below:
 
-TODO: Add Photo
+[[images/IMG_1419.JPG]]
 
 # Downloading the software
 
@@ -87,16 +87,25 @@ The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGB
 # Connecting everything together
 
 * Plug the RGBtoHDMI hat into the Pi, making sure the connectors are aligned
-* Fit the two PCB spacers to the long edge of the Pi away from the connector with the 4x M2.5 machine screws. This is important as it stops the board flexing when the buttons are pressed. If you don't do this, you risk damaging the connector.
+
+* Fit the two PCB spacers to the long edge of the Pi away from the connector with the 4x M2.5 machine screws. This is important as it stops the board flexing when the buttons are pressed. If you don't do this, you risk damaging the connector:
+
+[[images/IMG_1417.JPG]]
+
 * Plug the Micro SD Card into the Pi
+
 * Connect 6-Pin DIN cable between the Beeb's RGB socket and the RGBtoHDMI hat. The connector is polarised and the red wire should be nearest the push switches.
+
 * Connect the the Mini HDMI cable between the Pi and the Monitor
 
 # Powering on
 
 * Switch on the Monitor first and select the HDMI input
+
 * Switch on the Beeb
+
 * After about two seconds you should see the "BBC Computer" startup message (possibly slightly fuzzy)
+
 * Press the right most of the three buttons (SW3) to run the Auto Calibration
 
 # User interface
