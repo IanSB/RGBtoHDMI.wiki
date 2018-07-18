@@ -263,6 +263,9 @@ If you find this bothersome, you can create a custom hdmi_timings that will more
 
 # Troubleshooting
 
+I have VideoNuLA installed and this doesn't work well
+   * RGBtoHDMI is not compatible with VideoNuLA, and probably never will be. It needs a "digital" RGB signal.
+
 My Pi 1, Pi 2, Pi 3 doesn't work
    * that is expected, you need a Pi Zero or Pi Zero W
 
