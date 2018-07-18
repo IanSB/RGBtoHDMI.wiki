@@ -88,6 +88,8 @@ The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGB
 
 # Connecting everything together
 
+* :warning: The Pi is powered from the Beeb via the RGB Cable. Do not ever power the Pi from a separate power supply :warning: 
+
 * Plug the RGBtoHDMI hat into the Pi, making sure the connectors are aligned
 
 * Fit the two PCB spacers to the long edge of the Pi away from the connector with the 4x M2.5 machine screws. This is important as it stops the board flexing when the buttons are pressed. If you don't do this, you risk damaging the connector:
@@ -101,6 +103,8 @@ The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGB
 * Connect the the Mini HDMI cable between the Pi and the Monitor
 
 # Powering on
+
+* :warning: The Pi is powered from the Beeb via the RGB Cable. Do not ever power the Pi from a separate power supply :warning: 
 
 * Switch on the Monitor first and select the HDMI input
 
