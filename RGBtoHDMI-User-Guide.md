@@ -45,8 +45,6 @@ If you want the reset button on the right of the hat to work, you will need to p
 * Download the latest release zip file from [here](https://github.com/hoglet67/RGBtoHDMI/releases)
 * Unzip this to the SD Card (so all the files are in the root directory of the SD Card)
 
-TODO: Push initial release
-
 # Configuring the software
 
 ## Monitor resolution
@@ -187,12 +185,25 @@ In addition, there are two green status LEDs:
 
 # Calibration
 
-TODO: Write this section
-- What is calibration? Different models have different timings
-- Mode 0..6 vs Mode 7 need separate calibration
-- Running a Automatic Calibration
-- Viewing the results in the Calibration Summary and Details info pages
-- Updating cmdline.txt with your calibration
+Calibration is a process that allows RGBtoHDMI to optimize the precise pixel sampling points, resulting in as stable as possible image. It's needed because of slight variations in video timing between different machines. The CPLD on the RGBtoHDMI is able to adjust the pixel sampling point at the resolution of ~10ns.
+
+RGBtoHDMI hold two separate calibrations: one for Mode 7, the other for Modes 0..7. When ever a mode change is detected, the CPLD is reloaded with the calibration appropriate for the mode.
+
+When the system is initially powered up, the initial calibrations are loaded from cmdline.txt.
+
+The steps involved in performing a calibration are:
+* Select the screen mode on the Beeb: use either Mode 0 or Mode 7
+* Bring up some static text / graphics (*HELP is usually sufficient)
+* Press the Auto Calibrate button (the right button)
+* Calibration is automatic, and takes just a few seconds
+
+If you want to view the results of the calibration, navigate to the following pages:
+
+* Feature menu / Info / Calibration Summary
+
+* Feature menu / Info / Calibration Details
+
+Updating cmdline.txt with your calibration
 
 # Known issues
 
