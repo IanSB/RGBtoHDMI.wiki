@@ -8,7 +8,7 @@ The RGBtoHDMI interface converts the "digital" RGB video signal from the BBC Mic
 
 ## Purchasing
 
-RGBtoHDMI is currently at the prototype stage - just 10 have been hand-built and [https://stardot.org.uk/forums/viewtopic.php?p=208470#p208470](allocated to keen Stardot members).
+RGBtoHDMI is currently at the prototype stage - just 10 have been hand-built and [allocated to keen Stardot members](https://stardot.org.uk/forums/viewtopic.php?p=208470#p208470).
 
 ## Software
 
