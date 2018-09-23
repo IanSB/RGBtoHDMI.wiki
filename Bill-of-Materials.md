@@ -62,9 +62,9 @@ The price for 10 boards, including shipping, works out at about £12.00
 
 ## CPLD Programming
 
-I use the following clone of the Xilinx Platform Cable:
+I use the following clone of the Xilinx Platform Cable: <br>
 https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-FPGA-CPLD-C-Mod-XC2C64A-M102-/272154533106
 
-The Jedec file can be found here:
+The Jedec file can be found here:<br>
 https://github.com/hoglet67/RGBtoHDMI/tree/master/vhdl
 
