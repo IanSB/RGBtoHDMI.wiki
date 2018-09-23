@@ -53,10 +53,11 @@ A Pi Zero W can be used instead.
 
 ## PCB manufacture
 
-The latest gerber files are here:
+The latest gerber files are here:<br>
 https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad/v4/manufacturing/manufacturing.zip
 
-Just upload these to Seed Studio
+Just upload these to Seed Studio:<br>
+https://www.seeedstudio.com/fusion_pcb.html
 
 The price for 10 boards, including shipping, works out at about £12.00
 
