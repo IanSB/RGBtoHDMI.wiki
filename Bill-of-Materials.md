@@ -33,7 +33,7 @@ Ideally one person needs to order the parts for 10 boards, and the split these i
 | Part Description | Supplier | Quantity |  Min Order | Notes |
 | ---------------- | -------- | -------- | ---------  | ----- |
 | 1x6 Molex KK 254 2695 connector housing | [RS 679-5391](https://uk.rs-online.com/web/p/pcb-connector-housings/6795391) | 1 off | 10 |
-| Molex KK 254 2759 crimp terminal contact | [RS 172-9178](https://uk.rs-online.com/web/p/pcb-connector-contacts/1729178) | 6 off | 100 |
+| Molex KK 254 2759 crimp terminal contacts | [RS 172-9178](https://uk.rs-online.com/web/p/pcb-connector-contacts/1729178) | 6 off | 100 |
 | 6 way DIN plug | [CPC CN00039](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=CN00039&storeId=10180) | 1 off | 1 |
 | 6 core flexible security/alarm cable | local electrical shop | 1M | |
 
