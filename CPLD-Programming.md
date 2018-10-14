@@ -1,0 +1,49 @@
+## Programming the RGBtoHDMI CPLD...
+
+Separate the RGBtoHDMI hat ("the hat") from the Pi Zero.
+
+On the hat, check for shorts between 5V and 0V (on the Molex connector), and between 3V3 and 0V (on the programming header). It would be a shame to blow up the Beeb or the Pi.....
+
+Plug the Xilinx Platform Cable Programmer ("the programmer") into your PC's USB port.
+
+On the PC, make sure you have the RGBtoHDMI software folder available, and launch Xilinx iMPACT ("the programming software").
+
+It will ask "Do you want the system to automatically create and save a project file for you?". Click [No].
+
+It will then bring up a "New iMPACT Project" dialog. Click [Cancel].
+
+At this point the status LED on the programmer should be red (meaning no voltage present on the VREF pin). If the LED is off, you have a problem with the platform cable drivers on the PC.
+
+Connect the 6-pin programmer cable from the programmer to the 6-pin programming header on the hat, making sure that the VREF pin on the programmer is connected to the 3V3 pin on the hat.
+
+Plug the hat into a Pi Zero (this is needed to power the CPLD during programming).
+
+(You can also, if you like, insert the SD card into the Pi and connect up the HDMI cable to a monitor, but neither of these are important for CPLD programming. It just means as soon as the CPLD is programmed, everything springs into life)
+
+Connect the RGB-to-Molex Cable from the Beeb's RGB socket to the RGBtoHDMI hat.
+
+Power up the Beeb.
+
+At this point the status LED on the programmer should turn green. If it doesn't switch the Beeb off quickly because something is not right.
+
+In iMPACT, double clock on "Boundary Scan".
+
+Press Ctrl-I to initialize the scan chain (or right click in the Boundary Scan panel and select "Initialize Chain".
+
+At this point a grey Xilinx chip should appear in the Boundary Scan panel, with "xc9572xl bypass" underneath. If it doesn't switch the Beeb off quickly because something is not right. Check for shorts on the CPLD soldering, or the CPLD being soldered with the wrong orientation.
+
+An "Auto Assign Configuration Files" dialog box will come up, click [Yes].
+
+Navigate to the RGBtoHDMI/vhdl folder and select the RGBtoHDMI.jed file then click [Open].
+
+A "Device Programming Properties" dialog box will come up, click [OK] to select the defaults.
+
+Right-click on the green XIlinx chip and select the Program option.
+
+Programming takes about 10 seconds, and ends with "Program Succeeded" banner in blue.
+
+Click [x] to exit iMPACT.
+
+A "Save Project" dialog box will come up, clock "No".
+
+You are done programming!
