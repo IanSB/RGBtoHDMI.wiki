@@ -276,7 +276,7 @@ Each additional buffers adds one field (typically 20ms) of latency, but reduces 
 
 If single buffered is selected, then it's advisable to also set:
 * VLock Mode = Locked (Exact)
-* VLock Line = 1
+* VLock Line = 5
 otherwise, the on-screen menus will phase in and out.
 
 The Debug setting highlights the active area of the screen in light grey. It can be useful to do this when experimenting with different screen geometries.
