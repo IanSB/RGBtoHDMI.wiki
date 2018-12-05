@@ -132,9 +132,22 @@ When there is no menu active the buttons have the following functions:
 * middle button: run HDMI Clock Calibration
 * right button: run Automatic Calibration
 
+In addition, there are two green status LEDs:
+* the left LED indicates the system is Genlocked
+* the right LED indicates Mode 7 has been detected, off in Modes 0..6
+
 "Automatic Calibration" adjusts pixel sampling clock fed to the CPLD with the goal of minimising the number of pixel sampling errors.
 
 "HDMI Clock Calibration" adjusts the HDMI clock such that the HDMI VSync frequency exactly matches the source VSync frequency. In addition, it enables a mode (genlocking) where the clock is continually adjusted such that they two VSync signals stay phase-locked.
+
+When the menu is active the buttons have the following functions:
+* left button: select
+* middle button: previous menu item/value
+* right button: next menu item/value
+
+When changing values, the buttons will auto-repeat (in an exponential fashion) allowing large values to be changed more efficiently.
+
+The buttons may be redefined using the keymap property in cmdline.txt
 
 The main menu structure is as follows:
 * Info Menu
@@ -148,7 +161,7 @@ All of the options that can be changes in the menus can also be set in the cmdli
 
 ## Info menu
 
-The info menu structure is as follows:
+The info menu has the following items:
 * Calibration Summary
 * Calibration Detail
 * Calibration Raw
@@ -160,7 +173,7 @@ The calibration items show successively more details about the results of the la
 
 ## Processing menu
 
-The processing menu structure is as follows:
+The processing menu has the following items:
 * Deinterlace
 * Palette
 * Scanlines (On/Off)
@@ -201,7 +214,7 @@ The Scanlines option selects whether you want visible scanlines or not.
 
 ## Settings menu
 
-The settings menu structure is as follows:
+The settings menu has the following items:
 * Elk (On/Off)
 * Input Mux (On/Off)
 * VSync Indicator (On/Off)
@@ -253,50 +266,50 @@ The Mode7 Disable setting disables the detection of mode 7. On a Beeb this setti
 
 ## Geometry Menu
 
-The geometry menu structure is as follows:
+The geometry menu has the following items:
+* H offset
+* V offset
+* H width
+* V height
+* FB width
+* FB height
+* FB bits/pixel
+* Clock freq
+* Line length
+
+The purpose of these parameters is to allow RGB-to-HDMI to be used with non-Acorn machines (i.e. with different video timings). For the Acorn BBC Model B, Master 128 and Electron the defaults should not need to be changed.
+
+The H/V offset and H/V width parameters control the portion of the field that is sampled.
+
+The FB width, FB height and FB bits/pixel parameters control the size of the frame buffer used.
+
+The Clock frequency specifies the nominal sampling clock (in Hz). This should be either 6x or 8x the source pixel clock rate, with a maximum value of 100,000,000 (100MHz).
+
+The Line length specifies the exact duration of a horizontal line (i.e. the HSync period) in units of sampling clocks.
+
+For example, on the BBC Model B:
+- the pixel clock in Mode 0 is 16MHz
+- so the best sampling clock is 96MHz (6 * 16)
+- the HSync period is exactly 64us
+- so the line length is 6144 (64 * 96)
+
+Once these parameters are set correctly, then the Automatic Calibration process will deal with any actual variation in clocks between the Pi and the source.
 
 ## Sampling Menu
 
-The sampling menu structure is as follows:
+The sampling menu has the following items:
+* All offsets
+* A offset
+* B offset
+* C offset
+* D offset
+* E offset
+* F offset
+* Half
+* Divider
+* Delay
 
-   * Scanlines
-      * (Off)
-      * (On)
-   * Input Mux
-      * (Off)
-      * (On)
-   * Elk
-      * (Off)
-      * (On)
-   * Debug
-      * (Off)
-      * (On)
-
-* Manual Calibration (entered menu with middle button)
-   * All Offsets
-      * (value 0..7 in Mode 7, value 0..5 in Modes 0..6)
-   * A Offset
-   * B Offset
-   * C Offset
-   * D Offset
-   * E Offset
-   * F Offset
-      * (values as above, but allows individual control)
-   * Half
-      * (0..1)
-
-* Automatic Calibration (run with right button)
-
-When one of the menus is active, the buttons change to:
-* left button: exit from menu
-* middle button: move to next menu item
-* right button: change the value of the current menu item (i.e. cycle through the bracketed values above)
-
-None of the settings are persistent (see below), so don't worry about messing something up.
-
-In addition, there are two green status LEDs:
-* the left LED indicates the OSD (on screen display) is active
-* the right LED indicates Mode 7 has been detected, off in Modes 0..6
+These values are optimised during Automatic Calibration to minimise pixel sampling errors.
 
 # Calibration
 
