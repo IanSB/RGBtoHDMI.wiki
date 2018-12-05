@@ -240,8 +240,8 @@ The settings menu has the following items:
 * VLock Mode
 * VLock Line
 * Num Buffers
-* Debug
-* Mode7 Disable
+* Debug (On/Off)
+* Mode7 Disable (On/Off)
 * Return
 
 The Elk setting slightly alters the way lines are captured. If you are using an Electron it should be set to on, otherwise set to off.
