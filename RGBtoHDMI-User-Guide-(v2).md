@@ -117,34 +117,107 @@ The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGB
 
 RGBtoHDMI has a simple user interface that supports the following:
 * Selection of various features (more below)
-* Manual calibration
-* Automatic calibration
+* HDMI Clock Calibration
+* Automatic Calibration
 
 The three buttons support navigation through a simple menu system.
 
 When there is no menu active the buttons have the following functions:
-* left button: bring up the "Feature Selection" menu
-* middle button: bring up the "Manual Calibration" menu
-* right button: run the Automatic Calibration
+* left button: bring up root menu
+* middle button: run HDMI Clock Calibration
+* right button: run Automatic Calibration
 
-The menu structure is as follows:
+"Automatic Calibration" adjusts pixel sampling clock fed to the CPLD with the goal of minimising the number of pixel sampling errors.
 
-* Feature Selection (entered menu with left button)
-   * Info
-      * (Firmware Version)
-      * (Calibration Summary)
-      * (Calibration Detail)
-   * Colour Palette
-      * (Default)
-      * (Inverse)
-      * (Mono 1)
-      * (Mono 2)
-      * (Just Red)
-      * (Just Green)
-      * (Just Blue)
-      * (Not Red)
-      * (Not Green)
-      * (Not Blue)
+"HDMI Clock Calibration" adjusts the HDMI clock such that the HDMI VSync frequency exactly matches the source VSync frequency. In addition, it enables a mode (genlocking) where the clock is continually adjusted such that they two VSync signals stay phase-locked.
+
+The main menu structure is as follows:
+* Info Menu
+* Processing Menu
+* Settings Menu
+* Geometry Menu
+* Sampling Menu
+* Return
+
+## Info Menu
+
+The info menu structure is as follows:
+* Calibration Summary
+* Calibration Detail
+* Calibration Raw
+* Firmware Version
+* Credits
+* Return
+
+The calibration items show successively more details about the results of the last "Automatic Calibration". This information is useful when you want to make the calibration persistent, by copying the various parameters to cmdline.txt
+
+## Processing Menu
+
+The processing menu structure is as follows:
+* Deinterlace
+* Palette
+* Scanlines (On/Off)
+* Return
+
+The Deinterlace option selects the deinterlace algorithm to be used in mode 7. Currently the options are:
+* None
+* Simple Bob (CRT-like)
+* Simple Motion Adaptive 1
+* Simple Motion Adaptive 2
+* Simple Motion Adaptive 3
+* Simple Motion Adaptive 4
+* Advanced Motion Adaptive
+
+Advanced Motion Adaptive gives the best results, with two caveats:
+- it can amplify pixel errors, so is best used when the system is error free
+- it requires the correct setting of the delay parameter, which only exists in CPLDv2
+
+The Palette option provides a choice of colour palettes
+* Default
+* Inverse
+* Mono 1
+* Mono 2
+* Just Red
+* Just Green
+* Just Blue
+* Not Red
+* Not Green
+* Not Blue
+* Atom Colour Normal
+* Atom Colour Extended
+* Atom Colour Acorn
+* Atom Colour Mono
+
+The Atom palettes are only relevant to the Atom specific CPLD.
+
+The Scanlines option selects whether you want visible scanlines or not.
+
+## Settings Menu
+
+The settings menu structure is as follows:
+* Elk (On/Off)
+* Input Mux (On/Off)
+* VSync Indicator (On/Off)
+* VLock Mode
+* VLock Line
+* Num Buffers
+* Debug
+* Mode7 Disable
+* Return
+
+The Elk setting slightly alters the way lines are captured. If you are using an Electron it should be set to On, otherwise set to Off.
+
+The Inp
+
+
+## Geometry Menu
+
+The geometry menu structure is as follows:
+
+## Sampling Menu
+
+The sampling menu structure is as follows:
+
    * Scanlines
       * (Off)
       * (On)
