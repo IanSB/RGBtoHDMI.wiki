@@ -158,7 +158,7 @@ In addition, there are two green status LEDs:
 
 ## Main menu
 
-[[images/IMG_1529.JPG]]
+[[images/IMG_1527.JPG]]
 
 The main menu structure is as follows:
 * Info Menu
@@ -172,7 +172,7 @@ All of the options that can be changed in the menus can also be set in the cmdli
 
 ## Info menu
 
-[[images/IMG_1530.JPG]]
+[[images/IMG_1528.JPG]]
 
 The info menu has the following items:
 * Calibration Summary
@@ -186,7 +186,7 @@ The calibration items show successively more details about the results of the la
 
 ## Processing menu
 
-[[images/IMG_1531.JPG]]
+[[images/IMG_1529.JPG]]
 
 The processing menu has the following items:
 * Deinterlace
@@ -231,7 +231,7 @@ The Scanlines option selects whether you want visible scanlines or not.
 
 ## Settings menu
 
-[[images/IMG_1532.JPG]]
+[[images/IMG_1530.JPG]]
 
 The settings menu has the following items:
 * Elk (On/Off)
@@ -285,7 +285,7 @@ The Mode7 Disable setting disables the detection of mode 7. On a Beeb this setti
 
 ## Geometry Menu
 
-[[images/IMG_1533.JPG]]
+[[images/IMG_1531.JPG]]
 
 The geometry menu has the following items:
 * H offset
@@ -318,7 +318,7 @@ Once these parameters are set correctly, then the Automatic Calibration process 
 
 ## Sampling Menu
 
-[[images/IMG_1534.JPG]]
+[[images/IMG_1532.JPG]]
 
 The sampling menu has the following items:
 * All offsets
