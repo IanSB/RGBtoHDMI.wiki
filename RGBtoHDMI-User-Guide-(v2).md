@@ -8,6 +8,7 @@
 * [Connecting everything together](#connecting-everything-together)
 * [Powering on](#powering-on)
 * [User interface](#user-interface)
+   * [Main menu](#main-menu)
    * [Info menu](#info-menu)
    * [Processing menu](#processing-menu)
    * [Settings menu](#settings-menu)
@@ -23,6 +24,12 @@
 The RGBtoHDMI interface converts the RGB video from the BBC Micro or Electron to HDMI video compatible with most modern TV/Monitors. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample each of the Beeb's video modes to give a pixel-perfect rendition.
 
 [[images/IMG_1390.JPG]]
+
+This is the second revision of the manual and covers additional features in the December 2018 release:
+* A redesigned (multi-line) menu system that is easier to navigate
+* Deinterlacing (of Mode 7, multiple algorithms)
+* Genlocking (and a VSync indicator)
+* Support for a wider range of systems (e.g. Atom, UK101) with widely varying video timings
 
 # Parts needed
 
@@ -85,7 +92,7 @@ Electron users need to also edit **cmdline.txt** on the SD Card. Specifically:
 ```
 # Important: All the properties must be on a single line, and no blank lines!
 #
-sampling06=3 sampling7=0,2,2,2,2,2,2,0 info=1 palette=0 scanlines=0 mux=1 elk=1 debug=0
+sampling06=3 sampling7=0,2,2,2,2,2,2,0,8,5 info=1 palette=0 deinterlace=6 scanlines=0 mux=0 elk=0 vsync=0 vlockmode=0 vlockline=5 nbuffers=2 debug=0 m7disable=0 keymap=123233 return=1
 ```
 
 The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGBtoHDMI/blob/dev/src/scripts/cmdline.txt). 
@@ -118,36 +125,38 @@ The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGB
 
 * Press the right most of the three buttons (SW3) to run the Auto Calibration
 
+* Press the middle button (SW2) to run the HDMI Clock Calibration
+
 # User interface
 
 RGBtoHDMI has a simple user interface that supports the following:
-* Selection of various features (more below)
+* Selection of various features via a Menu system (more below)
 * HDMI Clock Calibration
 * Automatic Calibration
 
-The three buttons support navigation through a simple menu system.
+"Automatic Calibration" adjusts pixel sampling clock fed to the CPLD with the goal of minimising the number of pixel sampling errors.
+
+"HDMI Clock Calibration" adjusts the HDMI clock such that the HDMI VSync frequency exactly matches the source VSync frequency. In addition, it enables a mode (genlocking) where the clock is continually adjusted such that the two VSync signals stay phase-locked.
 
 When there is no menu active the buttons have the following functions:
-* left button: bring up root menu
+* left button: bring up the main menu
 * middle button: run HDMI Clock Calibration
 * right button: run Automatic Calibration
 
-In addition, there are two green status LEDs:
-* the left LED indicates the system is Genlocked
-* the right LED indicates Mode 7 has been detected, off in Modes 0..6
-
-"Automatic Calibration" adjusts pixel sampling clock fed to the CPLD with the goal of minimising the number of pixel sampling errors.
-
-"HDMI Clock Calibration" adjusts the HDMI clock such that the HDMI VSync frequency exactly matches the source VSync frequency. In addition, it enables a mode (genlocking) where the clock is continually adjusted such that they two VSync signals stay phase-locked.
-
-When the menu is active the buttons have the following functions:
+When the menu is active the buttons have the following navigation functions:
 * left button: select
 * middle button: previous menu item/value
 * right button: next menu item/value
 
-When changing values, the buttons will auto-repeat (in an exponential fashion) allowing large values to be changed more efficiently.
+When changing values, the buttons will auto-repeat (in an exponential fashion) allowing large values to be changed efficiently.
 
-The buttons may be redefined using the keymap property in cmdline.txt
+The buttons may be redefined using the keymap property in cmdline.txt to suite how you choose to package your RGBtoHDMI.
+
+In addition, there are two green status LEDs:
+* the right LED indicates Mode 7 has been detected, off in Modes 0..6
+* the left LED indicates the system is Genlocked  (if this flashes is means that genlock has not yet been acquires)
+
+## Main menu
 
 The main menu structure is as follows:
 * Info Menu
@@ -157,7 +166,7 @@ The main menu structure is as follows:
 * Sampling Menu
 * Return
 
-All of the options that can be changes in the menus can also be set in the cmdline.txt file. So once you have experimented and determined what suites your system best, then they can be made persistent by updating that file. Please see the detailed comments there for more information.
+All of the options that can be changed in the menus can also be set in the cmdline.txt file. So once you have experimented and determined what suites your system best, then they can be made persistent by updating that file. Please see the detailed comments there for more information.
 
 ## Info menu
 
@@ -169,7 +178,7 @@ The info menu has the following items:
 * Credits
 * Return
 
-The calibration items show successively more details about the results of the last "Automatic Calibration". This information is useful when you want to make the calibration persistent, by copying the various parameters to cmdline.txt
+The calibration items show successively more details about the results of the last "Automatic Calibration". This information is useful when you want to make the calibration persistent, by copying the various parameters to cmdline.txt. The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGBtoHDMI/blob/dev/src/scripts/cmdline.txt). 
 
 ## Processing menu
 
@@ -179,7 +188,9 @@ The processing menu has the following items:
 * Scanlines (On/Off)
 * Return
 
-The Deinterlace option selects the deinterlace algorithm to be used in mode 7. Currently the options are:
+The Deinterlace option selects the deinterlace algorithm to be used in mode 7.
+
+Currently the available options are:
 * None
 * Simple Bob (CRT-like)
 * Simple Motion Adaptive 1
@@ -192,7 +203,7 @@ Advanced Motion Adaptive gives the best results, with two caveats:
 - it can amplify pixel errors, so is best used when the system is error free
 - it requires the correct setting of the delay parameter, which only exists in CPLDv2
 
-The Palette option provides a choice of colour palettes
+The Palette option provides a choice of colour palettes:
 * Default
 * Inverse
 * Mono 1
@@ -208,7 +219,7 @@ The Palette option provides a choice of colour palettes
 * Atom Colour Acorn
 * Atom Colour Mono
 
-The Atom palettes are only relevant to the Atom specific CPLD.
+The Atom palettes are only relevant to the Atom specific version of RGBtoHDMI.
 
 The Scanlines option selects whether you want visible scanlines or not.
 
@@ -229,7 +240,7 @@ The Elk setting slightly alters the way lines are captured. If you are using an 
 
 The Input Mux setting alters the voltage level threshold for the R/G/B inputs. If you are using an Electron Issue 2 or 4 you should set this to on, otherwise set to off.
 
-The VSync indicator is use useful debugging tool so see if the HDMI VSync is locked to to the source VSync. When on, a red line will be shown on the screen, to indicate the timing of the HDMI Vsync. If the HDMI and source VSyncs are at slightly different frequencies, then this red line will move.
+The VSync indicator is a useful debugging tool so see if the HDMI VSync is locked to to the source VSync. When on, a red line will indicate the timing of the HDMI Vsync. If the HDMI and source VSyncs are at slightly different frequencies, then this red line will move up or down.
 
 The VLock Mode setting has the following choices:
 * Unlocked
@@ -239,11 +250,11 @@ The VLock Mode setting has the following choices:
 * 1000 ppm Fast
 * 2000 ppm Fast
 
-In Unlocked mode, no active adjustment is made to the HDMI clock. In all the other modes, the HDMI is controlled so that the HDMI VSync rate matches the source VSync rate, with the specified deviation.
+In Unlocked mode, no active adjustment is made to the HDMI clock. In all the other modes, the HDMI clock is controlled so the HDMI VSync rate matches the source VSync rate, with the specified deviation.
 
-In Locked mode, the goal is to lock the HDMI VSync to the Source VSync, such that it happens on exactly the same line in each successive frame. This is known as "Genlocking". 
+In Locked mode, the goal is to exactly lock the HDMI VSync to the Source VSync, such that it happens on exactly the same line in each successive frame. This is known as "Genlocking". 
 
-The VLock Line setting is used to set the target line for Locked mode. Typically this will be set to near the bottom of the screen, and so that the possibility of visible tearing is eliminated.
+The VLock Line setting is used to set the target line for Locked mode. Typically this will be set to near the bottom of the screen (e.g. line 1), so that the possibility of visible tearing is eliminated.
 
 The Num Buffers setting controls how many video field buffers are used:
 * Single Buffered
@@ -253,7 +264,7 @@ The Num Buffers setting controls how many video field buffers are used:
 
 In Mode 7, single buffered is always used, so this setting is only applicable to the other modes.
 
-Each additional buffers adds one field (typically 20ms) of latency.
+Each additional buffers adds one field (typically 20ms) of latency, but reduces visible tearing.
 
 If single buffered is selected, then it's advisable to also set:
 * VLock Mode = Locked (Exact)
@@ -277,13 +288,13 @@ The geometry menu has the following items:
 * Clock freq
 * Line length
 
-The purpose of these parameters is to allow RGB-to-HDMI to be used with non-Acorn machines (i.e. with different video timings). For the Acorn BBC Model B, Master 128 and Electron the defaults should not need to be changed.
+The purpose of these parameters is to allow RGBtoHDMI to be used with non-Acorn machines (i.e. with different video timings). For the Acorn BBC Model B, Master 128 and Electron the defaults should not need to be changed.
 
 The H/V offset and H/V width parameters control the portion of the field that is sampled.
 
-The FB width, FB height and FB bits/pixel parameters control the size of the frame buffer used.
+The FB width, FB height and FB bits/pixel parameters control the size of the Pi frame buffer used.
 
-The Clock frequency specifies the nominal sampling clock (in Hz). This should be either 6x or 8x the source pixel clock rate, with a maximum value of 100,000,000 (100MHz).
+The Clock frequency specifies the nominal pixel sampling clock (in Hz). This should be either 6x or 8x the source pixel clock rate, with a maximum value of 100,000,000 (100MHz).
 
 The Line length specifies the exact duration of a horizontal line (i.e. the HSync period) in units of sampling clocks.
 
@@ -307,13 +318,13 @@ The sampling menu has the following items:
 * F offset
 * Half
 * Divider
-* Delay
+* Delay (added in CPLD v2)
 
 These values are optimised during Automatic Calibration to minimise pixel sampling errors.
 
-# Calibration
+# Automatic Calibration
 
-Calibration is a process that allows RGBtoHDMI to optimise the precise pixel sampling offsets, resulting in as stable as possible an image. It is needed because of slight variations in timing between different machines.
+Automatic Calibration is a process that allows RGBtoHDMI to optimise the precise pixel sampling offsets, resulting in as stable as possible an image. It is needed because of slight variations in timing between different machines.
 
 The CPLD on RGBtoHDMI adjusts the pixel sampling offsets in units of 96MHz clocks (i.e. 10.4ns). Consequently, in a Mode 7 pixel (12MHz pixel clock) there are 8 possible sampling offsets, and in a Mode 0 pixel (16MHz pixel clock) there are 6 possible sample points. During calibration, the best value of these offsets is determined.
 
@@ -327,15 +338,15 @@ The steps involved in performing a calibration are:
 * Press the Auto Calibrate button (the right button)
 * Calibration takes just a few seconds
 
-If you want to view the results of the calibration, navigate to the following pages:
+If you want to view the results of the calibration, navigate to the following menu:
 
-* Feature menu / Info / Calibration Summary
+* Info / Calibration Summary
 
 This page shows you the results of the calibration for the current screen mode.
 
 [[images/IMG_1420.JPG]]
 
-* Feature menu / Info / Calibration Details
+* Info / Calibration Details
 
 The page shows you the number of errors that occurred at each of the sampling offsets tested.
 
@@ -357,7 +368,7 @@ Here's an example that shows both formats being used:
 ```
 # Important: All the properties must be on a single line, and no blank lines!
 #
-sampling06=3 sampling7=0,2,3,1,2,2,2,0 info=1 palette=0 scanlines=0 mux=0 elk=0 debug=0
+sampling06=3 sampling7=0,2,3,1,2,2,2,8,5 info=1 palette=0 scanlines=0 mux=0 elk=0 debug=0
 ```
 See the comments in cmdline.txt for further details.
 
@@ -380,38 +391,36 @@ Here's a quick summary of those programs:
 
 Some Model B's have a truly dreadful 6MHz clock, such that sampling certain pixels reliably is impossible. The can be improved greatly by reducing the value of C48 from 270pF to 100pF. See [this Stardot post](https://stardot.org.uk/forums/viewtopic.php?p=208126#p208126) for more details.
 
-## HDMI Vsync not genlocked to the Beeb
-
-RGBtoHDMI's HDMI VSync is not currently "genlocked" to the Beeb's Vsync. This means occasionally (approx every 30s) a frame will need to be dropped or replicated. This can cause a small stutter in games that smoothly scroll.
-
-Tricky's RallyX is a good test for this.
-
-If you find this bothersome, you can create a custom hdmi_timings that will more closely match the timing of your specific Beeb. See [this Stardot post](https://stardot.org.uk/forums/viewtopic.php?p=208834#p208834) for more details.
-
 # Troubleshooting
 
 I have VideoNuLA installed and this doesn't work well
-   * RGBtoHDMI is not compatible with VideoNuLA, and probably never will be. It needs a "digital" RGB signal.
+* RGBtoHDMI is not compatible with VideoNuLA, and probably never will be. It needs a "digital" RGB signal.
 
 My Pi 1, Pi 2, Pi 3 doesn't work
-   * that is expected, you need a Pi Zero or Pi Zero W
+* that is expected, you need a Pi Zero or Pi Zero W
 
 The Reset button doesn't work
-   * Did you install the reset header on the Pi?
+* Did you install the reset header on the Pi?
 
 No image on the TV/Monitor:
-   * Check the SD Card is plugged in fully
-   * If pressing the right button (Auto Calibrate) causes the left LED to light for about 10 secs the Pi is running
-   * Check the config.txt monitor resolution setting are appropriate for your monitor
+* Check the SD Card is plugged in fully
+* If pressing the right button (Auto Calibrate) causes the left LED to light for about 10 secs the Pi is running
+* Check the config.txt monitor resolution setting are appropriate for your monitor
 
 The image is wrong aspect ratio
-   * Check your TV/Monitor Aspect Ratio setting (on LG TVs, the JustScan setting is best)
-   * Check the config.txt monitor resolution setting are appropriate for your monitor
+* Check your TV/Monitor Aspect Ratio setting (on LG TVs, the JustScan setting is best)
+* Check the config.txt monitor resolution setting are appropriate for your monitor
 
 The image is jittering up and down
-   * Check the elk setting in cmdline.txt is set to 0 for a Beeb/Master and 1 for an Elk
+* Check the elk setting in cmdline.txt is set to 0 for a Beeb/Master and 1 for an Elk
 
 After Auto Calibration there are still flickering pixels
-   * If this is in Mode 7 on a Model B, then try reducing C48 on the Beeb board to 100pF
-   * otherwise seek advise from Hoglet
+* If this is in Mode 7 on a Model B, then try reducing C48 on the Beeb board to 100pF
+* otherwise seek advise from Hoglet
+
+After a HDMI Clock Calibration the system is not genlocked
+* This might happen if you try to use a 60Hz screen mode 
+
+After a HDMI Clock Calibration the screen goes black
+* This might happen if you try to use a 60Hz screen mode 
 
