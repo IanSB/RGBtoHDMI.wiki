@@ -8,6 +8,7 @@
 * [Connecting everything together](#connecting-everything-together)
 * [Powering on](#powering-on)
 * [User interface](#user-interface)
+   * [Settings menu](#settings-menu)
 * [Calibration](#calibration)
 * [Test programs](#test-programs)
 * [Known issues](#known-issues)
