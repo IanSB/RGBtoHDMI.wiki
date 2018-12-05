@@ -344,15 +344,21 @@ If you want to view the results of the calibration, navigate to the following me
 
 This page shows you the results of the calibration for the current screen mode.
 
-[[images/IMG_1420.JPG]]
+[[images/IMG_1526.JPG]]
 
 * Info / Calibration Details
 
 The page shows you the number of errors that occurred at each of the sampling offsets tested.
 
-[[images/IMG_1421.JPG]]
+[[images/IMG_1527.JPG]]
 
-You can see there are a plateau where error-free sampling occurs. The calibration should have picked a value in the middle of this plateau.
+You can see there is an offset where error-free sampling occurs.
+
+* Info / Calibration Raw
+
+The page shows you the raw error data - sometimes useful in debugging.
+
+[[images/IMG_1528.JPG]]
 
 You can avoid having to perform a calibration every time the system powers up by copying the calibration results from the Calibration Summary screen into the cmdline.txt file.
 
