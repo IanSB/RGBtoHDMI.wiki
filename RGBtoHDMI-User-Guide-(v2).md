@@ -158,6 +158,8 @@ In addition, there are two green status LEDs:
 
 ## Main menu
 
+[[images/IMG_1529.JPG]]
+
 The main menu structure is as follows:
 * Info Menu
 * Processing Menu
@@ -170,6 +172,8 @@ All of the options that can be changed in the menus can also be set in the cmdli
 
 ## Info menu
 
+[[images/IMG_1530.JPG]]
+
 The info menu has the following items:
 * Calibration Summary
 * Calibration Detail
@@ -181,6 +185,8 @@ The info menu has the following items:
 The calibration items show successively more details about the results of the last "Automatic Calibration". This information is useful when you want to make the calibration persistent, by copying the various parameters to cmdline.txt. The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGBtoHDMI/blob/dev/src/scripts/cmdline.txt). 
 
 ## Processing menu
+
+[[images/IMG_1531.JPG]]
 
 The processing menu has the following items:
 * Deinterlace
@@ -224,6 +230,8 @@ The Atom palettes are only relevant to the Atom specific version of RGBtoHDMI.
 The Scanlines option selects whether you want visible scanlines or not.
 
 ## Settings menu
+
+[[images/IMG_1532.JPG]]
 
 The settings menu has the following items:
 * Elk (On/Off)
@@ -277,6 +285,8 @@ The Mode7 Disable setting disables the detection of mode 7. On a Beeb this setti
 
 ## Geometry Menu
 
+[[images/IMG_1533.JPG]]
+
 The geometry menu has the following items:
 * H offset
 * V offset
@@ -307,6 +317,8 @@ For example, on the BBC Model B:
 Once these parameters are set correctly, then the Automatic Calibration process will deal with any actual variation in clocks between the Pi and the source.
 
 ## Sampling Menu
+
+[[images/IMG_1534.JPG]]
 
 The sampling menu has the following items:
 * All offsets
