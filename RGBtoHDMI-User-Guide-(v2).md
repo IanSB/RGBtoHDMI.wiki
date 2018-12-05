@@ -8,7 +8,11 @@
 * [Connecting everything together](#connecting-everything-together)
 * [Powering on](#powering-on)
 * [User interface](#user-interface)
+   * [Info menu](#info-menu)
+   * [Processing menu](#processing-menu)
    * [Settings menu](#settings-menu)
+   * [Geometry menu](#geometry-menu)
+   * [Sampling menu](#sampling-menu)
 * [Calibration](#calibration)
 * [Test programs](#test-programs)
 * [Known issues](#known-issues)
@@ -140,7 +144,9 @@ The main menu structure is as follows:
 * Sampling Menu
 * Return
 
-## Info Menu
+All of the options that can be changes in the menus can also be set in the cmdline.txt file. So once you have experimented and determined what suites your system best, then they can be made persistent by updating that file. Please see the detailed comments there for more information.
+
+## Info menu
 
 The info menu structure is as follows:
 * Calibration Summary
@@ -152,7 +158,7 @@ The info menu structure is as follows:
 
 The calibration items show successively more details about the results of the last "Automatic Calibration". This information is useful when you want to make the calibration persistent, by copying the various parameters to cmdline.txt
 
-## Processing Menu
+## Processing menu
 
 The processing menu structure is as follows:
 * Deinterlace
@@ -193,7 +199,7 @@ The Atom palettes are only relevant to the Atom specific CPLD.
 
 The Scanlines option selects whether you want visible scanlines or not.
 
-## Settings Menu
+## Settings menu
 
 The settings menu structure is as follows:
 * Elk (On/Off)
@@ -206,10 +212,44 @@ The settings menu structure is as follows:
 * Mode7 Disable
 * Return
 
-The Elk setting slightly alters the way lines are captured. If you are using an Electron it should be set to On, otherwise set to Off.
+The Elk setting slightly alters the way lines are captured. If you are using an Electron it should be set to on, otherwise set to off.
 
-The Inp
+The Input Mux setting alters the voltage level threshold for the R/G/B inputs. If you are using an Electron Issue 2 or 4 you should set this to on, otherwise set to off.
 
+The VSync indicator is use useful debugging tool so see if the HDMI VSync is locked to to the source VSync. When on, a red line will be shown on the screen, to indicate the timing of the HDMI Vsync. If the HDMI and source VSyncs are at slightly different frequencies, then this red line will move.
+
+The VLock Mode setting has the following choices:
+* Unlocked
+* 2000 ppm Slow
+* 1000 ppm Slow
+* Locked (Exact) [ a.k.a. Genlocked ]
+* 1000 ppm Fast
+* 2000 ppm Fast
+
+In Unlocked mode, no active adjustment is made to the HDMI clock. In all the other modes, the HDMI is controlled so that the HDMI VSync rate matches the source VSync rate, with the specified deviation.
+
+In Locked mode, the goal is to lock the HDMI VSync to the Source VSync, such that it happens on exactly the same line in each successive frame. This is known as "Genlocking". 
+
+The VLock Line setting is used to set the target line for Locked mode. Typically this will be set to near the bottom of the screen, and so that the possibility of visible tearing is eliminated.
+
+The Num Buffers setting controls how many video field buffers are used:
+* Single Buffered
+* Double Buffered
+* Triple Buffered
+* Quad Buffered
+
+In Mode 7, single buffered is always used, so this setting is only applicable to the other modes.
+
+Each additional buffers adds one field (typically 20ms) of latency.
+
+If single buffered is selected, then it's advisable to also set:
+* VLock Mode = Locked (Exact)
+* VLock Line = 1
+otherwise, the on-screen menus will phase in and out.
+
+The Debug setting highlights the active area of the screen in light grey. It can be useful to do this when experimenting with different screen geometries.
+
+The Mode7 Disable setting disables the detection of mode 7. On a Beeb this setting should always be on. It's purpose is to allow use with non-Acorn machines, whose video timing may look like mode 7.
 
 ## Geometry Menu
 
