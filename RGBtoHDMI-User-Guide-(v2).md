@@ -136,19 +136,24 @@ RGBtoHDMI has a simple user interface that supports the following:
 
 "Automatic Calibration" adjusts pixel sampling clock fed to the CPLD with the goal of minimising the number of pixel sampling errors.
 
-"HDMI Clock Calibration" adjusts the HDMI clock such that the HDMI VSync frequency exactly matches the source VSync frequency. In addition, it enables a mode (genlocking) where the clock is continually adjusted such that the two VSync signals stay phase-locked.
+"HDMI Clock Calibration" adjusts the HDMI clock such that the HDMI VSync frequency exactly matches the source VSync frequency. In addition, it enables a mode (genlocking) where the HDMI clock is continually adjusted such that the two VSync signals stay phase-locked. By doing this, it's possible to use single buffering and avoid artefacts like tearing and stutter.
 
-When there is no menu active the buttons have the following functions:
-* left button: bring up the main menu
-* middle button: run HDMI Clock Calibration
-* right button: run Automatic Calibration
+When there is no menu active the three buttons function as follows:
+* SW1 (left): bring up the main menu
+* SW2 (middle): run HDMI Clock Calibration
+* SW3 (right): run Automatic Calibration
 
-When the menu is active the buttons have the following navigation functions:
-* left button: select
-* middle button: previous menu item/value
-* right button: next menu item/value
+When navigating through the menus, the three buttons function as follows:
+* SW1 (left): select the current menu item - if this is a leaf property then edit it's value
+* SW2 (middle): move up to previous menu item
+* SW3 (right): move down to next menu item
 
-When changing values, the buttons will auto-repeat (in an exponential fashion) allowing large values to be changed efficiently.
+When editing a property value, the three buttons function as follows:
+* SW1 (left): done
+* SW2 (middle): decrease the value
+* SW3 (right): increase the value
+
+If the buttons are held down, they will auto-repeat (in an exponential fashion) allowing large values to be changed efficiently.
 
 The buttons may be redefined using the keymap property in cmdline.txt to suite how you choose to package your RGBtoHDMI.
 
