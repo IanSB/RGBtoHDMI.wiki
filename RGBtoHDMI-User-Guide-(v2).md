@@ -136,7 +136,7 @@ RGBtoHDMI has a simple user interface that supports the following:
 
 "Automatic Calibration" adjusts pixel sampling clock fed to the CPLD with the goal of minimising the number of pixel sampling errors.
 
-"HDMI Clock Calibration" adjusts the HDMI clock such that the HDMI VSync frequency exactly matches the source VSync frequency. In addition, it enables a mode (genlocking) where the HDMI clock is continually adjusted such that the two VSync signals stay phase-locked. By doing this, it's possible to use single buffering and avoid artefacts like tearing and stutter.
+"HDMI Clock Calibration" adjusts the HDMI clock such that the HDMI VSync frequency exactly matches the source VSync frequency. In addition, it enables a mode (called genlocking) where the HDMI clock is continually adjusted such that the two VSync signals stay phase-locked. By doing this, it's possible to use single buffering and avoid artefacts like tearing and stutter.
 
 When there is no menu active the three buttons function as follows:
 * SW1 (left): bring up the main menu
