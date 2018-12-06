@@ -158,8 +158,8 @@ If the buttons are held down, they will auto-repeat (in an exponential fashion) 
 The buttons may be redefined using the keymap property in cmdline.txt to suite how you choose to package your RGBtoHDMI.
 
 In addition, there are two green status LEDs:
+* the left LED indicates the system is genlocked (flashing indicates genlock has not yet been acquired)
 * the right LED indicates Mode 7 has been detected, off in Modes 0..6
-* the left LED indicates the system is Genlocked  (if this flashes is means that genlock has not yet been acquires)
 
 ## Main menu
 
