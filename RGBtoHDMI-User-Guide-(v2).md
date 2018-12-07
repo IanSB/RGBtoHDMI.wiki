@@ -314,7 +314,7 @@ The Clock frequency specifies the nominal pixel sampling clock (in Hz). This sho
 
 The Line length specifies the exact duration of a horizontal line (i.e. the HSync period) in units of sampling clocks.
 
-The Clock tolerance specified the maximum allowed deviation from the nominal sampling clock (in ppm). This is used by the sampling clock calibration code to determine when the video timing should be considered non-standard. In which case it will fall back to the last good value. Setting this to zero disables this behaviour.
+The Clock tolerance specifies the maximum allowed deviation from the nominal sampling clock (in ppm). This is used by the sampling clock calibration code to determine when the video timing should be considered non-standard. In which case it will fall back to the last good value. Setting this to zero disables this behaviour.
 
 For example, on the BBC Model B:
 - the pixel clock in Mode 0 is 16MHz
