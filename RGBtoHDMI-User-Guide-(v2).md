@@ -302,6 +302,7 @@ The geometry menu has the following items:
 * FB bits/pixel
 * Clock freq
 * Line length
+* Clock tolerance
 
 The purpose of these parameters is to allow RGBtoHDMI to be used with non-Acorn machines (i.e. with different video timings). For the Acorn BBC Model B, Master 128 and Electron the defaults should not need to be changed.
 
@@ -312,6 +313,8 @@ The FB width, FB height and FB bits/pixel parameters control the size of the Pi 
 The Clock frequency specifies the nominal pixel sampling clock (in Hz). This should be either 6x or 8x the source pixel clock rate, with a maximum value of 100,000,000 (100MHz).
 
 The Line length specifies the exact duration of a horizontal line (i.e. the HSync period) in units of sampling clocks.
+
+The Clock tolerance specified the maximum allowed deviation from the nominal sampling clock (in ppm). This is used by the sampling clock calibration code to determine when the video timing should be considered non-standard. In which case it will fall back to the last good value. Setting this to zero disables this behaviour.
 
 For example, on the BBC Model B:
 - the pixel clock in Mode 0 is 16MHz
