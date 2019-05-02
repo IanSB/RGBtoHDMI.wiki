@@ -25,7 +25,7 @@ Here's a link to a [Farnell Search](https://uk.farnell.com/w/c/passive-component
 | 7K5 |  | 2 | R3,5 |  |
 | 10K |  | 3 | R20-22 |  |
 | 12K |  | 1 | R11 |  |
-| 1K Preset |  | 2 | RV1-2 | |
+| 1K Preset | [Farnell 9355022](https://uk.farnell.com/bourns/3386p-1-102lf/trimmer-1k/dp/9355022) | 2 | RV1-2 | check footprint matches Bourns 3386P if substituting |
 
 ## Capacitors
 
