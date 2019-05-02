@@ -68,7 +68,7 @@ Note: J6-10 (on the schematic) do not need to be fitted. They are marked as NF o
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 10 way cable mounting IDC socket with strain releaf | | | | |
+| 10 way cable mounting IDC socket with strain releaf | | 2 | | |
 | 10 way IDC cable | | 20cm | | | 
 
 ## Miscellaneous
