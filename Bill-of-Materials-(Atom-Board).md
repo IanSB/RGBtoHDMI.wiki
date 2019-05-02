@@ -5,7 +5,6 @@ This is a bill of materials for the Beeb 1MHz Bus FPGA Adapter board.
 Latest schematics are here:
 https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
 
-
 ## Resistors
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
@@ -37,8 +36,11 @@ https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 74LVG1G66  |  | 1 | U2 |  |
+| 74LVG1G66  |  | 1 | U1 |  |
 | LM319N |  | 3 | U2-4 |  |
+| XC9572XL-10VQG44C | [Farnell 2831287](https://uk.farnell.com/xilinx/xc9572xl-10vqg44c/cpld-flash-10ns-100mhz-vqfp-44/dp/2831287) | 1 | U5 | |
+| LE33CZ |  | 1 | U6 |  |
+
 | 3mm Green LED |  | 2 | D1-2 |  |
 
 ## Sockets / Connectors
@@ -50,7 +52,7 @@ https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
 | 1x2 pin female header |  | 1 | J2 | |
 | 1x6 pin male header |  | 1 | J3 |  |
 | 1x3 pin male right angled header |  | 1 | J4 |  |
-| 2x20 pin female header |  | 1 | J5 | |
+| 2x20 pin female header | [Farnell 2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 1 | J5 | |
 | 1x3 pin male header |  | 1 | J6 |  Not fitted |
 | 1x1 pin male header |  | 2 | J7-8 |  Not fitted |
 | 1x2 pin male header |  | 2 | J9-10 |  Not fitted |
@@ -67,3 +69,17 @@ https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
 
 Notes:
 (1) Button length is measured from switch base, see data sheet.
+
+
+## Raspberry Pi
+
+You need either a Raspberry Pi Zero or a Raspberry Pi Zero W. There is no benefit to having the Pi Zero W. So you might as well get the cheaper Pi Zero.
+
+| Part Description | Supplier | Notes  |
+| ---------------- | -------- | ------ |
+| Raspberry Pi Zero v1.3 | [Pi Hut](https://thepihut.com/collections/raspberry-pi/products/raspberry-pi-zero)  | £4.65 |
+| 40 pin 2x20 hat dual male headers | [Pi Hut](https://thepihut.com/products/40-pin-2x20-hat-dual-male-headers)| £1.00 |
+| Micro SD card | [PiHut](https://thepihut.com/products/blank-micro-sd-cards?variant=12264303165502) | any size will do |
+| Adafruit Mini HDMI Cable | [PiHut](https://thepihut.com/products/adafruit-mini-hdmi-to-hdmi-cable-5-feet) | or use a full size cable, and the adapter in the essentials kit 
+| Adafruit Serial Cable |[PiHut](https://thepihut.com/products/adafruit-usb-to-ttl-serial-cable) | optional, for diagnostics |
+
