@@ -47,8 +47,8 @@ https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 14 pin IC socket |  | 3 |  |  |
-| 2x5 pin male box header |  | 1 | J1 | |
+| 14 pin IC socket | [CPC SC06494](https://cpc.farnell.com/unbranded/634014/ic-socket-14-pin-0-3/dp/SC06494) | 3 |  |  |
+| 2x5 pin male box header |[CPC CN17031](https://cpc.farnell.com/wurth-elektronik/61201021621/header-2-54mm-vertical-10way/dp/CN17031) | 1 | J1 | |
 | 1x2 pin female header |  | 1 | J2 | |
 | 1x6 pin male header |  | 1 | J3 |  |
 | 1x3 pin male right angled header |  | 1 | J4 |  |
@@ -58,13 +58,20 @@ https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
 | 1x2 pin male header |  | 2 | J9-10 |  Not fitted |
 |  |  |  |  |  |
 
+## Cable Assembly
+
+|  Part Description | Supplier | Quantity | Part Ref | Notes |
+|-------------------|----------|----------|----------|-------|
+| 10 way cable mounting IDC socket with strain releaf | | | | |
+| 10 way IDC cable | | 20cm | | | 
+
 ## Miscellaneous
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | 6mm tactile switch | [Spiratronics](http://spiratronics.com/miniature-square-tactile-switch-9.5mm.html) | 3 | SW1-3 | 9.5mm button length* |
 | 6mm tactile switch (right angle) | [Spiratronics](http://spiratronics.com/right-angle-tactile-switch-long-button.html) | 1 | SW4  | 5.85mm button length*|
-| Enclosure |  |  |  |  |
+| Evatron EVA73G Enclosure | [Rapid Electronics](https://www.rapidonline.com/evatron-eva73g-multipurpose-abs-enclosure-grey-110-x-85-x-35mm-30-1504) | 1 |  |  |
 | No. 2 x 6.5mm self tapping screws | [eBay](https://www.ebay.co.uk/itm/No-2-No-4-No-6-No-7-A2-STAINLESS-STEEL-POZI-PAN-HEAD-SELF-TAPPING-SCREWS-TAPPERS/232253962378) | 5 |  |  |
 
 Notes:
@@ -83,3 +90,6 @@ You need either a Raspberry Pi Zero or a Raspberry Pi Zero W. There is no benefi
 | Adafruit Mini HDMI Cable | [PiHut](https://thepihut.com/products/adafruit-mini-hdmi-to-hdmi-cable-5-feet) | | 
 | Adafruit Serial Cable |[PiHut](https://thepihut.com/products/adafruit-usb-to-ttl-serial-cable) | optional, for diagnostics |
 
+## Xilinx Programming Cable
+
+[Xilinx USB Platform Cable Clone](https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-for-FPGA-CPLD-C-Mod-XC2C64A/281641090853) (eBay seller t-mall2013, price ~£20)
