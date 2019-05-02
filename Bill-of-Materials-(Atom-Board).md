@@ -1,6 +1,6 @@
 ## Introduction
 
-This is a bill of materials for the Beeb 1MHz Bus FPGA Adapter board.
+This is a bill of materials for the Atom Video to HDMI Adapter.
 
 Latest schematics are here:
 https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
