@@ -9,6 +9,10 @@ https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
 
 All resistors are standard metal film (0.3W or 0.6W) 1%
 
+E.g. Multicomp MCMF series from Farnell
+
+Here's a link to a [Farnell Search](https://uk.farnell.com/w/c/passive-components/resistors-fixed-value/through-hole-resistors/prl/results?resistance=100ohm|330ohm|430ohm|470ohm|1kohm|1.1kohm|5.6kohm|7.5kohm|10kohm|12kohm&product-range=mcmf-series&range=exc-delivery-surcharge&sort=P_ATT_BASE_VALUE_1000194_EN_GB) for all the values below:
+
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | 100R |  | 1 | R1 |  |
