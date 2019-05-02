@@ -1,5 +1,3 @@
-# RGB to HDMI Bill of Materials
-
 ## Introduction
 
 This page lists the parts I used for the first batch of RGBtoHDMI boards.
