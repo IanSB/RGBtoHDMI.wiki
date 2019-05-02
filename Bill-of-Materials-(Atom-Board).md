@@ -29,25 +29,31 @@ https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
 | 27pF ceramic |  | 2 | C2-3 | not fitted |
 | 47nF multilayer ceramic |  | 2 | C5-6 | 5mm pin spacing |
 | 100nF multilayer ceramic |  | 3 | C1,7-8 | 5mm pin spacing |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| 100nF multilayer ceramic |  | 3 | C10-12 | axial |
+| 100nF 0805 multilayer ceramic |  | 3 | C9,14-15 | surface mount |
+| 10uF >16V electrolytic |  | 4 | C4,13,16-17 |  |
 
 ## Semiconductors
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| 74LVG1G66  |  | 1 | U2 |  |
+| LM319N |  | 3 | U2-4 |  |
+| 3mm Green LED |  | 2 | D1-2 |  |
 
 ## Sockets / Connectors
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-|  |  |  |  |  |
 | 14 pin IC socket |  | 3 |  |  |
-|  |  |  |  |  |
+| 2x5 pin male box header |  | 1 | J1 | |
+| 1x2 pin female header |  | 1 | J2 | |
+| 1x6 pin male header |  | 1 | J3 |  |
+| 1x3 pin male right angled header |  | 1 | J4 |  |
+| 2x20 pin female header |  | 1 | J5 | |
+| 1x3 pin male header |  | 1 | J6 |  Not fitted |
+| 1x1 pin male header |  | 2 | J7-8 |  Not fitted |
+| 1x2 pin male header |  | 2 | J9-10 |  Not fitted |
 |  |  |  |  |  |
 
 ## Miscellaneous
