@@ -27,12 +27,14 @@ All resistors are standard metal film (0.3W or 0.6W) 1%
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 27pF ceramic |  | 2 | C2-3 | not fitted |
+| 27pF ceramic |  | 2 | C2-3 | not normally fitted |
 | 47nF multilayer ceramic |  | 2 | C5-6 | 5mm pin spacing |
 | 100nF multilayer ceramic |  | 3 | C1,7-8 | 5mm pin spacing |
 | 100nF multilayer axial ceramic | [Farnell 2860037](https://uk.farnell.com/vishay/a104m15x7rf5taa/cap-0-1-f-50v-20-x7r/dp/2860037) | 3 | C10-12 | min order 10 |
 | 100nF 0805 multilayer ceramic |  | 3 | C9,14-15 | surface mount |
 | 10uF >16V electrolytic | [Farnell 2917914](https://uk.farnell.com/panasonic/eca2am100i/cap-10uf-100v-alu-elec-radial/dp/2917914) | 4 | C4,13,16-17 | min order 5 |
+
+Note: C2-3 (on the schematic) do not normally need to be fitted. They are marked as NF on the PCB.
 
 ## Semiconductors
 
@@ -55,10 +57,9 @@ All resistors are standard metal film (0.3W or 0.6W) 1%
 | 1x6 pin male header |  | 1 | J3 |  |
 | 1x3 pin male right angled header |  | 1 | J4 |  |
 | 2x20 pin female header | [Farnell 2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 1 | J5 | |
-| 1x3 pin male header |  | 1 | J6 |  Not fitted |
-| 1x1 pin male header |  | 2 | J7-8 |  Not fitted |
-| 1x2 pin male header |  | 2 | J9-10 |  Not fitted |
 |  |  |  |  |  |
+
+Note: J6-10 (on the schematic) do not need to be fitted. They are marked as NF on the PCB.
 
 ## Cable Assembly
 
