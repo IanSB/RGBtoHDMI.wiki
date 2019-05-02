@@ -38,12 +38,12 @@ All resistors are standard metal film (0.3W or 0.6W) 1%
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 74LVG1G66  |  | 1 | U1 |  |
-| LM319N |  | 3 | U2-4 |  |
+| SN74LVCDBVTG41G66  | [RS 662-2621](https://uk.rs-online.com/web/p/multiplexer-switch-ics/6622621) | 1 | U1 | min order 10 |
+| LM319N | [RS 533-5749](https://uk.rs-online.com/web/p/comparators/5335749) | 3 | U2-4 | TI or ST preferred |
 | XC9572XL-10VQG44C | [Farnell 2831287](https://uk.farnell.com/xilinx/xc9572xl-10vqg44c/cpld-flash-10ns-100mhz-vqfp-44/dp/2831287) | 1 | U5 | |
-| LE33CZ |  | 1 | U6 |  |
+| LE33CZ | [RS 686-9186](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/6869186) | 1 | U6 |  |
 
-| 3mm Green LED |  | 2 | D1-2 |  |
+| 3mm Green LED | [Farnell 1581123](https://uk.farnell.com/multicomp/mcl034gt/led-3mm-32-green/dp/1581123) | 2 | D1-2 |  |
 
 ## Sockets / Connectors
 
