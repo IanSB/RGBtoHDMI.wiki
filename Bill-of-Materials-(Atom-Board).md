@@ -7,6 +7,8 @@ https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
 
 ## Resistors
 
+All resistors are standard metal film (0.3W or 0.6W) 1%
+
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | 100R |  | 1 | R1 |  |
@@ -28,9 +30,9 @@ https://github.com/hoglet67/RGBtoHDMI/raw/dev/kicad_atom/v2/rgb-to-hdmi.pdf
 | 27pF ceramic |  | 2 | C2-3 | not fitted |
 | 47nF multilayer ceramic |  | 2 | C5-6 | 5mm pin spacing |
 | 100nF multilayer ceramic |  | 3 | C1,7-8 | 5mm pin spacing |
-| 100nF multilayer ceramic |  | 3 | C10-12 | axial |
+| 100nF multilayer axial ceramic | [Farnell 2860037](https://uk.farnell.com/vishay/a104m15x7rf5taa/cap-0-1-f-50v-20-x7r/dp/2860037) | 3 | C10-12 | min order 10 |
 | 100nF 0805 multilayer ceramic |  | 3 | C9,14-15 | surface mount |
-| 10uF >16V electrolytic |  | 4 | C4,13,16-17 |  |
+| 10uF >16V electrolytic | [Farnell 2917914](https://uk.farnell.com/panasonic/eca2am100i/cap-10uf-100v-alu-elec-radial/dp/2917914) | 4 | C4,13,16-17 | min order 5 |
 
 ## Semiconductors
 
