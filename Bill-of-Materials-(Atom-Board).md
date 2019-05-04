@@ -56,9 +56,9 @@ Note: C2-3 (on the schematic) do not normally need to be fitted. They are marked
 |-------------------|----------|----------|----------|-------|
 | 14 pin IC socket | [CPC SC06494](https://cpc.farnell.com/unbranded/634014/ic-socket-14-pin-0-3/dp/SC06494) | 3 |  |  |
 | 2x5 pin male box header |[CPC CN17031](https://cpc.farnell.com/wurth-elektronik/61201021621/header-2-54mm-vertical-10way/dp/CN17031) | 1 | J1 | |
-| 1x2 pin straight female 0.1" header |  | 1 | J2 | |
-| 1x6 pin straight male 0.1" header |  | 1 | J3 |  |
-| 1x3 pin right angled male 0.1" header  | [Farnell 1593458](https://uk.farnell.com/multicomp/2212s-02sg-85/receptacle-tht-vertical-2-54mm/dp/1593458) | 1 | J4 |  |
+| 1x2 pin straight female 0.1" header | [Farnell 1593411](https://uk.farnell.com/multicomp/2211s-02g/header-1-row-vert-2way/dp/1593411) | 1 | J2 | min order 50|
+| 1x6 pin straight male 0.1" header | [Farnell 1593415](https://uk.farnell.com/multicomp/2211s-06g/header-tht-vertical-2-54mm-6way/dp/1593415) | 1 | J3 |  min order 50 |
+| 1x3 pin right angled male 0.1" header  | [Farnell 2356177](https://uk.farnell.com/wurth-elektronik/61300311021/header-2-54mm-pin-tht-r-a-3way/dp/2356177) | 1 | J4 | min order 10 |
 | 2x20 pin straight female 0.1" header | [Farnell 2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 1 | J5 | |
 |  |  |  |  |  |
 
