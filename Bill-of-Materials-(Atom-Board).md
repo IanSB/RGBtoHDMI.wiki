@@ -45,7 +45,7 @@ Note: C2-3 (on the schematic) do not normally need to be fitted. They are marked
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| SN74LVC1G66DBVT  | [RS 662-2621](https://uk.rs-online.com/web/p/multiplexer-switch-ics/6622621) | 1 | U1 | min order 10 |
+| SN74LVC1G66DBV  | [RS 662-2621](https://uk.rs-online.com/web/p/multiplexer-switch-ics/6622621) | 1 | U1 | min order 10 |
 | LM319N | [RS 533-5749](https://uk.rs-online.com/web/p/comparators/5335749) | 3 | U2-4 | TI or ST preferred |
 | XC9572XL-10VQG44C | [Farnell 2831287](https://uk.farnell.com/xilinx/xc9572xl-10vqg44c/cpld-flash-10ns-100mhz-vqfp-44/dp/2831287) | 1 | U5 | |
 | LE33CZ | [RS 686-9186](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/6869186) | 1 | U6 |  |
