@@ -1,12 +1,18 @@
 ## Programming the RGBtoHDMI CPLD...
 
+These instructions apply to both the Atom and Beeb versions of RGB to HDMI. The adaptor board is referred to generically as the RGBtoHDMI hat, or just that hat.
+
+Download the latest JEDEC file:
+- for the Beeb Adapter board: [vhdl/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/master/vhdl/RGBtoHDMI.jed)
+- for the Atom Adapter board: [vhdl_atom/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/master/vhdl_atom/RGBtoHDMI.jed)
+
 Separate the RGBtoHDMI hat ("the hat") from the Pi Zero.
 
-On the hat, check for shorts between 5V and 0V (on the Molex connector), and between 3V3 and 0V (on the programming header). It would be a shame to blow up the Beeb or the Pi.....
+On the hat, check for shorts between 5V and 0V (on the Molex connector), and between 3V3 and 0V (on the programming header). It would be a shame to blow up the Atom/Beeb or the Pi.....
 
 Plug the Xilinx Platform Cable Programmer ("the programmer") into your PC's USB port.
 
-On the PC, make sure you have the RGBtoHDMI software folder available, and launch Xilinx iMPACT ("the programming software").
+Launch Xilinx iMPACT ("the programming software").
 
 It will ask "Do you want the system to automatically create and save a project file for you?". Click [No].
 
@@ -20,11 +26,13 @@ Plug the hat into a Pi Zero (this is needed to power the CPLD during programming
 
 (You can also, if you like, insert the SD card into the Pi and connect up the HDMI cable to a monitor, but neither of these are important for CPLD programming. It just means as soon as the CPLD is programmed, everything springs into life)
 
-Connect the RGB-to-Molex Cable from the Beeb's RGB socket to the RGBtoHDMI hat.
+Connect the cable from the Atom/Beeb to the RGBtoHDMI hat:
+- On the Atom this is a short 10-way IDC Cable that plugs into the Atom's PL4 socket
+- On the Beeb this is an RGB-to-Molex Cable that plugs into the Beeb's RGB socket
 
-Power up the Beeb.
+Power up the Atom/Beeb.
 
-At this point the status LED on the programmer should turn green. If it doesn't switch the Beeb off quickly because something is not right.
+At this point the status LED on the programmer should turn green. If it doesn't switch the Atom/Beeb off quickly because something is not right.
 
 In iMPACT, double clock on "Boundary Scan".
 
@@ -34,11 +42,11 @@ At this point a grey Xilinx chip should appear in the Boundary Scan panel, with 
 
 An "Auto Assign Configuration Files" dialog box will come up, click [Yes].
 
-Navigate to the RGBtoHDMI/vhdl folder and select the RGBtoHDMI.jed file then click [Open].
+Navigate to the JEDEC file you downloaded, select it, then click [Open].
 
 A "Device Programming Properties" dialog box will come up, click [OK] to select the defaults.
 
-Right-click on the green XIlinx chip and select the Program option.
+Right-click on the green Xilinx chip and select the Program option.
 
 Programming takes about 10 seconds, and ends with "Program Succeeded" banner in blue.
 
