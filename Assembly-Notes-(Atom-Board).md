@@ -31,10 +31,38 @@ IMPORTANT: MAKE SURE YOU PROGRAM THE RIGHT FILE (!!!!)
 
 CPLD programming instructions can be found [here](https://github.com/hoglet67/RGBtoHDMI/wiki/CPLD-Programming).
 
-
 ## Adjust and test
 
+
 Use the following program:
+```
+   10 GOSUB a
+   20 FOR A=#8000 TO #81FF
+   30 ?A=A
+   40 NEXT
+   50 LINK LL0
+   60aP=#2800
+   70 DIM LL10
+   80[
+   90:LL0
+  100 JSR #FE66
+  110 LDA #B002
+  120 AND @#F7
+  130 STA #B002
+  140 LDX @9
+  150 LDY @55
+  160:LL1
+  170 DEY
+  180 BNE LL1
+  190 DEX
+  200 BNE LL1
+  210 LDA #B002
+  220 ORA @#08
+  230 STA #B002
+  240 JMP LL0
+  250]
+  260 RETURN
+```
 
 ## Finalise the Case
 
