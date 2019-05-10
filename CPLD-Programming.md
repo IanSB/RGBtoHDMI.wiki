@@ -10,7 +10,7 @@ Download the latest JEDEC file (currently these links point to the dev branch):
 
 Separate the RGBtoHDMI hat ("the hat") from the Pi Zero.
 
-On the hat, use a meter to check for shorts between 5V and 0V (on the Molex connector), and between 3V3 and 0V (on the programming header). It would be a shame to blow up the Atom/Beeb or the Pi.....
+On the hat, use a meter to check for shorts between 5V and 0V (e.g. the video input connector), and between 3V3 and 0V (on the programming header). It would be a shame to blow up the Atom/Beeb or the Pi.....
 
 Plug the Xilinx Platform Cable Programmer ("the programmer") into your PC's USB port.
 
