@@ -5,6 +5,7 @@ These instructions apply to both the Atom and Beeb versions of RGB to HDMI. The 
 Download the latest JEDEC file (currently these links point to the dev branch):
 - for the Beeb Adapter board: [vhdl/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/dev/vhdl/RGBtoHDMI.jed)
 - for the Atom Adapter board: [vhdl_atom/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/dev/vhdl_atom/RGBtoHDMI.jed)
+(in githib you need to click on RAW, then do Save-As, and make sure the suffix is .jed)
 
 Separate the RGBtoHDMI hat ("the hat") from the Pi Zero.
 
