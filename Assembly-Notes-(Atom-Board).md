@@ -21,15 +21,16 @@ Assemble in the following order
 - Clean the board with IPA
 - finally mount the switches
 
+## Configure the Pi
+
+Basically just download and unzip the "Atom Video to HDMI Testers Release #1" from [here](https://github.com/hoglet67/RGBtoHDMI/releases) onto a blank FAT32 formatted SD Card.
+
 ## Program the CPLD
 
 IMPORTANT: MAKE SURE YOU PROGRAM THE RIGHT FILE (!!!!)
 
 CPLD programming instructions can be found [here](https://github.com/hoglet67/RGBtoHDMI/wiki/CPLD-Programming).
 
-## Configure and Fit the Pi
-
-Basically just download and unzip the "Atom Video to HDMI Testers Release #1" from [here](https://github.com/hoglet67/RGBtoHDMI/releases)
 
 ## Adjust and test
 
