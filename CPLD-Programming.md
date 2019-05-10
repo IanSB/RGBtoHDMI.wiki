@@ -1,6 +1,6 @@
 ## Programming the RGBtoHDMI CPLD...
 
-These instructions apply to both the Atom and Beeb versions of RGB to HDMI. The adaptor board is referred to generically as the RGBtoHDMI hat, or just that hat.
+These instructions apply to both the Atom and Beeb versions of RGB to HDMI. The adaptor board is referred to generically as the RGBtoHDMI hat, or just the hat.
 
 Download the latest JEDEC file (currently these links point to the dev branch):
 - for the Beeb Adapter board: [vhdl/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/dev/vhdl/RGBtoHDMI.jed)
