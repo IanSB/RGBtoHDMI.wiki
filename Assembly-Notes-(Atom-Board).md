@@ -25,9 +25,7 @@ Assemble in the following order
 
 IMPORTANT: MAKE SURE YOU PROGRAM THE RIGHT FILE (!!!!)
 
-General CPLD programming instructions can be found [here](https://github.com/hoglet67/RGBtoHDMI/wiki/CPLD-Programming).
-
-For the Atom Video to HDMI Board, use the JEDEC file [here](https://github.com/hoglet67/RGBtoHDMI/blob/dev/vhdl_atom/RGBtoHDMI.jed)
+CPLD programming instructions can be found [here](https://github.com/hoglet67/RGBtoHDMI/wiki/CPLD-Programming).
 
 ## Configure and Fit the Pi
 
