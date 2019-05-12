@@ -35,8 +35,8 @@ Here's a link to a [Farnell Search](https://uk.farnell.com/w/c/passive-component
 | 27pF ceramic |  | 2 | C2-3 | not normally fitted |
 | 47nF multilayer ceramic |  | 2 | C5-6 | 5mm pin spacing |
 | 100nF multilayer ceramic |  | 3 | C1,7-8 | 5mm pin spacing |
-| 100nF multilayer axial ceramic | [Farnell 2860037](https://uk.farnell.com/vishay/a104m15x7rf5taa/cap-0-1-f-50v-20-x7r/dp/2860037) | 3 | C10-12 | min order 10 |
-| 100nF 0805 multilayer ceramic | [Farnell 1907331](https://uk.farnell.com/tdk/c2012x7r2a104k125aa/cap-0-1-f-100v-10-x7r-0805/dp/1907331) | 4 | C9,14-15,18 | min order 5 |
+| 100nF multilayer axial ceramic | [Farnell 2860037](https://uk.farnell.com/vishay/a104m15x7rf5taa/cap-0-1-f-50v-20-x7r/dp/2860037) | 4 | C10-12,18 | min order 10 |
+| 100nF 0805 multilayer ceramic | [Farnell 1907331](https://uk.farnell.com/tdk/c2012x7r2a104k125aa/cap-0-1-f-100v-10-x7r-0805/dp/1907331) | 3 | C9,14-15 | min order 5 |
 | 10uF >16V electrolytic | [Farnell 2917914](https://uk.farnell.com/panasonic/eca2am100i/cap-10uf-100v-alu-elec-radial/dp/2917914) | 4 | C4,13,16-17 | min order 5 |
 
 Note: C2-3 (on the schematic) do not normally need to be fitted. They are marked as NF on the PCB.
