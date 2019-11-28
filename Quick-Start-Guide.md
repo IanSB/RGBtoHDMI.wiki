@@ -36,24 +36,27 @@ Switch on the Monitor first and select the HDMI input
 
 Switch on the Source Computer
 
-After about two seconds you should see the normal startup screen of your computer (probably slightly fuzzy):
+After about two seconds you should see the normal startup screen of your computer:
 [[images/quick_start/capture0.png]]
+Don't worry at this stage if the image is a bit fuzzy or jittery, we'll address that shortly.
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings:
 - the output Resolution that best matches the monitor you are using
 - the Scaling option (this impacts image quality)
 - the Profile for the source system (the default is the BBC Micro profile)
 
-This configuration is done through a series of on-screen menus operated by the three buttons on the "Hat":
+This is done through a series of on-screen menus operated by the three buttons on the "Hat":
 * a Menu/Select button (SW1)
 * a Up button (SW2)
 * a Down button (SW3)
 
 Note, depending on which way you hold your RGBtoHDMI, the default button assignments may feel awkward. The [[Reference Guide]] explains how to change these assignments.
 
-Start by pressing SW1 to bring up the main Menu:
+Start by pressing SW1 to bring up the Main Menu:
 
 [[images/quick_start/capture1.png]]
+
+All of the settings you need to change are located on the Main Menu.
 
 ## Configuring the Resolution setting
 
@@ -62,7 +65,7 @@ The "Resolution" setting controls the video format (resolution and refresh rate)
 Use SW2/SW3 to move the >< cursor down to the Resolution setting:
 [[images/quick_start/capture2.png]]
 
-Press SW1 again to change the initial value (Default@60Hz).
+Press SW1 again to change the value (Default@60Hz).
 
 Use SW2/SW3 to cycle through the possible values:
 * Default@60Hz
@@ -90,11 +93,11 @@ Use SW2/SW3 to cycle through the possible values:
 * 1920x1200@50Hz
 * 1920x1200@60Hz
 
-Choose a resolution that matches your monitor's native resolution. For example, if you have a Full HD monitor, pick 1920x1080. The refresh rate (@50Hz or @60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
+Choose a resolution that matches your monitor's native resolution. For example, if you have a Full-HD monitor, pick 1920x1080. The refresh rate (@50Hz or @60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
 
 [[images/quick_start/capture3.png]]
 
-The message at the top will indicate a reboot is required, but first we need to confure the Scaling and Profile
+A message at the top will indicate a reboot is required, but first we need to configure the Scaling setting and choose the Profile to use.
 
 ### Configuring the Scaling setting
 
@@ -109,25 +112,25 @@ A number of options are available:
 * Fill All / Soft
 * Fill All / Very Soft
 
-"Integer" scaling will try to map each input pixel onto a integer number of output pixels (normally 2x2). This gives a very sharp image and preserves the source aspect ratio. It may, however, result in horizontal black bars above and below the source image (letter-boxing).
+"Integer" scaling will try to map each input pixel to a integer number of output pixels (normally 2x2). This gives a very sharp image and preserves the source aspect ratio. It may, however, result in horizontal black bars above and below the source image (known as letter-boxing).
 
-"Fill 4:3" scaling tries to reduce this letter-boxing by allowing scaling by a non-integer number of pixels. It also preserves the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertial black bars on either side of the source image.
+"Fill 4:3" scaling tries to reduce this letter-boxing by allowing scaling by a non-integer number of pixels, while still preserving the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertial black bars on either side of the source image.
 
 "Fill 16:9" allows arbitrary scaling without any attempt to preserve aspect ratio. The source image will fill all of the display, but will likely appear too stretched.
 
-The actual re-scaling is performed by the GPU on the Pi, which supports several different algorithms. The "Sharp" / "Soft" / "Very Soft" selects which algorihm is used. Note: changes to this setting will not be visible until after the system has rebooted.
+The actual re-scaling is performed by the GPU on the Pi, which supports several different algorithms. The "Sharp" / "Soft" / "Very Soft" refer to which algorihm is used by the GPU. Note: changes to this setting will not be visible until after the system has rebooted.
 
-The default scaling setting is Integer/Sharp:
+The default scaling setting is "Integer/Sharp":
 [[images/quick_start/capture4.png]]
 
 This can, however, make the BBC's MODE 7 look slightly jagged, so if you prefer a more authentic look, then change the scaling setting to Integer/Soft:
 [[images/quick_start/capture5.png]]
 
-Note: the above description is somewhat simplified. In particular, there is interplay with the Source Size setting (Min/Half Way/Max/Auto) in the Preferences Menu, and the Min/Max Height/Width settings in Geometry Menu. For a fuller description, see the [[Reference Guide]] and the [[Tutorial on Adding a New Profile]].
+Note: the above description is somewhat simplified. In particular, there is interplay with the Source Size setting (Min/Half Way/Max/Auto) in the Preferences Menu, and the Min/Max Height/Width settings in Geometry Menu. For a more complete description, refer to the [[Reference Guide]] and the [[Tutorial on Adding a New Profile]].
 
-### Configuring the Profile
+### Select a Profile
 
-The "Profile" setting optimises the system for a particular source (e.g. a BBC Micro or a Spectrum). When you select a Profile, many of the settings on the other menus (especially Geometry and Sampling) will change to reflect the video format of that source. This allows the user to quickly configure the system, without needing to understand the technical details of each system.
+Each "Profile" optimises the system for a particular source (e.g. a BBC Micro or a ZX81). When you select a Profile, many of the settings on the other menus (especially Geometry and Sampling) will change to reflect the video format of that source. This allows the user to quickly configure the system, without needing to understand the technical details of each system.
 
 Currently we have profiles covering the following systems:
 * Amstrad CPC
@@ -142,21 +145,21 @@ Currently we have profiles covering the following systems:
 * ZX80
 * ZX81
 
-Choose the profile that matches you system:
+Choose the profile that matches your system:
 [[images/quick_start/capture6.png]]
 
 ### Rebooting
 
-After changing the Resolution and/or Scaling settings, you need to allow the system to reboot for these to take effect.
+After changing the Resolution and/or Scaling settings, you need to allow the system to reboot for these changes to take effect.
 
-This will happen automatically if you select Return to exit the Main Menu:
+This will happen automatically when you exit the Main Menu by selectinng the Return option:
 [[images/quick_start/capture7.png]]
 
-If for some reason you end up with a blank screen (because the settingyou chose are not compatible with your monitor), you can restore the defaults by holding down the Menu button (SW1) as the system boots. Hold the button down until the Pi's "Rainbow" screen apprears, wait a couple more seconds, then release it.
+If for some reason you end up with a blank screen (because the resolution you chose was not compatible with your monitor), you can restore the default Resolution by holding down the Menu button (SW1) as the Pi boots. Hold the button down until the Pi's "Rainbow" screen appears, wait a couple more seconds, then release it.
 
 ### Auto Calibration
 
-Once the system has rebooted, there is one final step you should perform: Auto Calibration. This optimizes the pixel sampling for your particular computer.
+Once the system has rebooted, there is one final step you should perform: Auto Calibration. This optimizes the pixel sampling for the exact timing of your particular computer.
 
 This is best performed in the highest resolution mode, with a reasonable about of text on the screen:
 
@@ -165,6 +168,8 @@ This is best performed in the highest resolution mode, with a reasonable about o
 Bring up the main menu again and select the Auto Calibration option:
 
 [[images/quick_start/capture9.png]]
+
+Note: On most systems you only need to perform Auto Calibration once. However, on the Beeb, you should perform Auto Calibration twice: once in MODE 0 (or 3), and again in MODE 7. This is because MODE 7 use different pixel clock to the other modes.
 
 ### Saving the Configuaration
 
@@ -180,9 +185,9 @@ Each Profile represents a reasonable starting point for that system type, but yo
 
 If you make additional changes, and you want these to be permenant, then you need to repeat the "Save Configuration" action. This will update the current Profile to include these changes· 
 
-Note: The "Save Configuration" action applies only to the current profile. If you use several machines (with different profiles) and, for example, want to enable visible scan lines in all of the, you will need to make the change and repeat "Save Configuration" on each profile in turn. 
+Note: The "Save Configuration" action applies only to the current profile. If you use several machines (with different profiles) and wanted to enable visible scan lines in all of them, you would need to make the change and repeat "Save Configuration" on each profile in turn. 
 
-If at any time you want to revert back to the original version of the current Profile (with all of your changes removed), then select the "Restore Default Configuration". Again, this affects only the current Profile.
+If at any time you want to revert back to the original version of the current Profile (with all of your changes removed), then select the "Restore Default Configuration" action. Again, this affects only the current Profile.
 
 ## Documentation
 
@@ -192,6 +197,3 @@ The following documentation is available (or will be soon):
 [[Hardware Guide]]
 [[Reference Guide]]
 [[Tutorial on Adding a New Profile]]
-
-
-
