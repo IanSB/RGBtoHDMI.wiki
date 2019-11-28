@@ -101,43 +101,21 @@ A number of options are available:
 * Fill All / Soft
 * Fill All / Very Soft
 
-"Integer" scaling will try to map each input pixel onto a integer number of output pixels (normally 2x2). This gives a very sharp image and preserves the source aspect ratio. It may, however, result in horizontal black bars above and below the image (letter-boxing).
+"Integer" scaling will try to map each input pixel onto a integer number of output pixels (normally 2x2). This gives a very sharp image and preserves the source aspect ratio. It may, however, result in horizontal black bars above and below the source image (letter-boxing).
 
-"Fill 4:3" tries
+"Fill 4:3" scaling tries to reduce this letter-boxing by allowing scaling by a non-integer number of pixels. It also preserves the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertial black bars on either side of the source image.
 
+"Fill 16:9" allows arbitrary scaling without any attempt to preserve aspect ratio. The source image will fill all of the display, but will likely appear too stretched.
 
-tries to reduce (or eliminate) this letter-boxing, by allowing scaling by a non-integer number of pixels. It also preserves the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertial black bars on either side of the image.
+Note: the above description is somewhat simplified. For a fuller description, see the [[Reference Guide]] and the [[Tutorial on Adding a New Profile]].
 
-"Fill 16:9" allows arbitrary scaling without any attempt to preserve aspect ratio. The image will fill all of a 16:9 monitor
+### Configuring the Profile
 
-with no constraints at all, so the image 
+### Rebooting
 
-will fill all of the screen.
+### Auto Calibration
 
-If the source is 4:3 aspect ratio
-
-
-allows scaling to a non-integer nuber of pixels.
-
-
-
-
-, and will maintain the original aspect ratio 
-
-, and will maintain the original aspect ratio.
-
-If you prefer a very crisp/sharp picture, 
-The Integer option
-
-
-The Integer options
-
-This is a matter of personal preference.
-
-The Integer options
-
-
-
+### Saving the Configuaration
 
 ## Documentation
 
