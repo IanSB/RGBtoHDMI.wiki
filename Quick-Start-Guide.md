@@ -193,7 +193,7 @@ If at any time you want to revert back to the original version of the current Pr
 
 The following documentation is available (or will be soon):
 
-[[Quick Start Guide]] (this document)
-[[Hardware Guide]]
-[[Reference Guide]]
-[[Tutorial on Adding a New Profile]]
+- [[Quick Start Guide]] (this document)
+- [[Hardware Guide]]
+- [[Reference Guide]]
+- [[Tutorial on Adding a New Profile]]
