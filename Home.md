@@ -24,7 +24,7 @@ RGBtoHDMI is currently at the prototype stage - just 10 have been hand-built and
 
 [[Preliminary User Guide (Dec 2018)]]
 
-[[Preliminary User Guide (July 2018)]]
+[[Preliminary User Guide (Jul 2018)]]
 
 
 ## Support
