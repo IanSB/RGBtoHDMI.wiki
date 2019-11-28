@@ -1,6 +1,8 @@
-# RGB to HDMI Hardware Guide
+# Hardware Guide
 
-# Overview
+:warning: Under Construction
+
+## Overview
 
 Currently there are three hardware implementations of RGBtoHDMI.
 
