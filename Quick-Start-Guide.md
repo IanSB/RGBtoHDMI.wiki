@@ -58,7 +58,7 @@ Start by pressing SW1 to bring up the Main Menu:
 
 All of the settings you need to change are located on the Main Menu.
 
-## Configuring the Resolution setting
+### Configuring the Resolution setting
 
 The "Resolution" setting controls the video format (resolution and refresh rate) the Pi outputs to your monitor.
 
@@ -128,7 +128,7 @@ This can, however, make the BBC's MODE 7 look slightly jagged, so if you prefer 
 
 Note: the above description is somewhat simplified. In particular, there is interplay with the Source Size setting (Min/Half Way/Max/Auto) in the Preferences Menu, and the Min/Max Height/Width settings in Geometry Menu. For a more complete description, refer to the [[Reference Guide]] and the [[Tutorial on Adding a New Profile]].
 
-### Select a Profile
+### Selecting a Profile
 
 Each "Profile" optimises the system for a particular source (e.g. a BBC Micro or a ZX81). When you select a Profile, many of the settings on the other menus (especially Geometry and Sampling) will change to reflect the video format of that source. This allows the user to quickly configure the system, without needing to understand the technical details of each system.
 
