@@ -4,18 +4,20 @@
 
 [[images/IMG_1390.JPG]]
 
-The RGBtoHDMI interface is a high quality HDMI video convertor for retro computers. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample a wide range of non-standard video formats to give a pixel-perfect rendition. It was originally designed for the BBC Micro, but has been extended to support a wide range of systems through the use of Profiles.
+The RGBtoHDMI interface is a high quality HDMI video convertor for retro computers. The interface comprises a Raspberry Pi Zero and a specially designed "Hat" containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to precisely sample a wide range of non-standard video formats to give a pixel-perfect rendition. It was originally designed for the BBC Micro, but has now been extended to support a wide range of systems through the use of Profiles.
 
 There are currently three different hardware implementations of RGBtoHDMI:
-- The original 2018 "Beeb" RGBtoHDMI.
-- The original 2018 "Atom" RGBtoHDMI.
-- The new 2019 "Generic" RGBtoHDMI with optional analog front end.
+- The original 2018 "Beeb" RGBtoHDMI (hoglet)
+- The original 2018 "Atom" RGBtoHDMI (hoglet)
+- The new 2019 "Generic" RGBtoHDMI with optional analog front end (IanB)
 
 All of these are supported by a common software release for the Pi.
 
 For more details on the available hardware, see the [[Hardware Guide]].
 
 ## Getting Started
+
+This section covers the software installation and initial setup of RGBtoHDMI.
 
 ### Installing the software
 
@@ -28,10 +30,13 @@ Using a PC or MAC:
 
 ### Powering On
 
-* :warning: When using the original (2018) Beeb/Atom versions of RGBtoHDMI, the Pi is powered by the RGBtoHDMI adapter (which is powered by the Beeb/Atom). Do not power the Pi from a separate power supply.
-* Switch on the Monitor first and select the HDMI input
-* Switch on the Source Coumputer
-* After about two seconds you should see the normal startup screen (probably slightly fuzzy):
+:warning: When using the original (2018) Beeb/Atom versions of RGBtoHDMI, the Pi is powered by the RGBtoHDMI adapter (which is powered by the Beeb/Atom). Do not power the Pi from a separate power supply.
+
+Switch on the Monitor first and select the HDMI input
+
+Switch on the Source Computer
+
+After about two seconds you should see the normal startup screen (probably slightly fuzzy):
 [[images/quick_start/capture0.png]]
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings to:
