@@ -15,7 +15,7 @@ Either here, or in the Adding a new Profile Tutorial, we need some diagrams that
 
 ## Info Menu
 
-TODO: Add Screen Capture
+[[images/reference/info.png]]
 
 ### Calibration Summary
 
