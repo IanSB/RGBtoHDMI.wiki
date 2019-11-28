@@ -37,72 +37,104 @@ The first time RGBtoHDMI is used, it's necessary to configure a few settings to:
 - choose a Profile for the source system (the default is the BBC Micro profile)
 
 Configuration of RGBtoHDMI is done through a series of on-screen menus operated by the three buttons:
-- a Menu/Select button (SW1)
-- a Up button (SW2)
-- a Down button (SW3)
+* a Menu/Select button (SW1)
+* a Up button (SW2)
+* a Down button (SW3)
 
 Depending on which way you hold your RGBtoHDMI, the default button assignments may feel awkward. The [[Reference Guide]] explains how to change these assignments.
 
-* Press SW1 to bring up the main Menu:
+Press SW1 to bring up the main Menu:
 
 [[images/quick_start/capture1.png]]
 
-## Configuring the Resolution
+## Configuring the Resolution setting
 
-The "Resolution" setting controls the video format the Pi outputs to your monitor.
+The "Resolution" setting controls the video format (resolution and refresh rate) the Pi outputs to your monitor.
 
-* Using SW2/SW3 move down to the Resolution setting:
+Use SW2/SW3 to move the >< cursor down to the Resolution setting:
 [[images/quick_start/capture2.png]]
 
-* Press SW1 again to indicate you want to change the current value (Default@60Hz). You the use SW2/SW3 to cycle through the possible values:
-   * Default@60Hz
-   * 640x480@50Hz
-   * 640x480@60Hz
-   * 720x576@50Hz
-   * 800x600@50Hz
-   * 800x600@60Hz
-   * 1024x600@50Hz
-   * 1024x600@60Hz
-   * 1024x768@50Hz
-   * 1024x768@60Hz
-   * 1280x1024@50Hz
-   * 1280x1024@60Hz
-   * 1280x720@50Hz
-   * 1280x720@60Hz
-   * 1280x800@50Hz
-   * 1280x800@60Hz
-   * 1368x768@50Hz
-   * 1368x768@60Hz
-   * 1600x1200@50Hz
-   * 1600x1200@60Hz
-   * 1920x1080@50Hz
-   * 1920x1080@60Hz
-   * 1920x1200@50Hz
-   * 1920x1200@60Hz
+Press SW1 again to change the initial value (Default@60Hz).
 
-* Choose a resolution that matches your monitor's native resolution. For example, if you have a Full HD monitor, pick 1920x1080. The refresh rate (@50Hz or @60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
+Use SW2/SW3 to cycle through the possible values:
+* Default@60Hz
+* 640x480@50Hz
+* 640x480@60Hz
+* 720x576@50Hz
+* 800x600@50Hz
+* 800x600@60Hz
+* 1024x600@50Hz
+* 1024x600@60Hz
+* 1024x768@50Hz
+* 1024x768@60Hz
+* 1280x1024@50Hz
+* 1280x1024@60Hz
+* 1280x720@50Hz
+* 1280x720@60Hz
+* 1280x800@50Hz
+* 1280x800@60Hz
+* 1368x768@50Hz
+* 1368x768@60Hz
+* 1600x1200@50Hz
+* 1600x1200@60Hz
+* 1920x1080@50Hz
+* 1920x1080@60Hz
+* 1920x1200@50Hz
+* 1920x1200@60Hz
+
+Choose a resolution that matches your monitor's native resolution. For example, if you have a Full HD monitor, pick 1920x1080. The refresh rate (@50Hz or @60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
 
 [[images/quick_start/capture3.png]]
 
 The message at the top will indicate a reboot is required, but first we need to confure the Scaling and Profile
 
-### Configuring the Scaling
+### Configuring the Scaling setting
 
-The "Scaling" setting controls how the GPU in the Pi will up-scale the source video to the required output resolution:
+The "Scaling" setting controls how the GPU in the Pi will up-scale the source video to the required output resolution.
+
+A number of options are available:
+* Integer / Sharp
+* Integer / Soft
+* Integer / Very Soft
+* Fill 4:3 / Soft
+* Fill 4:3 / Very Soft
+* Fill All / Soft
+* Fill All / Very Soft
+
+"Integer" scaling will try to map each input pixel onto a integer number of output pixels (normally 2x2). This gives a very sharp image and preserves the source aspect ratio. It may, however, result in horizontal black bars above and below the image (letter-boxing).
+
+"Fill 4:3" tries
 
 
-, and pick the @50Hz or @60Hz that matches the refresh rate of
+tries to reduce (or eliminate) this letter-boxing, by allowing scaling by a non-integer number of pixels. It also preserves the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertial black bars on either side of the image.
 
-Initial value (Default@60Hz) is typically your monitor's preferred resolution fo
+"Fill 16:9" allows arbitrary scaling without any attempt to preserve aspect ratio. The image will fill all of a 16:9 monitor
+
+with no constraints at all, so the image 
+
+will fill all of the screen.
+
+If the source is 4:3 aspect ratio
+
+
+allows scaling to a non-integer nuber of pixels.
 
 
 
-## Configuring the software
+
+, and will maintain the original aspect ratio 
+
+, and will maintain the original aspect ratio.
+
+If you prefer a very crisp/sharp picture, 
+The Integer option
 
 
+The Integer options
 
-This section will help you get started with installing and configuring the software:
+This is a matter of personal preference.
 
+The Integer options
 
 
 
