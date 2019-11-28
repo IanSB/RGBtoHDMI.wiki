@@ -18,7 +18,11 @@ RGBtoHDMI is currently at the prototype stage - just 10 have been hand-built and
 
 [Release Statistics](http://www.somsubhra.com/github-release-stats/?username=hoglet67&repository=RGBtoHDMI)
 
-## Documentation
+## Documentation for current release
+
+## Documentation for previous reeases
+
+[[RGBtoHDMI User Guide (v2)]]
 
 [[RGBtoHDMI User Guide (v1)]]
 
