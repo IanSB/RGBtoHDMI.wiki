@@ -29,8 +29,7 @@ Using a PC or MAC:
 * :warning: When using the original (2018) Beeb/Atom versions of RGBtoHDMI, the Pi is powered by the RGBtoHDMI adapter (which is powered by the Beeb/Atom). Do not power the Pi from a separate power supply.
 * Switch on the Monitor first and select the HDMI input
 * Switch on the Source Coumputer
-* After about two seconds you should see the normal startup screen (probably slightly fuzzy)
-
+* After about two seconds you should see the normal startup screen (probably slightly fuzzy):
 [[images/quick_start/capture0.png]]
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings to:
@@ -44,9 +43,57 @@ Configuration of RGBtoHDMI is done through a series of on-screen menus operated 
 
 Depending on which way you hold your RGBtoHDMI, the default button assignments may feel awkward. The [[Reference Guide]] explains how to change these assignments.
 
+* Press SW1 to bring up the main Menu:
+
+[[images/quick_start/capture1.png]]
+
 ## Configuring the Resolution
 
-* Press SW1 to bring up the main Menu
+The "Resolution" setting controls the video format the Pi outputs to your monitor.
+
+* Using SW2/SW3 move down to the Resolution setting:
+[[images/quick_start/capture2.png]]
+
+* Press SW1 again to indicate you want to change the current value (Default@60Hz). You the use SW2/SW3 to cycle through the possible values:
+   * Default@60Hz
+   * 640x480@50Hz
+   * 640x480@60Hz
+   * 720x576@50Hz
+   * 800x600@50Hz
+   * 800x600@60Hz
+   * 1024x600@50Hz
+   * 1024x600@60Hz
+   * 1024x768@50Hz
+   * 1024x768@60Hz
+   * 1280x1024@50Hz
+   * 1280x1024@60Hz
+   * 1280x720@50Hz
+   * 1280x720@60Hz
+   * 1280x800@50Hz
+   * 1280x800@60Hz
+   * 1368x768@50Hz
+   * 1368x768@60Hz
+   * 1600x1200@50Hz
+   * 1600x1200@60Hz
+   * 1920x1080@50Hz
+   * 1920x1080@60Hz
+   * 1920x1200@50Hz
+   * 1920x1200@60Hz
+
+* Choose a resolution that matches your monitor's native resolution. For example, if you have a Full HD monitor, pick 1920x1080. The refresh rate (@50Hz or @60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
+
+[[images/quick_start/capture3.png]]
+
+The message at the top will indicate a reboot is required, but first we need to confure the Scaling and Profile
+
+### Configuring the Scaling
+
+The "Scaling" setting controls how the GPU in the Pi will up-scale the source video to the required output resolution:
+
+
+, and pick the @50Hz or @60Hz that matches the refresh rate of
+
+Initial value (Default@60Hz) is typically your monitor's preferred resolution fo
 
 
 
