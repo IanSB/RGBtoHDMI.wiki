@@ -1,30 +1,40 @@
-# Under construction
+# Tutorial on Adding a New Profile
 
-Should cover the following topics:
+:warning: Under Construction
 
-* Core Concepts
+## Core Concepts
 
+It's important to understand:
    * Min / Max capture area
    * Source Size
    * Scaling
 
-* Profile file format
+_Not sure if that's best explained here, or in the [[Reference Guide]]_
 
-   * Custom.txt:
+## Profile file format
+
+* Custom.txt:
 ```
 sampling=0,3,3,3,3,3,3,3,0,6,5,0,0,0,0,0,0
 geometry=152,21,672,270,672,270,1,8,16000000,1024,0,312,4,0
 ```
+* Correspondance to Sampling and Geometry Menus
+* Inheritance of settings
 
-   * Correspondance to Sampling and Geometry Menus
+_Another question: should we ever be expecting a user to edit these files manually. The only setting that's a little tricky to set accurately in the UI is the clock frequency. Thoughts Ian?_
 
-   * Inheritance of settings
+## General Approach
 
-* Initially you need to lookup and manually set:
+Start by copying Profiles/Custom.txt to MyProfile.txt
 
+Manually edit the following geometry settings:
    * Clock Frequency
    * Line Length
    * Lines per Frame
    * Min H Width / V Height
 
-* Then play around in the geometry menu until you get it right! 
+The challenge is identifying which numbers in the geometry= param correspond to these.
+
+Startup the system and select the new profile.
+
+Then play around in the geometry menu until you get it right!
