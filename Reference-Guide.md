@@ -43,7 +43,7 @@ TODO: Add Screen Capture
 
 ## Preferences Menu
 
-TODO: Add Screen Capture
+[[images/reference/preferences.png]]
 
 ### Palette
 
@@ -90,9 +90,9 @@ _Values: Auto / Max / Halfway / Min_
 
 _Values: Off / On_
 
-## Preferences Menu
+## Settings Menu
 
-TODO: Add Screen Capture
+[[images/reference/settings.png]]
 
 ### Font Size
 
@@ -137,7 +137,7 @@ TODO: We should drop this from the OSD, as it gets save per-profile wich is very
 
 ## Geometry Menu
 
-TODO: Add Screen Capture
+[[images/reference/geometry.png]]
 
 ### H Offset
 
@@ -221,7 +221,7 @@ _Values: Off / On_
 
 ## Sampling Menu (Beeb and Generic/Digital)
 
-TODO: Add Screen Capture
+[[images/reference/sampling_beeb.png]]
 
 The contents of the sampling menu differ depending on which implementation of the RGBtoHDMI you have. This section describes the Beeb and Generic versions.
 
