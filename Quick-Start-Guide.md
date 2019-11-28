@@ -90,7 +90,7 @@ The message at the top will indicate a reboot is required, but first we need to 
 
 ### Configuring the Scaling setting
 
-The "Scaling" setting controls how the GPU in the Pi will up-scale the source video to the required output resolution.
+The "Scaling" setting controls how the source image is up-scaled to the required output resolution.
 
 A number of options are available:
 * Integer / Sharp
@@ -107,15 +107,74 @@ A number of options are available:
 
 "Fill 16:9" allows arbitrary scaling without any attempt to preserve aspect ratio. The source image will fill all of the display, but will likely appear too stretched.
 
-Note: the above description is somewhat simplified. For a fuller description, see the [[Reference Guide]] and the [[Tutorial on Adding a New Profile]].
+The actual re-scaling is performed by the GPU on the Pi, which supports several different algorithms. The "Sharp" / "Soft" / "Very Soft" selects which algorihm is used. Note: changes to this setting will not be visible until after the system has rebooted.
+
+The default scaling setting is Integer/Sharp:
+[[images/quick_start/capture4.png]]
+
+This can, however, make the BBC's MODE 7 look slightly jagged, so if you prefer a more authentic look, then change the scaling setting to Integer/Soft:
+[[images/quick_start/capture5.png]]
+
+Note: the above description is somewhat simplified. In particular, there is interplay with the Source Size setting (Min/Half Way/Max/Auto) in the Preferences Menu, and the Min/Max Height/Width settings in Geometry Menu. For a fuller description, see the [[Reference Guide]] and the [[Tutorial on Adding a New Profile]].
 
 ### Configuring the Profile
 
+The "Profile" setting optimises the system for a particular source (e.g. a BBC Micro or a Spectrum). When you select a Profile, many of the settings on the other menus (especially Geometry and Sampling) will change to reflect the video format of that source. This allows the user to quickly configure the system, without needing to understand the technical details of each system.
+
+Currently we have profiles covering the following systems:
+* Amstrad CPC
+* Atom
+* BBC Micro
+* Electron
+* IBM PC - MGA
+* IBM PC - EGA
+* IBM PC - VGA
+* Oric
+* UK101
+* ZX80
+* ZX81
+
+Choose the profile that matches you system:
+[[images/quick_start/capture6.png]]
+
 ### Rebooting
+
+After changing the Resolution and/or Scaling settings, you need to allow the system to reboot for these to take effect.
+
+This will happen automatically if you select Return to exit the Main Menu:
+[[images/quick_start/capture7.png]]
+
+If for some reason you end up with a blank screen (because the settingyou chose are not compatible with your monitor), you can restore the defaults by holding down the Menu button (SW1) as the system boots. Hold the button down until the Pi's "Rainbow" screen apprears, wait a couple more seconds, then release it.
 
 ### Auto Calibration
 
+Once the system has rebooted, there is one final step you should perform: Auto Calibration. This optimizes the pixel sampling for your particular computer.
+
+This is best performed in the highest resolution mode, with a reasonable about of text on the screen:
+
+[[images/quick_start/capture8.png]]
+
+Bring up the main menu again and select the Auto Calibration option:
+
+[[images/quick_start/capture9.png]]
+
 ### Saving the Configuaration
+
+After performing Auto Calibration, or indeed after changing any other settings, you need to select the "Save Configuration" option to make the changes permenant:
+[[images/quick_start/capture10.png]]
+
+Finally, select Return to close the menu:
+[[images/quick_start/capture11.png]]
+
+### Further Customizations
+
+Each Profile represents a reasonable starting point for that system type, but you may want to make further changes. For example, turning on visible scan lines, selecting a border colour, or changing the default palette.
+
+If you make additional changes, and you want these to be permenant, then you need to repeat the "Save Configuration" action. This will update the current Profile to include these changes· 
+
+Note: The "Save Configuration" action applies only to the current profile. If you use several machines (with different profiles) and, for example, want to enable visible scan lines in all of the, you will need to make the change and repeat "Save Configuration" on each profile in turn. 
+
+If at any time you want to revert back to the original version of the current Profile (with all of your changes removed), then select the "Restore Default Configuration". Again, this affects only the current Profile.
 
 ## Documentation
 
