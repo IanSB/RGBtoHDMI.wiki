@@ -36,7 +36,7 @@ Switch on the Monitor first and select the HDMI input
 
 Switch on the Source Computer
 
-After about two seconds you should see the normal startup screen (probably slightly fuzzy):
+After about two seconds you should see the normal startup screen of your computer (probably slightly fuzzy):
 [[images/quick_start/capture0.png]]
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings to:
