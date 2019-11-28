@@ -39,18 +39,19 @@ Switch on the Source Computer
 After about two seconds you should see the normal startup screen of your computer (probably slightly fuzzy):
 [[images/quick_start/capture0.png]]
 
-The first time RGBtoHDMI is used, it's necessary to configure a few settings to:
-- choose an output Resoution that best matches the monitor you are using
-- choose a Profile for the source system (the default is the BBC Micro profile)
+The first time RGBtoHDMI is used, it's necessary to configure a few settings:
+- the output Resolution that best matches the monitor you are using
+- the Scaling option (this impacts image quality)
+- the Profile for the source system (the default is the BBC Micro profile)
 
-Configuration of RGBtoHDMI is done through a series of on-screen menus operated by the three buttons:
+This configuration is done through a series of on-screen menus operated by the three buttons on the "Hat":
 * a Menu/Select button (SW1)
 * a Up button (SW2)
 * a Down button (SW3)
 
-Depending on which way you hold your RGBtoHDMI, the default button assignments may feel awkward. The [[Reference Guide]] explains how to change these assignments.
+Note, depending on which way you hold your RGBtoHDMI, the default button assignments may feel awkward. The [[Reference Guide]] explains how to change these assignments.
 
-Press SW1 to bring up the main Menu:
+Start by pressing SW1 to bring up the main Menu:
 
 [[images/quick_start/capture1.png]]
 
