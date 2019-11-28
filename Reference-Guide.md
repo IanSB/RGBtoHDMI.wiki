@@ -19,27 +19,27 @@ Either here, or in the Adding a new Profile Tutorial, we need some diagrams that
 
 ### Calibration Summary
 
-TODO: Add Screen Capture
+[[images/reference/info_cal_summary.png]]
 
 ### Calibration Detail
 
-TODO: Add Screen Capture
+[[images/reference/info_cal_details.png]]
 
 ### Calibration Raw
 
-TODO: Add Screen Capture
+[[images/reference/info_cal_raw.png]]
 
 ### Firmware Version
 
-TODO: Add Screen Capture
+[[images/reference/info_firmware_version.png]]
 
 ### Credits
 
-TODO: Add Screen Capture
+[[images/reference/info_credits.png]]
 
 ### Update CPLD Menu
 
-TODO: Add Screen Capture
+[[images/reference/info_update_cpld.png]]
 
 ## Preferences Menu
 
