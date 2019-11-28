@@ -31,7 +31,7 @@ Using a PC or MAC:
 * Switch on the Source Coumputer
 * After about two seconds you should see the normal startup screen (probably slightly fuzzy)
 
-TODO: PHOTO
+[[images/quick_start/capture0.png]]
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings to:
 - choose an output Resoution that best matches the monitor you are using
