@@ -122,8 +122,6 @@ _Values: Slow (333PPM) / Medium (1000PPM) / Fast (2000PPM)_
 
 _Values: -5% to +5% / Full Range / Upto 260MHz_
 
-TODO: Label in code is "Up to 260Mhz" and needs tweaking
-
 ### Num Buffers
 
 _Values: 0-3_
