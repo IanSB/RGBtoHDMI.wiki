@@ -114,9 +114,9 @@ A number of options are available:
 * Fill All / Soft
 * Fill All / Very Soft
 
-"Integer" scaling will try to map each input pixel to a integer number of output pixels (normally 2x2). This gives a very sharp image and preserves the source aspect ratio. It may, however, result in horizontal black bars above and below the source image (known as letter-boxing).
+"Integer" scaling will map each input pixel to an integer number of output pixels (e.g. 2x4). This gives a very sharp image and preserves the source aspect ratio. It may, however, result in black borders around the source image. The best results for Integer scaling with BBC, Amstrad CPC or PC computers are obtained with monitors of 1920x1080, 1920x1200, 1600x1200 or 800x600 resolution.
 
-"Fill 4:3" scaling tries to reduce this letter-boxing by allowing scaling by a non-integer number of pixels, while still preserving the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertial black bars on either side of the source image.
+"Fill 4:3" scaling reduces or eliminates any black borders by allowing scaling by a non-integer number of pixels, while still preserving the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertical black bars on either side of the source image.
 
 "Fill 16:9" allows arbitrary scaling without any attempt to preserve aspect ratio. The source image will fill all of the display, but will likely appear too stretched.
 
