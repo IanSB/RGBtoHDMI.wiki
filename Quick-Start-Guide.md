@@ -140,9 +140,11 @@ Currently we have profiles covering the following systems:
 * BBC Micro
 * Electron
 * IBM PC - MGA
-* IBM PC - EGA
-* IBM PC - VGA
+* IBM PC - CGA
+* IBM PC - EGA (Also EGA+ VGA style resolutions)
 * Oric
+* QL
+* Spectrum
 * UK101
 * ZX80
 * ZX81
