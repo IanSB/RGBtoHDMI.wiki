@@ -17,6 +17,10 @@ Either here, or in the Adding a new Profile Tutorial, we need some diagrams that
 
 [[images/reference/info.png]]
 
+### Source Summary
+
+[[images/reference/info_source_summary.png]]
+
 ### Calibration Summary
 
 [[images/reference/info_cal_summary.png]]
@@ -220,6 +224,8 @@ _Values: Off / On_
 ## Sampling Menu (Beeb and Generic/Digital)
 
 [[images/reference/sampling_beeb.png]]
+
+[[images/reference/sampling_analog_rgb.png]]
 
 The contents of the sampling menu differ depending on which implementation of the RGBtoHDMI you have. This section describes the Beeb and Generic versions.
 
