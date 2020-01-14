@@ -118,9 +118,9 @@ A number of options are available:
 
 "Fill 4:3" scaling reduces or eliminates any black borders by allowing scaling by a non-integer number of pixels, while still preserving the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertical black bars on either side of the source image.
 
-"Fill 16:9" allows arbitrary scaling without any attempt to preserve aspect ratio. The source image will fill all of the display, but will likely appear too stretched.
+"Fill All" allows arbitrary scaling without any attempt to preserve aspect ratio. The source image will fill all of the display, but will likely appear too stretched.
 
-The actual re-scaling is performed by the GPU on the Pi, which supports several different algorithms. The "Sharp" / "Soft" / "Very Soft" refer to which algorihm is used by the GPU. Note: changes to this setting will not be visible until after the system has rebooted.
+The actual re-scaling is performed by the GPU on the Pi, which supports several different algorithms. The "Sharp" / "Soft" / "Very Soft" refer to which algorithm is used by the GPU. Note: changes to this setting will not be visible until after the system has rebooted.
 
 The default scaling setting is "Integer/Sharp":
 [[images/quick_start/capture4.png]]
@@ -128,7 +128,7 @@ The default scaling setting is "Integer/Sharp":
 This can, however, make the BBC's MODE 7 look slightly jagged, so if you prefer a more authentic look, then change the scaling setting to Integer/Soft:
 [[images/quick_start/capture5.png]]
 
-Note: the above description is somewhat simplified. In particular, there is interplay with the Source Size setting (Min/Half Way/Max/Auto) in the Preferences Menu, and the Min/Max Height/Width settings in Geometry Menu. For a more complete description, refer to the [[Reference Guide]] and the [[Tutorial on Adding a New Profile]].
+Note: the above description is somewhat simplified. In particular, there is interplay with the Overscan setting (Min/Half Way/Max/Auto) in the Preferences Menu, and the Min/Max Height/Width settings in Geometry Menu. For a more complete description, refer to the [[Reference Guide]] and the [[Tutorial on Adding a New Profile]].
 
 ### Selecting a Profile
 
@@ -138,13 +138,18 @@ Currently we have profiles covering the following systems:
 * Amstrad CPC
 * Atom
 * BBC Micro
+* Camputers Lynx
+* Colour Genie
+* Dragon 32
 * Electron
 * IBM PC - MGA
 * IBM PC - CGA
 * IBM PC - EGA (Also EGA+ VGA style resolutions)
-* Oric
+* Ohio Superboard
+* Oric/Atmos
 * QL
 * Spectrum
+* Tandy Color Computer
 * UK101
 * ZX80
 * ZX81
@@ -156,7 +161,7 @@ Choose the profile that matches your system:
 
 After changing the Resolution and/or Scaling settings, you need to allow the system to reboot for these changes to take effect.
 
-This will happen automatically when you exit the Main Menu by selectinng the Return option:
+This will happen automatically when you exit the Main Menu by selecting the Return option:
 [[images/quick_start/capture7.png]]
 
 If for some reason you end up with a blank screen (because the resolution you chose was not compatible with your monitor), you can restore the default Resolution by holding down the Menu button (SW1) as the Pi boots. Hold the button down until the Pi's "Rainbow" screen appears, wait a couple more seconds, then release it.
