@@ -10,7 +10,7 @@ Quite short, purpose of this guide, other documentation.
 
 Either here, or in the Adding a new Profile Tutorial, we need some diagrams that cover:
 - Capture areas (H/V Offset and Min/Max Width/Height)
-- Source Size (Min/Half-Way/Max/Auto)
+- Overscan (Min/Half-Way/Max/Auto)
 - Scaling (Integer/Fill 4:3/Fill All)
 
 ## Info Menu
@@ -57,7 +57,7 @@ _Values: Normal / Monochrome / Green / Amber_
 
 ### Output Invert
 
-_Values: Off / On_
+_Values: Normal / RGB/YUV / G/Y_
 
 ### Border Colour
 
@@ -86,14 +86,21 @@ _Values:_
 * Simple Motion 4
 * Advanced Motion
 
-### Source Size
+### Mode 7 Int.Scaling
+
+_Values: Uneven (Force4:3) / Even_
+
+### Normal Int.Scaling
+
+_Values: Even (4:3) / Uneven_
+
+### Overscan
 
 _Values: Auto / Max / Halfway / Min_
 
 ### ScreenCap Scaling
 
 _Values: Off / On_
-
 ## Settings Menu
 
 [[images/reference/settings.png]]
@@ -101,10 +108,6 @@ _Values: Off / On_
 ### Font Size
 
 _Values: Always 8x8 / Auto 12x20 4bpp / Auto 12x20 8bpp_ 
-
-### V Sync Type
-
-_Values: Standard / Alt (Electron)_
  
 ### V Sync Indicator
 
@@ -151,23 +154,19 @@ _Values: 0-512_
 
 ### Min H Width
 
-_Values: 200-1920_
+_Values: 100-1920_
 
 ### Min V Height
 
-_Values: 150-1200_
+_Values: 100-1200_
 
 ### Max H Width
 
-_Values: 100-1920_
-
-TODO: min value here seems inconsistent
+_Values: 150-1920_
 
 ### Max V Height
 
-_Values: 100-1200_
-
-TODO: min value here seems inconsistent
+_Values: 150-1200_
 
 ### FB Size
 
@@ -199,8 +198,12 @@ _Values: 250-1200_
 
 _Values: -H-V / +H-V / -H+V / +H+V / Composite / Inverted / Composite -V / Inverted -V_
 
-### Pixel Sampling
+### Vsync Type
 
+_Values: Auto / Interlaced / Interlaced 160uS Vsync / Non Interlaced_ 
+
+### Pixel Sampling 
+(OLD CPLDs ONLY)
 _Values: Normal / Odd / Even / Half Odd / Half Even_
 
 ## Sampling Menu (Atom)
