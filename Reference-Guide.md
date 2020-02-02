@@ -21,6 +21,10 @@ Either here, or in the Adding a new Profile Tutorial, we need some diagrams that
 
 [[images/reference/info_source_summary.png]]
 
+### System Summary
+
+[[images/reference/info_firmware_version.png]]
+
 ### Calibration Summary
 
 [[images/reference/info_cal_summary.png]]
@@ -32,10 +36,6 @@ Either here, or in the Adding a new Profile Tutorial, we need some diagrams that
 ### Calibration Raw
 
 [[images/reference/info_cal_raw.png]]
-
-### Firmware Version
-
-[[images/reference/info_firmware_version.png]]
 
 ### Credits
 
@@ -75,7 +75,7 @@ _Values: Off / On_
 
 _Values: 0-15_
 
-### Mode 7 Deinterlace
+### Teletext Deinterlace
 
 _Values:_
 * None
@@ -86,13 +86,13 @@ _Values:_
 * Simple Motion 4
 * Advanced Motion
 
-### Mode 7 Int.Scaling
+### Teletext Scaling
 
-_Values: Uneven (Force4:3) / Even_
+_Values: Even / Uneven (3:2>>4:3)_
 
-### Normal Int.Scaling
+### Progressive Scaling
 
-_Values: Even (4:3) / Uneven_
+_Values: Even / Uneven (3:2>>4:3)_
 
 ### Overscan
 
@@ -201,6 +201,10 @@ _Values: -H-V / +H-V / -H+V / +H+V / Composite / Inverted / Composite -V / Inver
 ### Vsync Type
 
 _Values: Auto / Interlaced / Interlaced 160uS Vsync / Non Interlaced_ 
+
+### Video Type
+
+_Values: Progressive / Interlaced Teletext_ 
 
 ### Pixel Sampling 
 (OLD CPLDs ONLY)
