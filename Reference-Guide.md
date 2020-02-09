@@ -229,38 +229,75 @@ Switches on vertical lines in the video capture area, used to check alignment.
 ## Geometry Menu
 
 [[images/reference/geometry.png]]
+### Setup Mode
+
+_Values: Normal / Set Minimum / Set Maximum / Set Clock/Line_
+
+This setting makes it easier to setup the associated values below.  
+When setting the offset and minimum values, select "Set Minimum" which reduces the capture area to the minimum values and you can adjust these 4 values so that exactly the screen output of the source is captured.
+
+Similarly select "Set Maximum" before adjusting the maximum values as this forces the capture area to the maximum values
+
+Finally select "Set Clock/Line" when setting the clock and line values as this disables the clock tolerance which is required when making clock and line adjustments.
 
 ### H Offset
 
 _Values: 0-512_
 
+Controls the horizontal position of the capture area
+
 ### V Offset
 
 _Values: 0-512_
+
+Controls the vertical position of the capture area
 
 ### Min H Width
 
 _Values: 100-1920_
 
+Sets the minimum number of horizontal pixels to capture.
+This is normally set to the number of pixels output by the source computer at it's highest resolution.  
+e.g. for a BBC micro this would be 640.
+
 ### Min V Height
 
 _Values: 100-1200_
+
+Sets the minimum number of vertical pixels to capture.
+This is normally set to the number of pixels output by the source computer at it's highest resolution.  
+e.g. for a BBC micro this would be 256.
 
 ### Max H Width
 
 _Values: 150-1920_
 
+Sets the maximum number of horizontal pixels to capture.
+This is normally set to a larger value that covers the border area and that usually results in a 4:3 ratio with the max vertical height for square pixels or 8:3 ratio with 1:2 pixels like the BBC micro.  
+e.g. for a BBC micro this would be 768.
+
 ### Max V Height
 
 _Values: 150-1200_
+Sets the maximum number of vertical pixels to capture.
+This is normally set to a larger value that covers the border area and that usually results in a 4:3 ratio with the max horizontal width for square pixels or 8:3 ratio with 1:2 pixels like the BBC micro.  
+e.g. for a BBC micro this would be 288 (768x288 = 8:3).
 
 ### FB Size
 
 _Values: Normal / Double Height / Double Width / Double Width+Height_
 
+The frame buffer is normally set to a value between the minimum and maximum values above but sometimes it is useful to double the size of the frame buffer vertically, horizontally or both as that can improve the quality of the scaled output. Setting this option doubles the size of the buffer in the appropriate direction.  
+e.g the BBC micro with 640x256 uses the double height option for a frame buffer of 640x512. Smaller resolutions like the Atom or Spectrum should used both.  
+Also if you want to use scanlines then Double Height must always be enabled.
+
 ### FB Bits/Pixel
 
 _Values: 4 / 8_
+
+Sets the frame buffer to use 4 or 8 bits per pixel.  
+If you are capturing 6 bits per pixel this should always be set to 8 bits per pixel.
+If you are capturing 3 bits per pixel this can be set to either value.
 
 ### Clock Frequency
 
@@ -268,33 +305,56 @@ _Values: 1000000 - 400000000_
 
 i.e. 1MHz to 400MHz
 
+Sets the pixel clock frequency used to sample the incoming video.  
+When you adjust this value some helper info is displayed on the status line
+
 ### Line Length
 
 _Values: 100-5000_
+
+Sets the number of clock cycles per video line on the incoming video.  
+When you adjust this value some helper info is displayed on the status line
 
 ### Clock Tolerance
 
 _Values: 0-100000_
 
+Sets the range of adjustment of the above clock frequency when locking to the incoming video.  
+Normally in the range 4500 - 25000 depending on the source.  
+When you adjust this value some helper info is displayed on the status line  
+
 ### Lines per Frame
 
 _Values: 250-1200_
 
+Sets the number of lines per field/frame of the incoming source.  
+e.g. 312 for PAL 50 Hz sources  
+When you adjust this value some helper info is displayed on the status line  
+
 ### Sync Type
 
-_Values: -H-V / +H-V / -H+V / +H+V / Composite / Inverted / Composite -V / Inverted -V_
+_Values: -H-V / +H-V / -H+V / +H+V / Composite / Inverted_
+
+Sets the sync type and polarity of the incoming video source  
 
 ### Vsync Type
 
 _Values: Auto / Interlaced / Interlaced 160uS Vsync / Non Interlaced_ 
 
+Sets the vertical sync type used by the source.  
+Auto will switch between the two interlaced types
+
 ### Video Type
 
 _Values: Progressive / Interlaced Teletext_ 
 
+Sets the type of video used by the source. Most sources are progressive except for teletext which uses interlaced video.  
+
 ### Pixel Sampling 
 (OLD CPLDs ONLY)
 _Values: Normal / Odd / Even / Half Odd / Half Even_
+
+This option is not shown in the menu with latest CPLDs and is used by old CPLDs to sample lower resolution sources like the Atom  
 
 ## Sampling Menu (Atom)
 
