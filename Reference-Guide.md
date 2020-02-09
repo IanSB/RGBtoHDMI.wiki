@@ -55,23 +55,40 @@ Either here, or in the Adding a new Profile Tutorial, we need some diagrams that
 
 _Values: Normal / Monochrome / Green / Amber_
 
+Changes the output to simulate a monochrome, green or amber monitor.
+
 ### Output Invert
 
 _Values: Normal / RGB/YUV / G/Y_
+
+Inverts either all three RGB/YUV video signals or just the Green/Y signal.
 
 ### Border Colour
 
 _Values: 0-255_
 
+Changes the border colour (the area of the screen not being written to by the capture code).  
+Values of 128-255 fill the whole screen and this is used for the colour test profile.
+
 ### Palette Control
 
 _Values: Off / In Band Commands / NTSC Artifacting_
+
+In Band Commands allows the computer to reprogram the palette by sending special pixel combinations.  
+NTSC Artifacting simulates the false colour effects used on NTSC systems to generate colour from a monochrome source.  
+The above options are still under development.
 
 ### Scanlines
 
 _Values: Off / On_
 
+Turns scanlines on and off.  
+NOTE Scanlines will not be visible when the menu is on screen.
+
 ### Scanline Level
+
+Sets the intensity of the scanlines.  
+0 = blank, 15 = very slightly dimmed compared to the non-scanlines.
 
 _Values: 0-15_
 
@@ -86,21 +103,49 @@ _Values:_
 * Simple Motion 4
 * Advanced Motion
 
+Determines the algorithm used to deinterlace teletext displays such as the BBC micro's mode 7.  
+Simple Bob used the "bob" algorithm which introduces vertical shimmer.  
+Simple Motion uses 25Hz motion detection and the level determines the tradeoff between weaving and fizzing artifacts
+(1 = most "weave", least "fizz", 4 = least weave, most "fizz").    
+Advanced Motion should be used for best results and has no weave at all with minimal "fizz". The other options are only required for earlier CPLD versions prior to v3.0.
+
 ### Teletext Scaling
 
 _Values: Even / Uneven (3:2>>4:3)_
+
+Converts a 3:2 teletext image to 4:3.  
+When using integer scaling, the BBC's mode 0 will normally fit on the screen with a 4:3 image but due to the different (12Mhz) pixel clock of teletext it will fit onto the screen with a 3:2 aspect ratio.  
+Enabling the "Uneven (3:2>>4:3)" will squash the horizontal resolution of teletext so that it has a 4:3 aspect ratio to match the other modes.  
+When using "Integer/sharp" scaling this can result in some unevenness in teletext characters.
 
 ### Progressive Scaling
 
 _Values: Even / Uneven (3:2>>4:3)_
 
+Converts a 3:2 progressive image to 4:3
+Same as Teletext Scaling but for non-teletext modes.  
+This option will only have an effect on 3:2 screens and is generally only useful for the Camputers lynx and Oric which have 6 Mhz pixel clocks.
+
 ### Overscan
 
 _Values: Auto / Max / Halfway / Min_
 
+Controls the size of the capture area.
+
+Min will use the minimum area from the geometry menu.  
+Max will use the maximum area from the geometry menu.  
+Halfway uses values halfway between the above two.  
+Auto selects the best capture area. 
+With "Integer" scaling, Auto picks a value between the Min and Max settings that is an integer multiple of the screen resolution.  
+With "Fill" scaling, Auto always uses the Max area. 
+
 ### ScreenCap Scaling
 
 _Values: Off / On_
+
+The Pi can capture a frame of the displayed video and write it to the SD card as a PNG file.  
+Normally it writes a smaller image than the screen area (usually half size) but if you turn ScreenCap scaling on it will always capture at the screen resolution. 
+
 ## Settings Menu
 
 [[images/reference/settings.png]]
