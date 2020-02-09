@@ -154,36 +154,77 @@ Normally it writes a smaller image than the screen area (usually half size) but 
 
 _Values: Always 8x8 / Auto 12x20 4bpp / Auto 12x20 8bpp_ 
  
+There are two fonts used by the software, a small 8x8 and a larger 12x20.  
+Always 8x8 will always use the 8x8 font.    
+Auto 12x20 4bpp will use the 12x20 font in 4bits per pixel modes but switch to the 8x8 font if the text won't fit on the screen. In 8 bits per pixel mode the 8x8 font is always used.  
+Auto 12x20 8bpp will use the 12x20 font in both 4 and 8 bits per pixel modes but switch to the 8x8 font if the text won't fit on the screen.
+
 ### V Sync Indicator
 
 _Values: Off / On_ 
+
+Turns on a red bar which shows the phase relationship between the input video signal and the Pi's video output. If the bar is not moving it means the two are locked together.
 
 ### V Lock Mode
 
 _Values: Genlocked (Exact) / 1000ppm Fast / 2000ppm Fast / Unlocked / 2000ppm Slow / 1000ppm Slow_
 
+Genlocked (Exact) means the Pi's video output is locked to the source video. This is the normal mode of operation and is used to keep the video in sync and prevent tearing or glitching of the video signal.  
+Unlocked means the Pi runs independantly of the video source. This will result in tearing unless the number of buffers is increased to 3 or more which will significanly increase lag.  
+The Fast/Slow settings run the Pi faster or slower by that number of parts per million and these are normally used for testing only.  
+
+The led next to SW1 on the board indicates the genlock state:  
+Off = Unlocked  
+Flashing = Locking in progress  
+On = Locked  
+
+Periodically the Pi will need to re-lock to the source and this is indicated by brief flashing of the led.
+
+If the led continues flashing it means the Pi can't lock to the source which is usually due to the input frame rate not being the same as the Pi's output frame rate. 
+
 ### Genlock Line
 
 _Values: 35-140_ 
+
+This sets the position of the red bar and this should generally be towards the top of the screen to minimise lag.
 
 ### Genlock Speed
 
 _Values: Slow (333PPM) / Medium (1000PPM) / Fast (2000PPM)_
 
+Controls the rate at which the Pi locks to the video source.  
+If your monitor blanks briefly during genlocking (when the led is flashing) then try reducing the genlock speed.
+
 ### Genlock Adjust
 
-_Values: -5% to +5% / Full Range / Upto 260MHz_
+_Values: -5% to +5% / Full Range_
+
+Controls the maximum adjustment of the Pi's video output when genlocking.
+
+-5% to +5% limits the adjustment range to those values.  
+e.g. if the Pi is set to 50hz output it will only adjust between 47.5Hz and 52.5Hz so if the source is 60Hz it will never lock and you will get a warning on the menu status line.
+(In such a case the Pi's video output should be switched to 60Hz) 
+
+Full Range allows the Pi to lock to any frequency so it would change the 50Hz to 60Hz. This option is not normally recommended as it can result in very non-standard video outputs that the monitor will be unable to display.
 
 ### Num Buffers
 
 _Values: 0-3_
 
+Controls the number of frame buffers used to buffer the video signal. Each one adds 1 frame of lag to the output.  
+The default is 0 and it is only useful to use other options to prevent tearing if genlock is disabled.
+
 ### Return Position
 
 _Values: Start / End_
 
+Sets the position of the Return menu option to the start or end of each menu.
+
 TODO: We should drop this from the OSD, as it gets save per-profile wich is very confusing
+
 ### Debug
+
+Switches on vertical lines in the video capture area, used to check alignment.
 
 ## Geometry Menu
 
