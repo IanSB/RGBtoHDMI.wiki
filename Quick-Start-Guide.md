@@ -9,9 +9,9 @@
 The RGBtoHDMI interface is a high quality HDMI video convertor for retro computers. The interface comprises a Raspberry Pi Zero and a specially designed "Hat" containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to precisely sample a wide range of non-standard video formats to give a pixel-perfect rendition. It was originally designed for the BBC Micro, but has now been extended to support a wide range of systems through the use of Profiles.
 
 There are currently three different hardware implementations of RGBtoHDMI:
-- The original 2018 "Beeb" RGBtoHDMI (hoglet)
-- The original 2018 "Atom" RGBtoHDMI (hoglet)
-- The new 2019 "Generic" RGBtoHDMI with optional analog front end (IanB)
+- The original 2018 3 bits per pixel "Beeb" RGBtoHDMI (hoglet)
+- The original 2018 4 bits per pixel "Atom" RGBtoHDMI (hoglet)
+- The new 2019 6 bits per pixel "Generic" RGBtoHDMI with optional analog front end (IanB)
 
 All of these are supported by a common software release for the Pi.
 
@@ -49,7 +49,7 @@ The first time RGBtoHDMI is used, it's necessary to configure a few settings:
 
 This is done through a series of on-screen menus operated by the three buttons on the "Hat":
 * a Menu/Select button (SW1)
-* a Up button (SW2)
+* an Up button (SW2)
 * a Down button (SW3)
 
 Note, depending on which way you hold your RGBtoHDMI, the default button assignments may feel awkward. The [[Reference Guide]] explains how to change these assignments.
