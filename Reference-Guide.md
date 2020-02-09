@@ -14,39 +14,44 @@ Either here, or in the Adding a new Profile Tutorial, we need some diagrams that
 - Scaling (Integer/Fill 4:3/Fill All)
 
 ## Info Menu
+This menu allows various information to be displayed and also allows rebooting and programming of the CPLD.
 
 [[images/reference/info.png]]
 
 ### Source Summary
-
+Displays technical information about the video source and the Pi's frame buffer.  
 [[images/reference/info_source_summary.png]]
 
 ### System Summary
-
+Displays technical information about the system including CPLD version and Pi clocks etc.
 [[images/reference/info_firmware_version.png]]
 
 ### Calibration Summary
-
+Displays current calibration summary
 [[images/reference/info_cal_summary.png]]
 
 ### Calibration Detail
-
+Displays current calibration detail if available
 [[images/reference/info_cal_details.png]]
 
 ### Calibration Raw
-
+Displays current calibration raw data if available
 [[images/reference/info_cal_raw.png]]
 
 ### Credits
-
+Displays credits
 [[images/reference/info_credits.png]]
 
-### Update CPLD Menu
+### Reboot
+Selecting will reboot the Pi.  
+Useful if the hat is plugged into a Pi which doesn't have the reset header fitted or available
 
+### Update CPLD Menu
+Allows the CPLD to be reprogrammed
 [[images/reference/info_update_cpld.png]]
 
 ## Preferences Menu
-
+Sets user preferences
 [[images/reference/preferences.png]]
 
 ### Palette
@@ -122,7 +127,7 @@ When using "Integer/sharp" scaling this can result in some unevenness in teletex
 
 _Values: Even / Uneven (3:2>>4:3)_
 
-Converts a 3:2 progressive image to 4:3
+Converts a 3:2 progressive image to 4:3  
 Same as Teletext Scaling but for non-teletext modes.  
 This option will only have an effect on 3:2 screens and is generally only useful for the Camputers lynx and Oric which have 6 Mhz pixel clocks.
 
@@ -147,7 +152,7 @@ The Pi can capture a frame of the displayed video and write it to the SD card as
 Normally it writes a smaller image than the screen area (usually half size) but if you turn ScreenCap scaling on it will always capture at the screen resolution. 
 
 ## Settings Menu
-
+Adjusts setting that are generally left unchanged
 [[images/reference/settings.png]]
 
 ### Font Size
@@ -227,7 +232,7 @@ TODO: We should drop this from the OSD, as it gets save per-profile wich is very
 Switches on vertical lines in the video capture area, used to check alignment.
 
 ## Geometry Menu
-
+Sets the capture area sampling size, clock and sync etc.  
 [[images/reference/geometry.png]]
 ### Setup Mode
 
