@@ -9,9 +9,9 @@
 The RGBtoHDMI interface is a high quality HDMI video convertor for retro computers. The interface comprises a Raspberry Pi Zero and a specially designed "Hat" containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to precisely sample a wide range of non-standard video formats to give a pixel-perfect rendition. It was originally designed for the BBC Micro, but has now been extended to support a wide range of systems through the use of Profiles.
 
 There are currently three different hardware implementations of RGBtoHDMI:
-- The original 2018 "Beeb" RGBtoHDMI (hoglet)
-- The original 2018 "Atom" RGBtoHDMI (hoglet)
-- The new 2019 "Generic" RGBtoHDMI with optional analog front end (IanB)
+- The original 2018 3 bits per pixel "Beeb" RGBtoHDMI (hoglet)
+- The original 2018 4 bits per pixel "Atom" RGBtoHDMI (hoglet)
+- The new 2019 6 bits per pixel "Generic" RGBtoHDMI with optional analog front end (IanB)
 
 All of these are supported by a common software release for the Pi.
 
@@ -49,7 +49,7 @@ The first time RGBtoHDMI is used, it's necessary to configure a few settings:
 
 This is done through a series of on-screen menus operated by the three buttons on the "Hat":
 * a Menu/Select button (SW1)
-* a Up button (SW2)
+* an Up button (SW2)
 * a Down button (SW3)
 
 Note, depending on which way you hold your RGBtoHDMI, the default button assignments may feel awkward. The [[Reference Guide]] explains how to change these assignments.
@@ -114,11 +114,17 @@ A number of options are available:
 * Fill All / Soft
 * Fill All / Very Soft
 
-"Integer" scaling will map each input pixel to an integer number of output pixels (e.g. 2x4). This gives a very sharp image and preserves the source aspect ratio. It may, however, result in black borders around the source image. The best results for Integer scaling with BBC, Amstrad CPC or PC computers are obtained with monitors of 1920x1080, 1920x1200, 1600x1200 or 800x600 resolution.
+"Integer" scaling will map each input pixel to an integer number of output pixels (e.g. 2x4) and this gives a very sharp image. It may, however, result in black borders around the source image. If there is no suitable integer relationship between the source resolution and the monitor resolution you may end up with a small or distorted image with very large black borders. 
 
-"Fill 4:3" scaling reduces or eliminates any black borders by allowing scaling by a non-integer number of pixels, while still preserving the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertical black bars on either side of the source image.
+The best results for Integer scaling with BBC, Amstrad CPC or PC computers are obtained with monitors of 1920x1080, 1920x1200 or 1600x1200 resolution. If you are using a monitor with a lower resolution the "Fill 4:3" options are recommended (see below).
 
-"Fill All" allows arbitrary scaling without any attempt to preserve aspect ratio. The source image will fill all of the display, but will likely appear too stretched.
+Integer scaling may be suitable at lower monitor resolutions if you are using a source with a lower resolution like the ZX80/81, Spectrum, Atom or Dragon.
+
+"Fill 4:3" scaling reduces or eliminates any black borders by allowing scaling by a non-integer number of pixels using interpolation, while still preserving the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertical black bars on either side of the source image.
+
+"Fill All" allows arbitrary scaling without any attempt to preserve aspect ratio. The source image will fill all of the display, but will likely appear too stretched if the monitor is not 4:3.
+
+The above "Fill" scaling is the equivalent of the scaling that other converters and monitors themselves use when supplied with an image that is smaller than the monitor resolution.
 
 The actual re-scaling is performed by the GPU on the Pi, which supports several different algorithms. The "Sharp" / "Soft" / "Very Soft" refer to which algorithm is used by the GPU. Note: changes to this setting will not be visible until after the system has rebooted.
 
