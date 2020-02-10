@@ -1,12 +1,8 @@
 ## Introduction
 
-This page lists the parts I used for the first batch of RGBtoHDMI boards.
+This page lists the parts needed for the 3-Bit (Beeb) version of RGBtoHDMI (by Hoglet):
 
-(Apart from the capacitors which were out of stock, so I substituted).
-
-It is not really cost effective to buy the parts for a single board.
-
-Ideally one person needs to order the parts for 10 boards, and the split these into "kits".
+[[images/IMG_1390.JPG]]
 
 ## PCB assembly
 
