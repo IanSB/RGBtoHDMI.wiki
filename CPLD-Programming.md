@@ -1,10 +1,15 @@
 ## Introduction
 
-All of the different versions of the RGBtoHDMI board use the same CPLD: a Xilinx XC9572XL.
+There are currently three different versions of RGBtoHDMI:
+- the Atom board (designed by Hoglet)
+- the 3-Bit board (designed by Hoglet, originally called the Beeb board)
+- the 6-bit board (designed by IanB)
 
-The current version of the 6-Bit board allows the Pi to program the CPLD, so no additional programming hardware is required. This is the preferred route.
+All of these use a CPLD (a Xilinx XC9572XL) which needs programming before the system will function.
 
-The original Atom and 3-Bit/Beeb boards typicaly require the use of an external programmer. But they can be modified (with the addition of 4 wires) to support Pi based programming.
+The latest version of the 6-Bit board allows the Pi to program the CPLD, so no additional programming hardware is required. This is the preferred route.
+
+The original Atom and 3-Bit boards required an external programmer to program the CPLD (after the board was assembled). But they can be modified (with the addition of 4 wires) to support Pi based programming.
 
 If you do want to use an external programmer, there are clones of the Xilinx USB Platform Cable available cheaply on eBay, for example: [Xilinx USB Platform Cable Clone](https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-for-FPGA-CPLD-C-Mod-XC2C64A/281641090853) (eBay seller t-mall2013, price ~£20)
 
