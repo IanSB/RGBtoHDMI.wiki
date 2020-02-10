@@ -1,4 +1,4 @@
-# Hardware Guide
+[[Home]]
 
 :warning: Under Construction
 
