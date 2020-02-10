@@ -16,7 +16,7 @@ This page lists the parts needed for the 6-Bit version of RGBtoHDMI (by IanB):
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| 10uF 0805 Multilayer Ceramic Capacitor | [RS 885&#8209;1698](https://uk.rs-online.com/web/p/ceramic-multilayer-capacitors/8851698/) | 1 off | C1 | 50 | working voltage ≥ 10V |
+| 10uF 0805 Multilayer Ceramic Capacitor | [RS 846&#8209;7313](https://uk.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/8467313) | 1 off | C1 | 50 | working voltage ≥ 10V |
 | 100nf 0805 Multilayer Ceramic Capacitor | [RS 464&#8209;6688](https://uk.rs-online.com/web/p/ceramic-multilayer-capacitors/4646688) | 3 off | C2-C4 | 50 | working voltage ≥ 10V |
 
 ## Semiconductors
