@@ -7,7 +7,7 @@ The RGBtoHDMI interface converts the "digital" RGB video signal from vintage com
 One unusual feature of the converter is optional integer scaling where one original pixel on the computer is scaled to an exact number of lcd pixels without using any interpolation filtering. This results in output from real hardware that looks as clean and sharp as an emulator although you can use filtering if you prefer.
 
 Converter 'hat' fitted to Raspberry Pi zero:
-[[images/IMG_1390.JPG]]
+[[images/6bit.jpg]]
 
 RGBtoHDMI integer scaling output:
 [[images/integer.jpg]]
