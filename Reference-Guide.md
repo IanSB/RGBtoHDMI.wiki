@@ -294,15 +294,13 @@ e.g. for a BBC micro this would be 288 (768x288 = 8:3).
 _Values: 0-8_
 
 Sets the horizontal pixel aspect ratio (not the screen aspect ratio)  
-This is used to determine the integer scaling ratio.
-If it is set to 0, integer scaling will try to fill as much of the screen as possible without maintaining a fixed aspect ratio.    
+This is used to determine the integer scaling ratio. If it is set to 0, integer scaling will try to fill as much of the screen as possible without maintaining a fixed aspect ratio.    
 e.g. for a BBC micro this would be set to 1 (1:2 aspect pixels)
 
 ### V Pixel Aspect
 
 Sets the vertical pixel aspect ratio (not the screen aspect ratio)  
-This is used to determine the integer scaling ratio.  
-If it is set to 0, integer scaling will try to fill as much of the screen as possible without maintaining a fixed aspect ratio.    
+This is used to determine the integer scaling ratio. If it is set to 0, integer scaling will try to fill as much of the screen as possible without maintaining a fixed aspect ratio.    
 e.g. for a BBC micro this would be set to 2 (1:2 aspect pixels)
 
 _Values: 0-8_
