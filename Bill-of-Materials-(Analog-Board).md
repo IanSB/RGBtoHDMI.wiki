@@ -24,10 +24,10 @@ Note: Capacitors Cx1-Cx6 do not need to be fitted
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| MAX9108ESD+ | [Farnell 2515069](https://uk.farnell.com/maxim-integrated-products/max9108esd/comparator-quad-25ns-nsoic/dp/2515069)  | 2 off | U1,2 |  1 |
-| TS12A44514DR | [RS 825&#8209;5368](https://uk.rs-online.com/web/p/multiplexer-switch-ics/8255368) | 1 off | U3 | 5 |
-|  MAX5259EEE+ | [Farnell 2514646](https://uk.farnell.com/maxim-integrated-products/max5259eee/dac-8bit-octal-qsop-16/dp/2514646) | 1 off | U4 | 1 |
-| MCP1754ST-3302 | [RS 755&#8209;9521](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/7559521) | 1 off | U5 | 5 |
+| MAX9108ESD+ | [Farnell 2515069](https://uk.farnell.com/maxim-integrated-products/max9108esd/comparator-quad-25ns-nsoic/dp/2515069)  | 2 off | U1,2 |  1 | SOIC-14 |
+| TS12A44514DR | [RS 825&#8209;5368](https://uk.rs-online.com/web/p/multiplexer-switch-ics/8255368) | 1 off | U3 | 5 | SOIC-14 |
+|  MAX5259EEE+ | [Farnell 2514646](https://uk.farnell.com/maxim-integrated-products/max5259eee/dac-8bit-octal-qsop-16/dp/2514646) | 1 off | U4 | 1 | QSOP-16 |
+| MCP1754ST-3302 | [RS 755&#8209;9521](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/7559521) | 1 off | U5 | 5 | SOT23A package |
 
 ## Sockets / Connectors
 
