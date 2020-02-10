@@ -306,9 +306,9 @@ If you are capturing 3 bits per pixel this can be set to either value.
 
 ### Clock Frequency
 
-_Values: 1000000 - 400000000_
+_Values: 1000000 - 40000000_
 
-i.e. 1MHz to 400MHz
+i.e. 1MHz to 40MHz
 
 Sets the pixel clock frequency used to sample the incoming video.  
 When you adjust this value some helper info is displayed on the status line
