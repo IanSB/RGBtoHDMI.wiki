@@ -33,8 +33,8 @@ Note: Capacitors Cx1-Cx6 do not need to be fitted
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| Samtec SSW-105-02-T-D-RA | [Farnell 2308470](https://uk.farnell.com/samtec/ssw-105-02-t-d-ra/connector-receptacle-2-54mm-ra/dp/2308470) | 1 off | P1 | 1 | 
-| Samtec TLW-104-06-T-S |  [Farnell 2856893](https://uk.farnell.com/samtec/tlw-104-06-t-s/connector-header-4pos-1row-2-54mm/dp/2856893) | 1 off | P2 | 10 |
+| Samtec SSW-105-02-T-D-RA 2x5 way 0.1" female right angle PCB Header | [Farnell 2308470](https://uk.farnell.com/samtec/ssw-105-02-t-d-ra/connector-receptacle-2-54mm-ra/dp/2308470) | 1 off | P1 | 1 | 
+| Samtec TLW-104-06-T-S 1x4 way male header |  [Farnell 2856893](https://uk.farnell.com/samtec/tlw-104-06-t-s/connector-header-4pos-1row-2-54mm/dp/2856893) | 1 off | P2 | 10 |
 | Molex 53048-0610 Picoblade Connector|  [Farnell 1012260](https://uk.farnell.com/molex/53048-0610/connector-header-6pos-1row-1-25mm/dp/1012260) | 1 off | P3 | 1 |
 
 
