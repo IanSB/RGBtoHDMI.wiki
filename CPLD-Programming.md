@@ -1,4 +1,35 @@
-## Programming the RGBtoHDMI CPLD...
+## Introduction
+
+There are currently three different versions of RGBtoHDMI:
+- the Atom board (designed by Hoglet)
+- the 3-Bit board (designed by Hoglet, originally called the Beeb board)
+- the 6-bit board (designed by IanB)
+
+All of these use a CPLD (a Xilinx XC9572XL) which needs programming before the system will function.
+
+The latest version of the 6-Bit board allows the Pi to program the CPLD, so no additional programming hardware is required. This is the preferred route.
+
+The original Atom and 3-Bit boards required an external programmer to program the CPLD (after the board was assembled). But they can be modified (with the addition of 4 wires) to support Pi based programming.
+
+If you do want to use an external programmer, there are clones of the Xilinx USB Platform Cable available cheaply on eBay, for example: [Xilinx USB Platform Cable Clone](https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-for-FPGA-CPLD-C-Mod-XC2C64A/281641090853) (eBay seller t-mall2013, price ~£20)
+
+## Modifying the Atom and 3-Bit/Beeb boards
+
+TODO
+
+## Programming the CPLD directly from the Pi
+
+TODO
+
+## Programming the CPLD with an external programmer
+
+These instructions apply to both the Atom and Beeb versions of RGB to HDMI. The adaptor board is referred to generically as the "RGBtoHDMI hat", or just "the hat".
+
+Download the latest JEDEC file (currently these links point to the dev branch):
+- for the Beeb Adapter board: [vhdl/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/dev/vhdl/RGBtoHDMI.jed)
+- for the Atom Adapter board: [vhdl_atom/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/dev/vhdl_atom/RGBtoHDMI.jed)
+
+(in githib you need to click on RAW, then do Save-As and make sure the suffix is .jed)
 
 These instructions apply to both the Atom and Beeb versions of RGB to HDMI. The adaptor board is referred to generically as the "RGBtoHDMI hat", or just "the hat".
 

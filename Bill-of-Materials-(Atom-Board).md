@@ -70,7 +70,7 @@ Note: J6-10 (on the schematic) do not need to be fitted. They are marked as NF o
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | 10 way cable mounting IDC socket with strain relief | [Farnell 2215247](https://uk.farnell.com/amphenol/t812110a101ceu/socket-idc-s-relief-2-54mm-10way/dp/2215247)| 2 | | |
-| 10 way IDC cable |  [Farnell 1207436](https://uk.farnell.com/amphenol-spectra-strip/191-2801-110/ribbon-cable-10core-28awg-per/dp/1207436)| 1m | | 20cm max length recommended | 
+| 10 way IDC cable |  [Farnell 2628362](https://uk.farnell.com/pro-power/r2651dtsy10sc85/ribbon-cable-10-core-28awg-per/dp/2628362)| 1m | | 20cm max length recommended | 
 
 ## Miscellaneous
 
@@ -83,21 +83,3 @@ Note: J6-10 (on the schematic) do not need to be fitted. They are marked as NF o
 
 Notes:
 (1) Button length is measured from switch base, see data sheet.
-
-
-## Raspberry Pi
-
-You need either a Raspberry Pi Zero or a Raspberry Pi Zero W. There is no benefit to having the Pi Zero W. So you might as well get the cheaper Pi Zero.
-
-| Part Description | Supplier | Notes  |
-| ---------------- | -------- | ------ |
-| Raspberry Pi Zero v1.3 | [Pi Hut](https://thepihut.com/collections/raspberry-pi/products/raspberry-pi-zero)  | £4.65 |
-| 40 pin 2x20 hat dual male headers | [Pi Hut](https://thepihut.com/products/40-pin-2x20-hat-dual-male-headers)| £1.00 |
-| 1x2 pin straight male 0.1" header | [Farnell 1593411](https://uk.farnell.com/multicomp/2211s-02g/header-1-row-vert-2way/dp/1593411) | min order 50 |
-| Micro SD card | [PiHut](https://thepihut.com/products/blank-micro-sd-cards?variant=12264303165502) | any size will do |
-| Adafruit Mini HDMI Cable | [PiHut](https://thepihut.com/products/adafruit-mini-hdmi-to-hdmi-cable-5-feet) | | 
-| Adafruit Serial Cable |[PiHut](https://thepihut.com/products/adafruit-usb-to-ttl-serial-cable) | optional, for diagnostics |
-
-## Xilinx Programming Cable
-
-[Xilinx USB Platform Cable Clone](https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-for-FPGA-CPLD-C-Mod-XC2C64A/281641090853) (eBay seller t-mall2013, price ~£20)

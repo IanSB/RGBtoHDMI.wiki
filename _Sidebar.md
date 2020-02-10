@@ -1,10 +1,12 @@
 [[Home]]
 
 Construction
-* [[Assembly Notes (Atom Board)]]
-* [[Assembly Notes (Beeb Board)]]
 * [[Bill of Materials (Atom Board)]]
-* [[Bill of Materials (Beeb Board)]]
+* [[Bill of Materials (3-Bit Board)]]
+* [[Bill of Materials (6-Bit Board)]]
+* [[Bill of Materials (Analog Board)]]
+* [[Bill of Materials (Pi Zero)]]
+* [[Assembly Notes (Atom Board)]]
 * [[CPLD Programming]]
 
 User Documenataion
