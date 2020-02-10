@@ -30,7 +30,7 @@ This page lists the parts needed for the 3-Bit (Beeb) version of RGBtoHDMI (by H
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| 2x20 way 0.1" female PCB header | [RS 173&#8209;1073](https://uk.rs-online.com/web/p/pcb-sockets/1731073) [Farnell&nbsp;2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 1 off | P1 | 11 <br/> 1 | 
+| 2x20 way 0.1" female PCB header | [Farnell&nbsp;2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 1 off | P1 | 1 | 
 | 1x2 / 1x3 / 1x6 way right angle 0.1" male PCB header (low profile)  | [RS 251&#8209;8654](https://uk.rs-online.com/web/p/pcb-headers/2518654/?)| 1 off | P2,P3,P6 | 10 | part is 36-way, break as required |
 | 1x2 way 0.1" female PCB header | [RS 154&#8209;8312](https://uk.rs-online.com/web/p/pcb-sockets/1548312)  | 1 off | P1 | 11 | 
 | 1x6 way Molex KK 254 7478 right angle PCB Header| [RS 679&#8209;5473](https://uk.rs-online.com/web/p/pcb-headers/6795473)| 1 off | P5 | 10 | 
