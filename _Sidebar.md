@@ -5,6 +5,7 @@ Construction
 * [[Assembly Notes (Beeb Board)]]
 * [[Bill of Materials (Atom Board)]]
 * [[Bill of Materials (3-Bit Board)]]
+* [[Bill of Materials (6-Bit Board)]]
 * [[CPLD Programming]]
 
 User Documenataion
