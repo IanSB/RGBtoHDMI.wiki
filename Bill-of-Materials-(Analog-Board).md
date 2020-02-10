@@ -43,3 +43,7 @@ Note: Capacitors Cx1-Cx6 do not need to be fitted
 | Part Description | Supplier | Quantity |  Min Order | Notes |
 | ---------------- | -------- | -------- | ---------  | ----- |
 | Molex 15134-0606 Picoblade Cable Assembly| [RS](https://uk.rs-online.com/web/p/wire-to-board-cable-assemblies/1617539/) | 1 off | 1 |
+
+This cable assembly is 600mm long, and has a connector on each end. It can be cut in half, giving two identical 300mm long cables.
+
+The other end is left unspecified, as it is system specific.
