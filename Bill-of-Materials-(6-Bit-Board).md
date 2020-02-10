@@ -1,0 +1,54 @@
+## Introduction
+
+This page lists the parts needed for IanB's 6-bit version of RGBtoHDMI:
+
+[[images/6bit.jpg]]
+
+## Resistors
+
+| Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
+| ---------------- | -------- | -------- | ---------- | ---------  |----- |
+| 1K 0805 Resistor | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 5 off | R1-5 | 50 |
+| 10K 0805 Resistor | [RS 740&#8209;9072](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409072) | 1 off | R6 | 50 |
+| Bourns 4605X-101-222LF 2K2 Resistor Network | [Farnell 9356088](https://uk.farnell.com/bourns/4605x-101-222lf/resistor-network-2k2/dp/9356088) | 2 off | RN1-2 | |
+
+## Capacitors
+
+| Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
+| ---------------- | -------- | -------- | ---------- | ---------  |----- |
+| 10uF 0805 Multilayer Ceramic Capacitor | [RS 885&#8209;1698](https://uk.rs-online.com/web/p/ceramic-multilayer-capacitors/8851698/) | 1 off | C1 | 50 | working voltage ≥ 10V |
+| 100nf 0805 Multilayer Ceramic Capacitor | [RS 464&#8209;6688](https://uk.rs-online.com/web/p/ceramic-multilayer-capacitors/4646688) | 3 off | C2-C4 | 50 | working voltage ≥ 10V |
+
+## Semiconductors
+
+| Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
+| ---------------- | -------- | -------- | ---------- | ---------  |----- |
+| XC9572XL-10VQG44C | [Farnell&nbsp;2831287](https://uk.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=15001&langId=44&urlRequestType=Base&partNumber=2831287&storeId=10151) | 1 off | U1 | 1 |
+| 3mm Green LED | [Farnell 1581123](https://uk.farnell.com/multicomp/mcl034gt/led-3mm-32-green/dp/1581123) | 2 | D1-2 |  |
+
+## Sockets / Connectors
+
+| Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
+| ---------------- | -------- | -------- | ---------- | ---------  |----- |
+| 2x20 way 0.1" female PCB header | [RS 173&#8209;1073](https://uk.rs-online.com/web/p/pcb-sockets/1731073) [Farnell&nbsp;2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 1 off | P1 | 11 <br/> 1 | 
+| Samtec TSW-105-08-L-D-RA 2x5 way 0.1" male right angle PCB Header| [RS 767-0915](https://uk.rs-online.com/web/p/pcb-headers/7670915)| 1 off | P2 | 10 |
+| 1x2 way 0.1" female PCB header | [RS 154&#8209;8312](https://uk.rs-online.com/web/p/pcb-sockets/1548312)  | 1 off | P4 | 11 | 
+| Samtec SLW-104-01-T-S 1x4 way female header | [RS 180-0389](https://uk.rs-online.com/web/p/pcb-sockets/1800389) | 1 off | P5 | |
+
+Notes:
+   * P3 should not be fitted (as the Pi can program the CPLD)
+   * P5 is only needed if the optional analog board is to be used
+
+## Miscellaneous
+
+| SPST Momentary Action Tactile Switch | [RS 758&#8209;1941](https://uk.rs-online.com/web/p/products/7581941/) | 4 off | SW1-SW4 | 20 |
+| 11mm M2.5 threaded spacers | [CPC PC01988](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=PC01988&storeId=10180) | 4 off |  | 50 |
+
+## Cable assembly
+
+| Part Description | Supplier | Quantity |  Min Order | Notes |
+| ---------------- | -------- | -------- | ---------  | ----- |
+| 10 pin IDC Connector | []() | 1 off |
+| 10 way IDC Cable | []() | 1m |
+| 6 way DIN plug | [CPC CN00039](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=CN00039&storeId=10180) | 1 off | 1 |
+
