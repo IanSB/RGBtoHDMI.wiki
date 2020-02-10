@@ -37,33 +37,3 @@ Ideally one person needs to order the parts for 10 boards, and the split these i
 
 You can just about attach the crimp connectors to the cable with pliers, but I would not want to do this for 10 sets of cable. I ended up buying this tool from Amazon:
 https://www.amazon.co.uk/gp/product/B002AVVO7K
-
-## Raspberry Pi
-
-| Part Description | Supplier | Notes  |
-| ---------------- | -------- | ------ |
-| Raspberry Pi Zero Essentials Kit | [Pi Hut](https://thepihut.com/collections/raspberry-pi-kits-and-bundles/products/raspberry-pi-zero-essential-kit)  | cheapest way to buy a Pi Zero now |
-| Micro SD card | [PiHut](https://thepihut.com/products/blank-micro-sd-cards?variant=12264303165502) | any size will do |
-| Adafruit Mini HDMI Cable | [PiHut](https://thepihut.com/products/adafruit-mini-hdmi-to-hdmi-cable-5-feet) | or use a full size cable, and the adapter in the essentials kit 
-| Adafruit Serial Cable |[PiHut](https://thepihut.com/products/adafruit-usb-to-ttl-serial-cable) | optional, for diagnostics |
-
-A Pi Zero W can be used instead.
-
-## PCB manufacture
-
-The latest gerber files are here:<br>
-https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad/v4/manufacturing/manufacturing.zip
-
-Just upload these to Seed Studio:<br>
-https://www.seeedstudio.com/fusion_pcb.html
-
-The price for 10 boards, including shipping, works out at about £12.00
-
-## CPLD Programming
-
-I use the following clone of the Xilinx Platform Cable: <br>
-https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-FPGA-CPLD-C-Mod-XC2C64A-M102-/272154533106
-
-The Jedec file can be found here:<br>
-https://github.com/hoglet67/RGBtoHDMI/tree/master/vhdl
-
