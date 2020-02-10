@@ -29,6 +29,7 @@ RGBtoHDMI is currently a DIY project although a small manufacturing run is being
 * [[Reference Guide]]
 * [[Hardware Guide]]
 * [[Tutorial on Adding a New Profile]]
+* [[Gallery of Screencaps]]
 
 ## Earlier Documentation
 * [[Preliminary User Guide (Dec 2018)]]
