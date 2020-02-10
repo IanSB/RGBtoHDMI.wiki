@@ -41,6 +41,8 @@ Notes:
 
 ## Miscellaneous
 
+| Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
+| ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | SPST Momentary Action Tactile Switch | [RS 758&#8209;1941](https://uk.rs-online.com/web/p/products/7581941/) | 4 off | SW1-SW4 | 20 |
 | 11mm M2.5 threaded spacers | [CPC PC01988](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=PC01988&storeId=10180) | 4 off |  | 50 |
 
