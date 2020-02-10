@@ -1,4 +1,4 @@
-# Quick Start Guide
+[[Home]]
 
 :warning: Under Construction
 
