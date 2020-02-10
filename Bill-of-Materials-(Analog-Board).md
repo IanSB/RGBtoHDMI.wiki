@@ -43,7 +43,8 @@ Note: Capacitors Cx1-Cx6 do not need to be fitted
 | Part Description | Supplier | Quantity |  Min Order | Notes |
 | ---------------- | -------- | -------- | ---------  | ----- |
 | Molex 15134-0606 Picoblade Cable Assembly| [RS](https://uk.rs-online.com/web/p/wire-to-board-cable-assemblies/1617539/) | 1 off | 1 |
+| 6 way DIN plug | [CPC CN00039](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=CN00039&storeId=10180) | 1 off | 1 |
 
 This cable assembly is 600mm long, and has a connector on each end. It can be cut in half, giving two identical 300mm long cables.
 
-The other end is left unspecified, as it is system specific.
+The computer end of the cable is obviously system specific. The 6-pin DIN connector listed about is suitable for the BBC and Electron.
