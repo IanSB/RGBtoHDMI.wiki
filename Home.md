@@ -4,7 +4,7 @@
 
 The RGBtoHDMI interface converts the "digital" RGB video signal from vintage computers like the BBC Micro or PC MDA/CGA/EGA to HDMI compatible with most modern TV/Monitors. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample each of the Beeb's video modes to give a pixel-perfect rendition.
 
-One unusual feature of the converter is integer scaling where one original pixel on the computer is scaled to an exact number of lcd pixels without using any interpolation filtering. This results in output from real hardware that looks as clean and sharp as an emulator although you can use filtering if you prefer.
+One unusual feature of the converter is optional integer scaling where one original pixel on the computer is scaled to an exact number of lcd pixels without using any interpolation filtering. This results in output from real hardware that looks as clean and sharp as an emulator although you can use filtering if you prefer.
 
 Converter 'hat' fitted to Raspberry Pi zero:
 [[images/IMG_1390.JPG]]
