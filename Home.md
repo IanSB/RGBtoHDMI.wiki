@@ -12,7 +12,7 @@ Converter 'hat' fitted to Raspberry Pi zero:
 RGBtoHDMI integer scaling output:
 [[images/integer.jpg]]
 
-Typical scaler output with interpolation filtering:
+Typical output from other scalers that have interpolation filtering:
 [[images/interpolated.jpg]]
 
 ## Purchasing
