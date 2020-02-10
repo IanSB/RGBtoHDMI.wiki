@@ -1,4 +1,4 @@
-# Tutorial on Adding a New Profile
+[[Home]]
 
 :warning: Under Construction
 
