@@ -1,6 +1,6 @@
 ## Raspberry Pi
 
-You need either a Raspberry Pi Zero or a Raspberry Pi Zero W. There is no benefit to having the Pi Zero W. So you might as well get the cheaper Pi Zero.
+You need either a Raspberry Pi Zero or a Raspberry Pi Zero W. There is no benefit to having the Pi Zero W. So you might as well get the cheaper Pi Zero, if you can find one in stock.
 
 | Part Description | Supplier | Notes  |
 | ---------------- | -------- | ------ |
