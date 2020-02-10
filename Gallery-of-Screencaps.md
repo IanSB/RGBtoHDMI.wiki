@@ -1,5 +1,6 @@
 TODO add more screencaps  
 
+If you view these images full size on a 1080p HD monitor you will get exactly the same quality as the output of the converter in integer/sharp scaling mode.  
 
 [BBC mode 0:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/bbc_mode0.png)
 [[images/gallery/bbc_mode0.png]]
