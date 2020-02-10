@@ -23,8 +23,7 @@ This page lists the parts needed for the 3-Bit (Beeb) version of RGBtoHDMI (by H
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | XC9572XL-10VQG44C | [Farnell&nbsp;2831287](https://uk.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=15001&langId=44&urlRequestType=Base&partNumber=2831287&storeId=10151) | 1 off | U1 | 1 |
-| SN74LS08D 14-pin SOIC | [RS 663&#8209;2375](https://uk.rs-online.com/web/p/products/6632375/) | 1 off | U2 | 5 
-|
+| SN74LS08D 14-pin SOIC | [RS 663&#8209;2375](https://uk.rs-online.com/web/p/products/6632375/) | 1 off | U2 | 5 |
 | Green 0805 LED | [RS 861&#8209;0037](https://uk.rs-online.com/web/p/visible-leds/8610037/) | 2 off | D1-D2 | 50 |
 
 ## Sockets / Connectors
