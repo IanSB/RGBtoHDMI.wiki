@@ -4,7 +4,7 @@ You need either a Raspberry Pi Zero or a Raspberry Pi Zero W. There is no benefi
 
 | Part Description | Supplier | Notes  |
 | ---------------- | -------- | ------ |
-| Raspberry Pi Zero v1.3 or Pi Zero W |
+| Pi Zero v1.3 or Pi Zero W or Pi Zero WH | See below | |
 | 40 pin 2x20 hat dual male headers | [Pi Hut](https://thepihut.com/products/40-pin-2x20-hat-dual-male-headers)| if not already fitted |
 | 1x2 pin straight male 0.1" header | [Farnell 1593411](https://uk.farnell.com/multicomp/2211s-02g/header-1-row-vert-2way/dp/1593411) | min order 50 |
 | Micro SD card | [PiHut](https://thepihut.com/products/blank-micro-sd-cards?variant=12264303165502) | any size will do |
