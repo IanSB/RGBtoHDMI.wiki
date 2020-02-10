@@ -1,6 +1,6 @@
 ## Introduction
 
-This page lists the parts needed for IanB's 6-bit version of RGBtoHDMI:
+This page lists the parts needed for the 6-Bit version of RGBtoHDMI (by IanB):
 
 [[images/6bit.jpg]]
 
