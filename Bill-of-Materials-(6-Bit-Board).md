@@ -44,7 +44,8 @@ Notes:
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | SPST Momentary Action Tactile Switch | [RS 758&#8209;1941](https://uk.rs-online.com/web/p/products/7581941/) | 4 off | SW1-SW4 | 20 |
-| 11mm M2.5 threaded spacers | [CPC PC01988](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=PC01988&storeId=10180) | 4 off |  | 50 |
+| Black Plastic Protective Case for Raspberry Pi Zero | [Ebay](https://www.ebay.co.uk/itm/1x-Black-Plastic-Protective-Case-for-Raspberry-Pi-Zero-VQHNY/402069802614)| 1 off |  | 1 |
+| 11mm M2.5 threaded spacers | [CPC PC01982](https://cpc.farnell.com/ettinger/05-12-113/hex-spacer-standoff-m2-5-11mm/dp/PC01982) | 2 off |  | 1 |
 
 ## Cable assembly
 
