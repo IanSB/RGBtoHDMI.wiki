@@ -33,4 +33,13 @@ IBM PC:
 [PC EGA+ 640x480:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/vga_win311.png)
 [[images/gallery/vga_win311.png]]
 
+Amstrad CPC:
 
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amstrad.png)
+[[images/gallery/amstrad.png]]
+
+[Demo1:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amstrad2.png)
+[[images/gallery/amstrad2.png]]
+
+[Demo2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amstrad3.png)
+[[images/gallery/amstrad3.png]]
