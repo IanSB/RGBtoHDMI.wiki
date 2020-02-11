@@ -18,7 +18,7 @@ If you do want to use an external programmer, there are clones of the Xilinx USB
 Atom modification:
 [[images/Atom-cpldmod.jpg]]  
 
-3 bit board modification:
+3 bit/Beeb board modification:
 [[images/3bit-cpldmod.jpg]]  
 
 
