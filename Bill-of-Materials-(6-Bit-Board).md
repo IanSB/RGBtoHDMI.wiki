@@ -10,7 +10,7 @@ This page lists the parts needed for the 6-Bit version of RGBtoHDMI (by IanB):
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | 1K 0805 Resistor | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 5 off | R1-5 | 50 |
 | 10K 0805 Resistor | [RS 740&#8209;9072](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409072) | 1 off | R6 | 50 |
-| Bourns 4605X-101-222LF 2K2 Resistor Network | [Farnell 9356088](https://uk.farnell.com/bourns/4605x-101-222lf/resistor-network-2k2/dp/9356088) | 2 off | RN1-2 | 1 |
+| Bourns 4605X-101-472LF 4K7 Resistor Network | [Farnell 9356100](https://uk.farnell.com/bourns/4605x-101-472lf/resistor-network-4k7/dp/9356100) | 2 off | RN1-2 | 1 |
 
 ## Capacitors
 

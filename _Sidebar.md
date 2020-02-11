@@ -14,3 +14,4 @@ User Documenataion
 * [[Reference Guide]]
 * [[Hardware Guide]]
 * [[Tutorial on Adding a New Profile]]
+* [[Gallery of Screencaps]]
