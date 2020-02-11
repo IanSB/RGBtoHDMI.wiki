@@ -47,7 +47,7 @@ Notes:
 | Black Plastic Protective Case for Raspberry Pi Zero | [Ebay](https://www.ebay.co.uk/itm/1x-Black-Plastic-Protective-Case-for-Raspberry-Pi-Zero-VQHNY/402069802614)| 1 off |  | 1 |
 | 11mm M2.5 threaded spacers | [CPC PC01982](https://cpc.farnell.com/ettinger/05-12-113/hex-spacer-standoff-m2-5-11mm/dp/PC01982) | 2 off |  | 1 |
 
-[Drilling Template for above case]([[images/Drilling_template.pdf]])
+[Drilling Template for above case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)
 
 ## Cable assembly
 
