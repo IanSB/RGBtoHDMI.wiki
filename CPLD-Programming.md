@@ -15,7 +15,12 @@ If you do want to use an external programmer, there are clones of the Xilinx USB
 
 ## Modifying the Atom and 3-Bit/Beeb boards
 
-TODO
+Atom modification:
+[[images/Atom-cpldmod.jpg]]  
+
+3 bit board modification:
+[[images/3bit-cpldmod.jpg]]  
+
 
 ## Programming the CPLD directly from the Pi
 
