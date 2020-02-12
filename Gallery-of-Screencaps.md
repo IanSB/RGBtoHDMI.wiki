@@ -2,6 +2,7 @@
 
 TODO add more screencaps  
 
+The converter has a screencap feature where a frame of the souce can be saved as a png file and all the images below came from real hardware.
 If you click on the links to view these images and zoom to full size on a 1080p HD monitor you will get exactly the same quality as the output of the converter in integer/sharp scaling mode.  
 
 BBC Micro:
