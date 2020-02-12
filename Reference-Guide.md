@@ -381,6 +381,20 @@ _Values: Normal / Odd / Even / Half Odd / Half Even_
 
 This option is not shown in the menu with latest CPLDs and is used by old CPLDs to sample lower resolution sources like the Atom  
 
+## Sampling Menu (Beeb and Generic/Digital)
+
+[[images/reference/sampling_ttl.png]]
+[[images/reference/sampling_ttl_mode7.png]]
+[[images/reference/sampling_analog_rgb.png]]
+[[images/reference/sampling_yuv.png]]
+[[images/reference/sampling_atom.png]]
+
+The contents of the sampling menu differ depending on which implementation of the RGBtoHDMI you have. This section describes the Beeb and Generic versions.
+
+Some options are only relevant to the Analog front end.
+
+
+
 ## Sampling Menu (Atom)
 
 TODO: Add Screen Capture
@@ -399,15 +413,7 @@ _Values: Off / On_
 
 _Values: Off / On_
 
-## Sampling Menu (Beeb and Generic/Digital)
 
-[[images/reference/sampling_beeb.png]]
-
-[[images/reference/sampling_analog_rgb.png]]
-
-The contents of the sampling menu differ depending on which implementation of the RGBtoHDMI you have. This section describes the Beeb and Generic versions.
-
-Some options are only relevant to the Analog front end.
 
 ### Source Type
 
