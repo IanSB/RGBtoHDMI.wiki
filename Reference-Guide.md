@@ -301,12 +301,11 @@ e.g. for a BBC micro this would be set to 1 (1:2 aspect pixels)
 
 ### V Pixel Aspect
 
+_Values: 0-8_
+
 Sets the vertical pixel aspect ratio (not the screen aspect ratio)  
 This is used to determine the integer scaling ratio. If it is set to 0, integer scaling will try to fill as much of the screen as possible without maintaining a fixed aspect ratio.    
 e.g. for a BBC micro this would be set to 2 (1:2 aspect pixels)
-
-_Values: 0-8_
-
 
 ### FB Size
 
@@ -381,12 +380,92 @@ _Values: Normal / Odd / Even / Half Odd / Half Even_
 
 This option is not shown in the menu with latest CPLDs and is used by old CPLDs to sample lower resolution sources like the Atom  
 
-## Sampling Menu (Beeb and Generic/Digital)
+## Sampling Menu (3 BIT & 6 BIT TTL digital inputs)
 
-[[images/reference/sampling_ttl.png]]
+This menu varies when used with a BBC micro depending on the video mode.  
+
+In mode 7 the following options are available:
 [[images/reference/sampling_ttl_mode7.png]]
+
+In all other BBC modes and with all other supported computers the following options are displayed:
+[[images/reference/sampling_ttl.png]]
+### Setup Mode
+
+_Values: Normal / Set Delay_
+
+This setting makes it easier to setup the Delay value.  
+Selecting "Set Delay" reduces the capture area to the minimum values and you can adjust the delay value so that the video exactly lines up with the capture area.
+
+This setting is automatically returned to "Normal" when you leave the sampling menu.
+
+### All Offsets
+
+_Values: 0-5 or 0-7_
+
+This adjusts the video sampling point and it can be changed to eliminate any noise in the video signal.
+This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
+The range (0-5 or 0-7) depends on the Divider setting below.
+
+### A-F Offsets
+
+_Values 0-7_
+
+These offsets are available in BBC mode 7 teletext only and can be used to fine adjust the sampling when used with the non-symmetrical 12 Mhz pixel clock used in that mode.
+
+### Half
+...
+
+### Divider
+
+_Values: 6 or 8_
+
+Sets whether the master sampling clock is divided by 6 or by 8 to give the pixel clock. This also changes the range of sampling points from 0-5 to 0-7.
+
+### Delay
+
+_Values: 0 to 15_  
+
+Adjusts the fine horizontal position of the capture area that has been set in the Geometry menu.  
+When used with a BBC micro this value is set automatically as part of the "Auto Calibrate Video Sampling" option.  
+
+### Sample Mode
+
+_Values: Normal (3ppp) / Double (6ppp) / Half-Odd (3bpp) / Half Even (3bpp)_ 
+ 
+Changes the type of sampling:  
+Normal (3ppp) = 3 Bits per pixel sampling.  
+Double (6ppp) = 6 Bits per pixel sampling (only works with the 6 BIT board).  
+Half-Odd (3bpp) = Sample every other pixel (Odd only) at double the pixel clock rate.  
+Half Even (3bpp) = Sample every other pixel (Even only) at double the pixel clock rate.  
+The last two options provide increased accuracy of sampling for use with BBC mode7 teletext.  
+
+### Input Mux
+
+_Values: Off / On_
+
+In the 3 BIT board when set to on, a TTL buffer chip is switched into the RGB capture lines to change the logic thresholds from CMOS to TTL which improves logic level detection with some computers such as the Electron although it is not essential.
+This option is currently unused with the 6 BIT board in TTL and analog RGB modes.
+
+## Sampling Menu (6 BIT RGB analog inputs)
+
+When the analog addon board is fitted, the following additional "DAC" menu options are displayed:
 [[images/reference/sampling_analog_rgb.png]]
+
+### Delay
+
+_Values: 0 to 15_  
+
+
+
+## Sampling Menu (6 BIT YUV analog inputs)
+
+
+
+When the the CPLD reprogrammed to the YUV version, the following additional "DAC" menu options are displayed:
+
 [[images/reference/sampling_yuv.png]]
+
+
 [[images/reference/sampling_atom.png]]
 
 The contents of the sampling menu differ depending on which implementation of the RGBtoHDMI you have. This section describes the Beeb and Generic versions.
