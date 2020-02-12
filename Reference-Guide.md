@@ -93,7 +93,7 @@ NOTE Scanlines will not be visible when the menu is on screen.
 ### Scanline Level
 
 Sets the intensity of the scanlines.  
-0 = blank, 15 = very slightly dimmed compared to the non-scanlines.
+0 = black, 15 = very slightly dimmed compared to the non-scanlines.
 
 _Values: 0-15_
 
