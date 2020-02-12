@@ -18,6 +18,20 @@ BBC Micro:
 [BBC mode 2 with in band palette reprogramming:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/bbc_palette.png)
 [[images/gallery/bbc_palette.png]]
 
+Atom:
+
+[Atom Clear 4: 256x192 2 colours; Atom Software Archive](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/atom1.png)
+[[images/gallery/atom1.png]]
+
+[Atom Clear 0: 32x16 text / 64x96 block graphics; Colour Test 1 from the archive](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/atom2.png)
+[[images/gallery/atom2.png]]
+
+[Atom Clear 4a: 128x192 4 colours; Atomic Flappy Bird]
+(https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/atom3.png)
+[[images/gallery/atom3.png]]
+
+[Atom Clear 4: 256x192 2 colours; 3D Plotting from Atomic Theory and Practice](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/atom4.png)
+[[images/gallery/atom4.png]]
 
 IBM PC:
 
