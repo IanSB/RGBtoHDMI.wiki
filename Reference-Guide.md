@@ -243,7 +243,9 @@ When setting the offset and minimum values, select "Set Minimum" which reduces t
 
 Similarly select "Set Maximum" before adjusting the maximum values as this forces the capture area to the maximum values
 
-Finally select "Set Clock/Line" when setting the clock and line values as this disables the clock tolerance which is required when making clock and line adjustments.
+Finally select "Set Clock/Line" when setting the clock and line values as this disables the clock tolerance which is required when making clock and line adjustments.  
+
+This setting is automatically returned to "Normal" when you leave the geometry menu.
 
 ### H Offset
 
