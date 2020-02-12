@@ -2,11 +2,11 @@
 
 ## Introduction
 
-The RGBtoHDMI interface converts the "digital" RGB video signal from vintage computers like the BBC Micro or PC MDA/CGA/EGA to HDMI compatible with most modern TV/Monitors. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample each of the Beeb's video modes to give a pixel-perfect rendition. It also has low lag of around 3 milliseconds.
+The RGBtoHDMI interface converts the "digital" RGB video signal from vintage computers like the BBC Micro or PC MDA/CGA/EGA to HDMI or DVI compatible with most modern TV/Monitors. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample each of the Beeb's video modes to give a pixel-perfect rendition. It also has low lag of around 3 milliseconds.
 
 An addon analog interface is available for the 6 bit version of the converter to support a limited number of computers with analog RGB / YUV output such as Amstrad CPC, Spectrum, Atom or Dragon, or monochrome composite output such as UK101, Superboad II, ZX80, ZX81 and Apple II.  
 
-One unusual feature of the converter is optional integer scaling where one original pixel on the computer is scaled to an exact number of lcd pixels without using any interpolation filtering. This results in output from real hardware that looks as clean and sharp as an emulator although you can use filtering if you prefer.
+One unusual feature of the converter is optional integer scaling where one original pixel on the computer is scaled to an exact number of lcd pixels without using any interpolation filtering. This results in the low resolution output from real hardware looking as clean and sharp as sources output at the native resolution of the lcd (see the gallery for examples) although you can use filtering if you prefer.
 
 Converter 'hat' fitted to Raspberry Pi zero:
 [[images/IMG_1390.JPG]]
