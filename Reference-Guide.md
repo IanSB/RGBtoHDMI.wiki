@@ -540,7 +540,7 @@ _Values: Off /On_
 
 Enables noise filtering in the U & V channels
 
-### Subsample C
+### Subsample U & V
 
 _Values: Off /On_
 
@@ -550,7 +550,7 @@ Halves the sample rate on the U and V channels (Used on 6847 sources)
 
 _Values: Off /On_
 
-Inverts the R-Y (V) signal on alternate lines (Required by 48K Spectrum input)
+Inverts the V (R-Y) signal on alternate lines (Required by 48K Spectrum input)
 
 ### Sync Edge
 
