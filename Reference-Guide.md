@@ -528,17 +528,17 @@ _Values: 0-15_
 This adjusts the video sampling point and it can be changed to eliminate any noise in the video signal.
 This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
 
-### C Filter
-
-_Values: Off /On_
-
-Enables noise filtering in the U & V channels
-
-### L Filter
+### Filter Y
 
 _Values: Off /On_
 
 Enables noise filtering in the Y channel
+
+### Filter U & V
+
+_Values: Off /On_
+
+Enables noise filtering in the U & V channels
 
 ### Subsample C
 
@@ -546,7 +546,7 @@ _Values: Off /On_
 
 Halves the sample rate on the U and V channels (Used on 6847 sources)
 
-### R-Y Pal Switch
+### Pal Switch
 
 _Values: Off /On_
 
@@ -643,15 +643,16 @@ _Values: 0-15_
 This adjusts the video sampling point and it can be changed to eliminate any noise in the video signal.
 This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
 
-### C Filter
+### Filter Y
+
+_Values: Off /On_
+
+Enables noise filtering in the Y channel
+
+### Filter U & V
 
 _Values: Off /On_
 
 Enables noise filtering in the U & V channels
 
-### L Filter
-
-_Values: Off /On_
-
-Enables noise filtering in the Y channel
 
