@@ -57,3 +57,33 @@ Amstrad CPC:
 
 [Demo2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amstrad3.png)
 [[images/gallery/amstrad3.png]]
+
+Dragon 32:
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/dragon32.png)
+[[images/gallery/dragon32.png]]
+
+Spectrum +3:
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrumplus3.png)
+[[images/gallery/spectrumplus3.png]]
+
+Tandy Color Computer:
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/tandycoco.png)
+[[images/gallery/tandycoco.png]]
+
+Spectrum 48K:
+
+[Test screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrum48K.png)
+[[images/gallery/spectrum48K.png]]
+
+ZX81:
+
+[Test screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/zx81.png)
+[[images/gallery/zx81.png]]
+
+UK101:
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/uk101.png)
+[[images/gallery/uk101.png]]
