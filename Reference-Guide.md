@@ -443,7 +443,7 @@ The last two options provide increased accuracy of sampling for use with BBC mod
 
 _Values: Off / On_
 
-In the 3 BIT board when set to on, a TTL buffer chip is switched into the RGB capture lines to change the logic thresholds from CMOS to TTL which improves logic level detection with some computers such as the Electron although it is not essential.
+In the 3 BIT board when set to on, a TTL buffer chip is switched into the RGB input path to change the logic thresholds from CMOS to TTL which improves logic level detection with some computers such as the Electron although it is not essential.
 This option is currently unused with the 6 BIT board in TTL and analog RGB modes.
 
 ## Sampling Menu (6 BIT RGB analog inputs)
