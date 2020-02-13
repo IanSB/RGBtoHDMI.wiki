@@ -451,108 +451,204 @@ This option is currently unused with the 6 BIT board in TTL and analog RGB modes
 When the analog addon board is fitted, the following additional "DAC" menu options are displayed:
 [[images/reference/sampling_analog_rgb.png]]
 
-### Delay
+The DACs are used to set the thresholds for comparators which allow 3 levels of RGB to be discriminated
 
-_Values: 0 to 15_  
+### DAC-A: G Hi
 
+_Values: 0 to 255_  
+
+Sets the voltage of the highest green level above black
+
+### DAC-B: G Lo
+
+_Values: 0 to 255_  
+
+Sets the voltage of the lowest green level above black
+
+### DAC-C: RB Hi
+
+_Values: 0 to 255_  
+
+Sets the voltage of the highest red and blue levels above black
+
+### DAC-D: RB Lo
+
+_Values: 0 to 255_  
+
+Sets the voltage of the lowest red and blue levels above black
+
+### DAC-E: G Mid/VS
+
+_Values: 0 to 255_  
+
+Sets the voltage of the Vsync input which is also connected to the green signal.    
+This is currently unused and should be set to 255. (It is used in YUV mode)
+
+### DAC-F: Sync
+
+_Values: 0 to 255_  
+
+Sets the voltage threshold of the sync input
+
+### DAC-G: Terminate
+
+_Values: Off / On_  
+
+This DAC is used a logic level to turn the 75 ohm termination on or off
+
+### DAC-H: G Clamp
+
+_Values: 0 to 255_  
+
+The G input is clamped using sync tip clamping and this sets the clamping voltage level
+For RGB inputs, this is normally set to 0
 
 
 ## Sampling Menu (6 BIT YUV analog inputs)
 
-
-
-When the the CPLD reprogrammed to the YUV version, the following additional "DAC" menu options are displayed:
+When the the CPLD reprogrammed to the YUV version, the following menu options are displayed:
 
 [[images/reference/sampling_yuv.png]]
+### Setup Mode
 
+_Values: Normal / Set Delay_
 
-[[images/reference/sampling_atom.png]]
+This setting makes it easier to setup the Delay value.  
+Selecting "Set Delay" reduces the capture area to the minimum values and you can adjust the delay value so that the video exactly lines up with the capture area.
 
-The contents of the sampling menu differ depending on which implementation of the RGBtoHDMI you have. This section describes the Beeb and Generic versions.
-
-Some options are only relevant to the Analog front end.
-
-
-
-## Sampling Menu (Atom)
-
-TODO: Add Screen Capture
-
-The contents of the sampling menu differ depending on which implementation of the RGBtoHDMI you have. This section describes the Atom version.
+This setting is automatically returned to "Normal" when you leave the sampling menu.
 
 ### Offset
 
 _Values: 0-15_
 
+This adjusts the video sampling point and it can be changed to eliminate any noise in the video signal.
+This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
+
 ### C Filter
 
-_Values: Off / On_
+_Values: Off /On_
+
+Enables noise filtering in the U & V channels
 
 ### L Filter
 
-_Values: Off / On_
+_Values: Off /On_
 
+Enables noise filtering in the Y channel
 
+### Subsample C
 
-### Source Type
+_Values: Off /On_
 
-_Values: Digital RGB (TTL) / Analog RGB/CVBS_
+Halves the sample rate on the U and V channels (Used on 6847 sources)
 
-Only relevant to the Analog Front End.
+### R-Y Pal Switch
 
-### All Offsets
+_Values: Off /On_
 
-_Values: 0 - <divider - 1>_
+Inverts the R-Y (V) signal on alternate lines (Required by 48K Spectrum input)
 
-### A Offset
-### B Offset
-### C Offset
-### D Offset
-### E Offset
-### F Offset
+### Sync Edge
 
-_Values: 0 - <divider - 1>_
+_Values _Trailing / Leading_
 
-### Half
+Sets whether sync timing is taken from the Trailing or Leading edge of the sync pulse
+This should normally be set to "Trailing" and only set to "Leading" if there is a problem with the trailing edge of the sync pulse.
+"Leading" is currently only used by UK101, Superboard and Spectrum 48K
 
-_Values: Off / On_
+### Clamp Type
 
-### Divider
+_Values Sync Tip / Back Porch Short / Back Porch Medium /  Back Porch Long / Back Porch Auto
 
-_Values: 6 / 8_
+Switches the type of clamping from sync tip to back porch.  
+The Auto option automatically selects the right length for the current sample clock.
 
 ### Delay
 
-_Values: 0-15_
+_Values: 0 to 15_  
 
-### Sample Mode
-
-_Values: Normal (3bpp) / Double (6bpp) / Half-Odd (3bpp) / Half-Even (3bpp)_
+Adjusts the fine horizontal position of the capture area that has been set in the Geometry menu.  
 
 ### Input Mux
 
 _Values: Off / On_
 
-### Termination
+Used to change the behaviour of the DAC-E: Y Mid/VS setting (see below)
 
-_Values: Off / On_
+The eight DACs below are used to set the thresholds for comparators which allow 3 levels of YUV to be discriminated
 
-Only relevant to the Analog Front End.
+### DAC-A: Y Hi
 
-### Sync Level
+_Values: 0 to 255_  
 
-_Values: 0-255_
+Sets the voltage of the highest Y level above black
 
-Only relevant to the Analog Front End.
+### DAC-B: Y Lo
 
-### 50% Level
+_Values: 0 to 255_  
 
-_Values: 0-255_
+Sets the voltage of the lowest Y level above black
 
-Only relevant to the Analog Front End.
+### DAC-C: UV Hi
 
-### 100% Level
+_Values: 0 to 255_  
 
-_Values: 0-255_
+Sets the voltage of the highest U and V levels
 
-Only relevant to the Analog Front End.
+### DAC-D: UV Lo
+
+_Values: 0 to 255_  
+
+Sets the voltage of the lowest U and V levels
+
+### DAC-E: Y Mid/VS
+
+_Values: 0 to 255_  
+
+Sets the voltage of the Vsync input which is also connected to the Y signal.  
+When Input Mux is set to off, this is used to discriminate the Vsync signal on 6847 sources.  
+When Input Mux is set to on, this switches the Y input from 3 levels to 4 levels and the value is used to set the threshold for the middle Y level.  
+
+### DAC-F: Sync
+
+_Values: 0 to 255_  
+
+Sets the voltage threshold of the sync input
+
+### DAC-G: Terminate
+
+_Values: Off / On_  
+
+This DAC is used a logic level to turn the 75 ohm termination on or off
+
+### DAC-H: Y Clamp
+
+_Values: 0 to 255_  
+
+The Y input is clamped using sync tip clamping or back porch clamping and this sets the clamping voltage level
+
+
+## Sampling Menu (Atom)
+
+[[images/reference/sampling_atom.png]]
+
+### Offset
+
+_Values: 0-15_
+
+This adjusts the video sampling point and it can be changed to eliminate any noise in the video signal.
+This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
+
+### C Filter
+
+_Values: Off /On_
+
+Enables noise filtering in the U & V channels
+
+### L Filter
+
+_Values: Off /On_
+
+Enables noise filtering in the Y channel
+
