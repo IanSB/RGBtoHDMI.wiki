@@ -493,11 +493,11 @@ _Values: 0 to 255_
 
 Sets the voltage threshold of the sync input
 
-### DAC-G: Terminate
+### DAC-G: Spare
 
-_Values: Off / On_  
+_Values: 0 to 255_ 
 
-This DAC is used a logic level to turn the 75 ohm termination on or off
+Not used, reserved for future interface designs
 
 ### DAC-H: G Clamp
 
@@ -505,6 +505,12 @@ _Values: 0 to 255_
 
 The G input is clamped using sync tip clamping and this sets the clamping voltage level
 For RGB inputs, this is normally set to 0
+
+### Terminate:
+
+_Values Off / On_
+
+Switches 75 ohm termination on or off
 
 
 ## Sampling Menu (6 BIT YUV analog inputs)
@@ -536,25 +542,25 @@ Enables noise filtering in the Y channel
 
 ### Filter U & V
 
-_Values: Off /On_
+_Values: Off / On_
 
 Enables noise filtering in the U & V channels
 
 ### Subsample U & V
 
-_Values: Off /On_
+_Values: Off / On_
 
 Halves the sample rate on the U and V channels (Used on 6847 sources)
 
 ### Pal Switch
 
-_Values: Off /On_
+_Values: Off / On_
 
 Inverts the V (R-Y) signal on alternate lines (Required by 48K Spectrum input)
 
 ### Sync Edge
 
-_Values _Trailing / Leading_
+_Values Trailing / Leading_
 
 Sets whether sync timing is taken from the Trailing or Leading edge of the sync pulse
 This should normally be set to "Trailing" and only set to "Leading" if there is a problem with the trailing edge of the sync pulse.
@@ -562,7 +568,7 @@ This should normally be set to "Trailing" and only set to "Leading" if there is 
 
 ### Clamp Type
 
-_Values Sync Tip / Back Porch Short / Back Porch Medium /  Back Porch Long / Back Porch Auto
+_Values Sync Tip / Back Porch Short / Back Porch Medium /  Back Porch Long / Back Porch Auto_
 
 Switches the type of clamping from sync tip to back porch.  
 The Auto option automatically selects the right length for the current sample clock.
@@ -619,17 +625,24 @@ _Values: 0 to 255_
 
 Sets the voltage threshold of the sync input
 
-### DAC-G: Terminate
+### DAC-G: Spare
 
-_Values: Off / On_  
+_Values: 0 to 255_ 
 
-This DAC is used a logic level to turn the 75 ohm termination on or off
+Not used, reserved for future interface designs
 
 ### DAC-H: Y Clamp
 
 _Values: 0 to 255_  
 
 The Y input is clamped using sync tip clamping or back porch clamping and this sets the clamping voltage level
+
+### Terminate:
+
+_Values Off / On_
+
+Switches 75 ohm termination on or off
+
 
 
 ## Sampling Menu (Atom)
@@ -645,13 +658,13 @@ This value is automatically set by using the "Auto Calibrate Video Sampling" opt
 
 ### Filter Y
 
-_Values: Off /On_
+_Values: Off / On_
 
 Enables noise filtering in the Y channel
 
 ### Filter U & V
 
-_Values: Off /On_
+_Values: Off / On_
 
 Enables noise filtering in the U & V channels
 
