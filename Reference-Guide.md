@@ -523,6 +523,8 @@ For RGB inputs, this is normally set to 0
 When the the CPLD reprogrammed to the YUV version, the following menu options are displayed:
 
 [[images/reference/sampling_yuv.png]]
+The eight DACs below are used to set the thresholds for comparators which allow 3 levels of YUV to be discriminated.  
+
 ### Setup Mode
 
 _Values: Normal / Set Delay_
@@ -595,8 +597,6 @@ Used to change the behaviour of the DAC-E: Y Mid/VS setting (see below)
 _Values Off / On_
 
 Switches 75 ohm termination on or off
-
-The eight DACs below are used to set the thresholds for comparators which allow 3 levels of YUV to be discriminated
 
 ### DAC-A: Y Hi
 
