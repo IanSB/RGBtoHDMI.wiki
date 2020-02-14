@@ -433,13 +433,13 @@ When used with a BBC micro this value is set automatically as part of the "Auto 
 
 ### Sample Mode
 
-_Values: Normal (3ppp) / Double (6ppp) / Half-Odd (3bpp) / Half Even (3bpp)_ 
+_Values: 3 Bits Per Pixel / 6 Bits Per Pixel / Half-Odd (3BPP) / Half Even (3BPP)_ 
  
 Changes the type of sampling:  
-Normal (3ppp) = 3 Bits per pixel sampling.  
-Double (6ppp) = 6 Bits per pixel sampling (only works with the 6 BIT board).  
-Half-Odd (3bpp) = Sample every other pixel (Odd only) at double the pixel clock rate.  
-Half Even (3bpp) = Sample every other pixel (Even only) at double the pixel clock rate.  
+3 Bits Per Pixel = 3 Bits per pixel sampling.  
+6 Bits Per Pixel = 6 Bits per pixel sampling (only works with the 6 BIT board).  
+Half-Odd (3BPP) = Sample every other pixel (Odd only) at double the pixel clock rate.  
+Half Even (3BPP) = Sample every other pixel (Even only) at double the pixel clock rate.  
 The last two options provide increased accuracy of sampling for use with BBC mode7 teletext.  
 
 ### Input Mux
