@@ -13,6 +13,12 @@ Either here, or in the Adding a new Profile Tutorial, we need some diagrams that
 - Overscan (Min/Half-Way/Max/Auto)
 - Scaling (Integer/Fill 4:3/Fill All)
 
+## Main Menu
+This is the initial menu displayed when the menu button is pressed and can be used to setup RGBtoHDMI for first use and to select all the other menu options
+
+[[images/reference/main.png]]
+
+
 ## Info Menu
 This menu allows various information to be displayed and also allows rebooting and programming of the CPLD.
 
@@ -93,7 +99,7 @@ NOTE Scanlines will not be visible when the menu is on screen.
 ### Scanline Level
 
 Sets the intensity of the scanlines.  
-0 = blank, 15 = very slightly dimmed compared to the non-scanlines.
+0 = black, 15 = very slightly dimmed compared to the non-scanlines.
 
 _Values: 0-15_
 
@@ -243,7 +249,9 @@ When setting the offset and minimum values, select "Set Minimum" which reduces t
 
 Similarly select "Set Maximum" before adjusting the maximum values as this forces the capture area to the maximum values
 
-Finally select "Set Clock/Line" when setting the clock and line values as this disables the clock tolerance which is required when making clock and line adjustments.
+Finally select "Set Clock/Line" when setting the clock and line values as this disables the clock tolerance which is required when making clock and line adjustments.  
+
+This setting is automatically returned to "Normal" when you leave the geometry menu.
 
 ### H Offset
 
@@ -299,12 +307,11 @@ e.g. for a BBC micro this would be set to 1 (1:2 aspect pixels)
 
 ### V Pixel Aspect
 
+_Values: 0-8_
+
 Sets the vertical pixel aspect ratio (not the screen aspect ratio)  
 This is used to determine the integer scaling ratio. If it is set to 0, integer scaling will try to fill as much of the screen as possible without maintaining a fixed aspect ratio.    
 e.g. for a BBC micro this would be set to 2 (1:2 aspect pixels)
-
-_Values: 0-8_
-
 
 ### FB Size
 
@@ -379,93 +386,290 @@ _Values: Normal / Odd / Even / Half Odd / Half Even_
 
 This option is not shown in the menu with latest CPLDs and is used by old CPLDs to sample lower resolution sources like the Atom  
 
-## Sampling Menu (Atom)
+## Sampling Menu (3 BIT & 6 BIT TTL digital inputs)
 
-TODO: Add Screen Capture
+This menu varies when used with a BBC micro depending on the video mode.  
 
-The contents of the sampling menu differ depending on which implementation of the RGBtoHDMI you have. This section describes the Atom version.
+In mode 7 the following options are available:
+[[images/reference/sampling_ttl_mode7.png]]
 
-### Offset
+In other BBC modes and with all other supported computers the following options are displayed:
+[[images/reference/sampling_ttl.png]]
+### Setup Mode
 
-_Values: 0-15_
+_Values: Normal / Set Delay_
 
-### C Filter
+This setting makes it easier to setup the Delay value.  
+Selecting "Set Delay" reduces the capture area to the minimum values and you can adjust the delay value so that the video exactly lines up with the capture area.
 
-_Values: Off / On_
-
-### L Filter
-
-_Values: Off / On_
-
-## Sampling Menu (Beeb and Generic/Digital)
-
-[[images/reference/sampling_beeb.png]]
-
-[[images/reference/sampling_analog_rgb.png]]
-
-The contents of the sampling menu differ depending on which implementation of the RGBtoHDMI you have. This section describes the Beeb and Generic versions.
-
-Some options are only relevant to the Analog front end.
-
-### Source Type
-
-_Values: Digital RGB (TTL) / Analog RGB/CVBS_
-
-Only relevant to the Analog Front End.
+This setting is automatically returned to "Normal" when you leave the sampling menu.
 
 ### All Offsets
 
-_Values: 0 - <divider - 1>_
+_Values: 0-5 or 0-7_
 
-### A Offset
-### B Offset
-### C Offset
-### D Offset
-### E Offset
-### F Offset
+This adjusts the video sampling point and it can be changed to eliminate any noise in the video signal.
+This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
+The range (0-5 or 0-7) depends on the Divider setting below.
 
-_Values: 0 - <divider - 1>_
+### A-F Offsets
+
+_Values 0-7_
+
+These offsets are available in BBC mode 7 teletext only and can be used to fine adjust the sampling when used with the non-symmetrical 12 Mhz pixel clock used in that mode.
 
 ### Half
 
 _Values: Off / On_
 
+This setting adds an additional sampling delay of half a pixel. It is set as required during Mode 7 auto calibration if the optimal sampling point is at one extreme of the range. For example, if the sampling point is 0-1 or 6-7, then this setting will be enabled to shift the sampling point to 2-5 (i.e. in the middle of the range). This gives scope for incremental adjustment of the individial A-F sampling offsets, without any risk of them reaching the limits.
+
 ### Divider
 
-_Values: 6 / 8_
+_Values: 6 or 8_
+
+Sets whether the master sampling clock is divided by 6 or by 8 to give the pixel clock. This also changes the range of sampling points from 0-5 to 0-7.
 
 ### Delay
 
-_Values: 0-15_
+_Values: 0 to 15_  
+
+Adjusts the fine horizontal position of the capture area that has been set in the Geometry menu.  
+When used with a BBC micro this value is set automatically as part of the "Auto Calibrate Video Sampling" option.  
 
 ### Sample Mode
 
-_Values: Normal (3bpp) / Double (6bpp) / Half-Odd (3bpp) / Half-Even (3bpp)_
+_Values: 3 Bits Per Pixel / 6 Bits Per Pixel / Half-Odd (3BPP) / Half Even (3BPP)_ 
+ 
+Changes the type of sampling:  
+3 Bits Per Pixel = 3 Bits per pixel sampling.  
+6 Bits Per Pixel = 6 Bits per pixel sampling (only works with the 6 BIT board).  
+Half-Odd (3BPP) = Sample every other pixel (Odd only) at double the pixel clock rate.  
+Half Even (3BPP) = Sample every other pixel (Even only) at double the pixel clock rate.  
+The last two options provide increased accuracy of sampling for use with BBC mode7 teletext.  
 
 ### Input Mux
 
 _Values: Off / On_
 
-### Termination
+In the 3 BIT board when set to on, a TTL buffer chip is switched into the RGB input path to change the logic thresholds from CMOS to TTL which improves logic level detection with some computers such as the Electron although it is not essential.
+This option is currently unused with the 6 BIT board in TTL and analog RGB modes.
+
+## Sampling Menu (6 BIT RGB analog inputs)
+
+When the analog addon board is fitted, the following additional "DAC" menu options are displayed:
+[[images/reference/sampling_analog_rgb.png]]
+The DACs are used to set the thresholds for comparators which allow 3 levels of RGB to be discriminated  
+
+### Terminate:
+
+_Values Off / On_
+
+Switches 75 ohm termination on or off
+
+### DAC-A: G Hi
+
+_Values: 0 to 255_  
+
+Sets the voltage of the highest green level above black
+
+### DAC-B: G Lo
+
+_Values: 0 to 255_  
+
+Sets the voltage of the lowest green level above black
+
+### DAC-C: RB Hi
+
+_Values: 0 to 255_  
+
+Sets the voltage of the highest red and blue levels above black
+
+### DAC-D: RB Lo
+
+_Values: 0 to 255_  
+
+Sets the voltage of the lowest red and blue levels above black
+
+### DAC-E: G Mid/VS
+
+_Values: 0 to 255_  
+
+Sets the voltage of the Vsync input which is also connected to the green signal.    
+This is currently unused and should be set to 255. (It is used in YUV mode)
+
+### DAC-F: Sync
+
+_Values: 0 to 255_  
+
+Sets the voltage threshold of the sync input
+
+### DAC-G: Spare
+
+_Values: 0 to 255_ 
+
+Not used, reserved for future interface designs
+
+### DAC-H: G Clamp
+
+_Values: 0 to 255_  
+
+The G input is clamped using sync tip clamping and this sets the clamping voltage level
+For RGB inputs, this is normally set to 0
+
+
+## Sampling Menu (6 BIT YUV analog inputs)
+
+When the the CPLD reprogrammed to the YUV version, the following menu options are displayed:
+
+[[images/reference/sampling_yuv.png]]
+The eight DACs below are used to set the thresholds for comparators which allow 3 levels of YUV to be discriminated.  
+
+### Setup Mode
+
+_Values: Normal / Set Delay_
+
+This setting makes it easier to setup the Delay value.  
+Selecting "Set Delay" reduces the capture area to the minimum values and you can adjust the delay value so that the video exactly lines up with the capture area.
+
+This setting is automatically returned to "Normal" when you leave the sampling menu.
+
+### Offset
+
+_Values: 0-15_
+
+This adjusts the video sampling point and it can be changed to eliminate any noise in the video signal.
+This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
+
+### Filter Y
+
+_Values: Off /On_
+
+Enables noise filtering in the Y channel
+
+### Filter UV
 
 _Values: Off / On_
 
-Only relevant to the Analog Front End.
+Enables noise filtering in the U & V channels
 
-### Sync Level
+### Subsample UV
 
-_Values: 0-255_
+_Values: Off / On_
 
-Only relevant to the Analog Front End.
+Halves the sample rate on the U and V channels (Used on 6847 sources)
 
-### 50% Level
+### Pal Switch
 
-_Values: 0-255_
+_Values: Off / On_
 
-Only relevant to the Analog Front End.
+Inverts the V (R-Y) signal on alternate lines (Required by 48K Spectrum input)
 
-### 100% Level
+### Sync Edge
 
-_Values: 0-255_
+_Values Trailing / Leading_
 
-Only relevant to the Analog Front End.
+Sets whether sync timing is taken from the Trailing or Leading edge of the sync pulse
+This should normally be set to "Trailing" and only set to "Leading" if there is a problem with the trailing edge of the sync pulse.
+"Leading" is currently only used by UK101, Superboard and Spectrum 48K
+
+### Clamp Type
+
+_Values Sync Tip / Back Porch Short / Back Porch Medium /  Back Porch Long / Back Porch Auto_
+
+Switches the type of clamping from sync tip to back porch.  
+The Auto option automatically selects the right length for the current sample clock.
+
+### Delay
+
+_Values: 0 to 15_  
+
+Adjusts the fine horizontal position of the capture area that has been set in the Geometry menu.  
+
+### Input Mux
+
+_Values: Off / On_
+
+Used to change the behaviour of the DAC-E: Y Mid/VS setting (see below)
+
+### Terminate:
+
+_Values Off / On_
+
+Switches 75 ohm termination on or off
+
+### DAC-A: Y Hi
+
+_Values: 0 to 255_  
+
+Sets the voltage of the highest Y level above black
+
+### DAC-B: Y Lo
+
+_Values: 0 to 255_  
+
+Sets the voltage of the lowest Y level above black
+
+### DAC-C: UV Hi
+
+_Values: 0 to 255_  
+
+Sets the voltage of the highest U and V levels
+
+### DAC-D: UV Lo
+
+_Values: 0 to 255_  
+
+Sets the voltage of the lowest U and V levels
+
+### DAC-E: Y Mid/VS
+
+_Values: 0 to 255_  
+
+Sets the voltage of the Vsync input which is also connected to the Y signal.  
+When Input Mux is set to off, this is used to discriminate the Vsync signal on 6847 sources.  
+When Input Mux is set to on, this switches the Y input from 3 levels to 4 levels and the value is used to set the threshold for the middle Y level.  
+
+### DAC-F: Sync
+
+_Values: 0 to 255_  
+
+Sets the voltage threshold of the sync input
+
+### DAC-G: Spare
+
+_Values: 0 to 255_ 
+
+Not used, reserved for future interface designs
+
+### DAC-H: Y Clamp
+
+_Values: 0 to 255_  
+
+The Y input is clamped using sync tip clamping or back porch clamping and this sets the clamping voltage level
+
+
+## Sampling Menu (Atom)
+
+[[images/reference/sampling_atom.png]]
+
+### Offset
+
+_Values: 0-15_
+
+This adjusts the video sampling point and it can be changed to eliminate any noise in the video signal.
+This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
+
+### Filter Y
+
+_Values: Off / On_
+
+Enables noise filtering in the Y channel
+
+### Filter UV
+
+_Values: Off / On_
+
+Enables noise filtering in the U & V channels
+
+
