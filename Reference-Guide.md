@@ -13,6 +13,12 @@ Either here, or in the Adding a new Profile Tutorial, we need some diagrams that
 - Overscan (Min/Half-Way/Max/Auto)
 - Scaling (Integer/Fill 4:3/Fill All)
 
+## Main Menu
+This is the initial menu displayed when the menu button is pressed and can be used to setup RGBtoHDMI for first use and to select all the other menu options
+
+[[images/reference/main.png]]
+
+
 ## Info Menu
 This menu allows various information to be displayed and also allows rebooting and programming of the CPLD.
 
@@ -387,7 +393,7 @@ This menu varies when used with a BBC micro depending on the video mode.
 In mode 7 the following options are available:
 [[images/reference/sampling_ttl_mode7.png]]
 
-In all other BBC modes and with all other supported computers the following options are displayed:
+In other BBC modes and with all other supported computers the following options are displayed:
 [[images/reference/sampling_ttl.png]]
 ### Setup Mode
 
@@ -453,8 +459,13 @@ This option is currently unused with the 6 BIT board in TTL and analog RGB modes
 
 When the analog addon board is fitted, the following additional "DAC" menu options are displayed:
 [[images/reference/sampling_analog_rgb.png]]
+The DACs are used to set the thresholds for comparators which allow 3 levels of RGB to be discriminated  
 
-The DACs are used to set the thresholds for comparators which allow 3 levels of RGB to be discriminated
+### Terminate:
+
+_Values Off / On_
+
+Switches 75 ohm termination on or off
 
 ### DAC-A: G Hi
 
@@ -506,12 +517,6 @@ _Values: 0 to 255_
 The G input is clamped using sync tip clamping and this sets the clamping voltage level
 For RGB inputs, this is normally set to 0
 
-### Terminate:
-
-_Values Off / On_
-
-Switches 75 ohm termination on or off
-
 
 ## Sampling Menu (6 BIT YUV analog inputs)
 
@@ -540,13 +545,13 @@ _Values: Off /On_
 
 Enables noise filtering in the Y channel
 
-### Filter U & V
+### Filter UV
 
 _Values: Off / On_
 
 Enables noise filtering in the U & V channels
 
-### Subsample U & V
+### Subsample UV
 
 _Values: Off / On_
 
@@ -584,6 +589,12 @@ Adjusts the fine horizontal position of the capture area that has been set in th
 _Values: Off / On_
 
 Used to change the behaviour of the DAC-E: Y Mid/VS setting (see below)
+
+### Terminate:
+
+_Values Off / On_
+
+Switches 75 ohm termination on or off
 
 The eight DACs below are used to set the thresholds for comparators which allow 3 levels of YUV to be discriminated
 
@@ -637,13 +648,6 @@ _Values: 0 to 255_
 
 The Y input is clamped using sync tip clamping or back porch clamping and this sets the clamping voltage level
 
-### Terminate:
-
-_Values Off / On_
-
-Switches 75 ohm termination on or off
-
-
 
 ## Sampling Menu (Atom)
 
@@ -662,7 +666,7 @@ _Values: Off / On_
 
 Enables noise filtering in the Y channel
 
-### Filter U & V
+### Filter UV
 
 _Values: Off / On_
 
