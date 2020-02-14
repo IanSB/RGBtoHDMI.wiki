@@ -1,8 +1,8 @@
 ## Introduction
 
 There are currently three different versions of RGBtoHDMI:
-- the Atom board (designed by Hoglet)
 - the 3-Bit board (designed by Hoglet, originally called the Beeb board)
+- the Atom board (designed by Hoglet)
 - the 6-bit board (designed by IanB)
 
 All of these use a CPLD (a Xilinx XC9572XL) which needs programming before the system will function.
@@ -13,18 +13,31 @@ The original Atom and 3-Bit boards required an external programmer to program th
 
 If you do want to use an external programmer, there are clones of the Xilinx USB Platform Cable available cheaply on eBay, for example: [Xilinx USB Platform Cable Clone](https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-for-FPGA-CPLD-C-Mod-XC2C64A/281641090853) (eBay seller t-mall2013, price ~£20)
 
-## Modifying the Atom and 3-Bit/Beeb boards
-
-Atom modification:
-[[images/Atom-cpldmod.jpg]]  
+## Modifying the 3-Bit (Beeb) and Atom boards
 
 3 bit/Beeb board modification:
 [[images/3bit-cpldmod.jpg]]  
 
+Atom modification:
+[[images/Atom-cpldmod.jpg]]  
 
 ## Programming the CPLD directly from the Pi
 
-TODO
+TODO: finalise this
+  
+If a blank CPLD is detected on power up, you will be presented with the CPLD recovery menu. Select the correct CPLD for your system (3 Bit or 6 Bit) to program it, pressing the menu button a second time to confirm.
+
+NOTE: The Atom board CPLD is hidden by default as it will "brick" the 3 or 6 bit systems if programmed in requiring an external xilinx programmer to recover.
+
+To unhide the Atom board CPLD, go to the settings menu and turn "Debug" on then return to the CPLD recovery menu.
+
+If you have programmed the wrong CPLD or have a corrupted CPLD, hold all 3 menu buttons down during reset until you get the "rainbow" screen then wait a few seconds and release the buttons. This will get you back into the recovery menu.
+
+To update the CPLD in an already working system, go to the Info menu and select the "Update CPLD Menu" and select the new CPLD. In this case you will only be offered correct versions for your system so don't need to worry about programming the wrong version.
+
+Placeholder image:
+[[images/reference/info_update_cpld.png]]  
+
 
 ## Programming the CPLD with an external programmer
 
