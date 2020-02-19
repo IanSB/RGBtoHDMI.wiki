@@ -1,5 +1,5 @@
 ## Introduction
-
+### THIS BOARD IS STILL UNDER DEVELOPMENT AND SUBJECT TO CHANGE
 This page lists the parts needed for the optional Analog frontend for the 6-bit Board:
 
 TODO: Add Photo

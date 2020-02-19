@@ -31,7 +31,7 @@ NOTE: The Atom board CPLD is hidden by default as it will "brick" the 3 or 6 bit
 
 To unhide the Atom board CPLD, go to the settings menu and turn "Debug" on then return to the CPLD recovery menu.
 
-If you have programmed the wrong CPLD or have a corrupted CPLD, hold all 3 menu buttons down during reset until you get the "rainbow" screen then wait a few seconds and release the buttons. This will get you back into the recovery menu.
+If you have programmed the wrong CPLD or have a corrupted CPLD, hold all 3 menu buttons down during reset until you get the "rainbow" screen then wait a few seconds and release the buttons. This will get you back into the recovery menu. The recovery menu will not work if you have programmed the Atom CPLD into the 3 or 6 bit boards.
 
 To update the CPLD in an already working system, go to the Info menu and select the "Update CPLD Menu" and select the new CPLD. In this case you will only be offered correct versions for your system so don't need to worry about programming the wrong version.
 

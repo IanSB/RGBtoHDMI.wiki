@@ -577,8 +577,10 @@ This should normally be set to "Trailing" and only set to "Leading" if there is 
 
 _Values Sync Tip / Back Porch Short / Back Porch Medium /  Back Porch Long / Back Porch Auto_
 
-Switches the type of clamping from sync tip to back porch.  
-The Auto option automatically selects the right length for the current sample clock.
+Switches the type of clamping from sync tip to back porch.
+Sync Tip Clamping clamps the incoming Y signal to the bottom of the sync pulse
+Back Porch Clamping clamps the incoming Y signal to the back porch level.  
+The Auto option automatically selects the right length of back porch for the current sample clock.
 
 ### Delay
 
