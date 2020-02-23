@@ -453,7 +453,8 @@ The last two options provide increased accuracy of sampling for use with BBC mod
 _Values: Off / On_
 
 In the 3 BIT board when set to on, a TTL buffer chip is switched into the RGB input path to change the logic thresholds from CMOS to TTL which improves logic level detection with some computers such as the Electron although it is not essential.
-This option is currently unused with the 6 BIT board in TTL and analog RGB modes.
+
+In the 3 BIT board when set to on, sync is sourced from the Vsync input rather than the normal sync input. This is primarily to support sync on green with the analog board.
 
 ## Sampling Menu (6 BIT RGB analog inputs)
 
@@ -461,11 +462,19 @@ When the analog addon board is fitted, the following additional "DAC" menu optio
 [[images/reference/sampling_analog_rgb.png]]
 The DACs are used to set the thresholds for comparators which allow 3 levels of RGB to be discriminated  
 
-### Terminate:
+### Input Coupling:
 
-_Values Off / On_
+_Values DC/High Impedance / AC/High Impedance / DC/75R Termination / AC/75R Termination_
 
-Switches 75 ohm termination on or off
+Changes the way the analog input is handled:  
+DC/High Impedance = the G signal is DC coupled and all RGB inputs are high impedance.  
+AC/High Impedance = the G signal is AC coupled via a capacitor and clamp circuit. All RGB inputs are high impedance.  
+DC/75R Termination = the G signal is DC coupled and all RGB inputs are 75 Ohm terminated.  
+AC/75R Termination = the G signal is AC coupled via a capacitor and clamp circuit. All RGB inputs are 75 Ohm terminated.  
+Note the R and B signals are always DC coupled. 
+
+Generally, only the DC modes should be used with RGB signals as the AC option is primarily for use with YUV sources.
+If AC coupling is selected, the DAC-G setting will have to be adjusted.
 
 ### DAC-A: G Hi
 
@@ -491,12 +500,12 @@ _Values: 0 to 255_
 
 Sets the voltage of the lowest red and blue levels above black
 
-### DAC-E: G Mid/VS
+### DAC-E: G/V Sync
 
 _Values: 0 to 255_  
 
 Sets the voltage of the Vsync input which is also connected to the green signal.    
-This is currently unused and should be set to 255. (It is used in YUV mode)
+If Input Mux is set to "on" (see above) this can be used to detect sync on green.
 
 ### DAC-F: Sync
 
@@ -504,17 +513,11 @@ _Values: 0 to 255_
 
 Sets the voltage threshold of the sync input
 
-### DAC-G: Spare
-
-_Values: 0 to 255_ 
-
-Not used, reserved for future interface designs
-
-### DAC-H: G Clamp
+### DAC-G: G Clamp
 
 _Values: 0 to 255_  
 
-The G input is clamped using sync tip clamping and this sets the clamping voltage level
+The G input is clamped using sync tip clamping in AC coupling mode and this sets the clamping voltage level
 For RGB inputs, this is normally set to 0
 
 
@@ -592,13 +595,20 @@ Adjusts the fine horizontal position of the capture area that has been set in th
 
 _Values: Off / On_
 
-Used to change the behaviour of the DAC-E: Y Mid/VS setting (see below)
+Used to change the behaviour of the DAC-E: Y/V Sync setting (see below)
 
-### Terminate:
+### Input Coupling:
 
-_Values Off / On_
+_Values DC/High Impedance / AC/High Impedance / DC/75R Termination / AC/75R Termination_
 
-Switches 75 ohm termination on or off
+Changes the way the analog input is handled:  
+DC/High Impedance = the Y signal is DC coupled and all YUV inputs are high impedance.  
+AC/High Impedance = the Y signal is AC coupled via a capacitor and clamp circuit. All YUV inputs are high impedance.  
+DC/75R Termination = the Y signal is DC coupled and all YUV inputs are 75 Ohm terminated.  
+AC/75R Termination = the Y signal is AC coupled via a capacitor and clamp circuit. All YUV inputs are 75 Ohm terminated.  
+Note the U and V signals are always DC coupled.  
+
+If AC coupling is selected, the Clamp type and DAC-G settings will have to be adjusted.  
 
 ### DAC-A: Y Hi
 
@@ -624,7 +634,7 @@ _Values: 0 to 255_
 
 Sets the voltage of the lowest U and V levels
 
-### DAC-E: Y Mid/VS
+### DAC-E: Y/V Sync
 
 _Values: 0 to 255_  
 
@@ -638,17 +648,11 @@ _Values: 0 to 255_
 
 Sets the voltage threshold of the sync input
 
-### DAC-G: Spare
-
-_Values: 0 to 255_ 
-
-Not used, reserved for future interface designs
-
-### DAC-H: Y Clamp
+### DAC-G: Y Clamp
 
 _Values: 0 to 255_  
 
-The Y input is clamped using sync tip clamping or back porch clamping and this sets the clamping voltage level
+The Y input is clamped using sync tip clamping or back porch clamping in AC coupling mode and this sets the clamping voltage level
 
 
 ## Sampling Menu (Atom)
