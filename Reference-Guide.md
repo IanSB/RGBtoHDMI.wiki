@@ -428,7 +428,7 @@ This setting adds an additional sampling delay of half a pixel. It is set as req
 
 _Values: 6 or 8_
 
-Sets whether the master sampling clock is divided by 6 or by 8 to give the pixel clock. This also changes the range of sampling points from 0-5 to 0-7.
+Sets whether the master sampling clock is divided by 6 or by 8 to give the pixel clock. This also changes the range of sampling offsets from 0-5 to 0-7.
 
 ### Delay
 
