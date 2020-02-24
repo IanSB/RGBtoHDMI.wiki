@@ -50,4 +50,4 @@ Note there is an optional extra IC on the underside of the pcb (U7 - also MAX910
 
 This cable assembly is 600mm long, and has a connector on each end. It can be cut in half, giving two identical 300mm long cables.
 
-The computer end of the cable is obviously system specific. The 6-pin DIN connector listed about is suitable for the BBC and Electron.
+The computer end of the cable is obviously system specific. The 6-pin DIN connector listed above is suitable for the Amstrad CPC, BBC and Electron.
