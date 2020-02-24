@@ -29,6 +29,7 @@ TODO: Add Photo
 |  MAX5259EEE+ | [Farnell 2514646](https://uk.farnell.com/maxim-integrated-products/max5259eee/dac-8bit-octal-qsop-16/dp/2514646) | 1 off | U4 | 1 | QSOP-16 |
 | MCP1754ST-3302 | [RS 755&#8209;9521](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/7559521) | 1 off | U5 | 5 | SOT23A package |
 | TS5A3159ADBVR | | 1 off | U6 | 5 | SOT23A package |
+| Schottky diode | | 1 off | D1 | 5 | 0805 package |
 
 Note there is an optional extra IC on the underside of the pcb (U7 - also MAX9108ESD+) this is not normally fitted
 
