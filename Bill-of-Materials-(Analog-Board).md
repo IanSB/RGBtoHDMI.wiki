@@ -1,5 +1,5 @@
 ## Introduction
-### THIS BOM REFERS TO THE ISSUE 3 ANALOG BOARD. EARLIER ISSUES ARE NOT SUPPORTED
+### THIS BOM REFERS TO THE ISSUE 3 ANALOG BOARD.
 This page lists the parts needed for the optional Analog frontend for the 6-bit Board:
 
 TODO: Add Photo
