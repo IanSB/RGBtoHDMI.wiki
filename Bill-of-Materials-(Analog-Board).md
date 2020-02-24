@@ -1,5 +1,5 @@
 ## Introduction
-### THIS BOARD IS STILL UNDER DEVELOPMENT AND SUBJECT TO CHANGE
+### THIS BOM REFERS TO THE ISSUE 3 ANALOG BOARD. EARLIER ISSUES ARE NOT SUPPORTED
 This page lists the parts needed for the optional Analog frontend for the 6-bit Board:
 
 TODO: Add Photo
@@ -8,17 +8,17 @@ TODO: Add Photo
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| 75R 0805 Resistor | [RS 679&#8209;1673](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/6791673) | 4 off | R1,R4-6 | 50 |
-| 1K 0805 Resistor | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 2 off | R2,3 | 50 |
+| 75R 0805 Resistor | [RS 679&#8209;1673](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/6791673) | 4 off | R1,R9-11 | 50 |
+| 1K 0805 Resistors | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 3 off | R2-4 | 50 |
+| 10K 0805 Resistors |  | 1 off | R5 | 50 |
+| 47K 0805 Resistors |  | 3 off | R6-8 | 50 |
 
 ## Capacitors
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| 10uF 0805 Multilayer Ceramic Capacitor | [RS 846&#8209;7313](https://uk.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/8467313) | 3 off | C1-3 | 50 | working voltage ≥ 10V |
-| 100nf 0805 Multilayer Ceramic Capacitor | [RS 464&#8209;6688](https://uk.rs-online.com/web/p/ceramic-multilayer-capacitors/4646688) | 5 off | C4-C7,CL1 | 50 | working voltage ≥ 10V |
-
-Note: Capacitors Cx1-Cx6 do not need to be fitted
+| 100nf 0805 Multilayer Ceramic Capacitor | [RS 464&#8209;6688](https://uk.rs-online.com/web/p/ceramic-multilayer-capacitors/4646688) | 5 off | C1-C5 | 50 | working voltage ≥ 10V |
+| 10uF 0805 Multilayer Ceramic Capacitor | [RS 846&#8209;7313](https://uk.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/8467313) | 4 off | C6-9 | 50 | working voltage ≥ 10V |
 
 ## Semiconductors
 
@@ -28,6 +28,9 @@ Note: Capacitors Cx1-Cx6 do not need to be fitted
 | TS12A44514DR | [RS 825&#8209;5368](https://uk.rs-online.com/web/p/multiplexer-switch-ics/8255368) | 1 off | U3 | 5 | SOIC-14 |
 |  MAX5259EEE+ | [Farnell 2514646](https://uk.farnell.com/maxim-integrated-products/max5259eee/dac-8bit-octal-qsop-16/dp/2514646) | 1 off | U4 | 1 | QSOP-16 |
 | MCP1754ST-3302 | [RS 755&#8209;9521](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/7559521) | 1 off | U5 | 5 | SOT23A package |
+| TS5A3159ADBVR | | 1 off | U6 | 5 | SOT23A package |
+
+Note there is an optional extra IC (U7 - also MAX9108ESD+) this is not normally fitted
 
 ## Sockets / Connectors
 
