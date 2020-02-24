@@ -473,8 +473,8 @@ DC/75R Termination = the G signal is DC coupled and all RGB inputs are 75 Ohm te
 AC/75R Termination = the G signal is AC coupled via a capacitor and clamp circuit. All RGB inputs are 75 Ohm terminated.  
 Note the R and B signals are always DC coupled. 
 
-Generally, only the DC modes should be used with RGB signals as the AC option is primarily for use with YUV sources.
-If AC coupling is selected, the DAC-G setting will have to be adjusted.
+Generally, only the DC modes should be used with RGB signals as the AC option is primarily for use with YUV sources.  
+If AC coupling is selected, the DAC-G setting will have to be adjusted appropriately.
 
 ### DAC-A: G Hi
 
@@ -517,7 +517,7 @@ Sets the voltage threshold of the sync input
 
 _Values: 0 to 255_  
 
-The G input is clamped using sync tip clamping in AC coupling mode and this sets the clamping voltage level
+The G input is clamped using sync tip clamping in AC coupling mode and this sets the clamping voltage level.  
 For RGB inputs, this is normally set to 0
 
 
@@ -526,7 +526,7 @@ For RGB inputs, this is normally set to 0
 When the the CPLD reprogrammed to the YUV version, the following menu options are displayed:
 
 [[images/reference/sampling_yuv.png]]
-The eight DACs below are used to set the thresholds for comparators which allow 3 levels of YUV to be discriminated.  
+The DACs below are used to set the thresholds for comparators which allow 3 levels of YUV to be discriminated.  
 
 ### Setup Mode
 
@@ -608,7 +608,7 @@ DC/75R Termination = the Y signal is DC coupled and all YUV inputs are 75 Ohm te
 AC/75R Termination = the Y signal is AC coupled via a capacitor and clamp circuit. All YUV inputs are 75 Ohm terminated.  
 Note the U and V signals are always DC coupled.  
 
-If AC coupling is selected, the Clamp type and DAC-G settings will have to be adjusted.  
+If AC coupling is selected, the Clamp type and DAC-G settings will have to be adjusted appropriately.  
 
 ### DAC-A: Y Hi
 
