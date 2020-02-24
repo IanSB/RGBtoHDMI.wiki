@@ -30,7 +30,7 @@ TODO: Add Photo
 | MCP1754ST-3302 | [RS 755&#8209;9521](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/7559521) | 1 off | U5 | 5 | SOT23A package |
 | TS5A3159ADBVR | | 1 off | U6 | 5 | SOT23A package |
 
-Note there is an optional extra IC (U7 - also MAX9108ESD+) this is not normally fitted
+Note there is an optional extra IC on the underside of the pcb (U7 - also MAX9108ESD+) this is not normally fitted
 
 ## Sockets / Connectors
 
