@@ -44,7 +44,7 @@ Note this value is an approximation, not necessarily the exact pixel aspect. If 
 If you don't know 4 or 5 it is possible to determine them visually which will be detailed later on.
 
 Lines per frame should be set to the maximum number of lines in a frame (or field if interlaced) including blanking
-e.g. 312 for PAL and 262 for NTSC
+e.g. 312 for PAL and 262 for NTSC. Adjusting this value displays helper info at the top of the screen including the number of lines detected by the converter and you should set it to this detected value.
 
 Max V Height should be set to the maximum number of lines for the video standard.
 e.g. 288 for PAL, 240 for NTSC  
@@ -55,8 +55,24 @@ so that would be (288 * 4/3) / (1/2) = 768
 
 Note the Max H & V values can be adjusted to suit as they control the maximum amount of border captured around the computer's pixel display area but the above gives a suitable starting point.
 
-Once these initial values have been setup, go to the "Setup Mode" at the top of the Geometry Menu and select "Set Minimum". The border will change colour to indicate the minimum area and you should adjust the H offset and V offset until the video source in centred in the border area.  
-Note: The horizontal adjustment is only to the nearest 4 pixels so you may not get a perfect result but you can make the final fine adjustment later in the Sampling menu.  
+Once these initial values have been setup, go to the "Setup Mode" at the top of the Geometry Menu and select "Set Min/Offset". The border will change colour to indicate the minimum area and you should adjust the H offset and V offset until the video source in centred in the border area.  
+Note: The horizontal adjustment is only to the nearest 4 pixels so you may not get a perfectly aligned result but you can make the final fine adjustment later in the Sampling menu.  
+
+The FB size setting should be adjusted according to the following:
+
+If the horizontal resolution is less than 400 then use Double Width  
+If the vertical resolution is less than 288 the use Double Height  
+
+This setting causes captured pixels to be written twice horizontally, vertically or both into a double sized buffer.
+This setting reduces the softness of non-integer scaled frame buffers as there is less difference between the frame buffer size and the screen size so less interpolation is needed.  
+Also if you want to use scanlines then double height must be enabled.
+
+Other geometry settings:  
+FB Bits/Pixel should be left on 8  
+Clock Tolerance should be left on 5000  
+V Sync Type should generally be left on "Auto"  
+Video Type should be left on "Progressive"  
+
 If all the values mentioned above are correct, that should be all that is required in the geometry menu.
 
 If you don't know the "Clock Frequency" or "Line Length" settings you can adjust them visually as follows:  
@@ -71,16 +87,7 @@ Note the actual final value might be one or two either side of the closest to 0 
 
 Finally if you don't know either value, adjust the line length as above using the 'all noisy' or 'all clean' pixels to determine the correct value. As you get closer to the correct value, the bands will get wider so if they are getting narrower you are adjusting in the wrong direction. After that, the helper info will show the clock frequency.
 
-The FB size should be adjusted according to the following:
 
-If the horizontal resolution is less than 400 then use Double Width  
-If the vertical resolution is less than 288 the use Double Height  
-
-Other geometry settings:  
-FB Bits/Pixel should be left on 8  
-Clock Tolerance should be left on 5000  
-V Sync Type should generally be left on "Auto"  
-Video Type should be left on "Progressive"  
 
 
 
