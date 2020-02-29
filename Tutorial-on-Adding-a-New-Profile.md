@@ -43,7 +43,7 @@ Note this value is an approximation, not necessarily the exact pixel aspect. If 
 5. Enter the number of clock cycles per line in "Line Length".
 If you don't know 4 or 5 it is possible to determine them visually which will be detailed later on.
 
-Lines per frame should be set to the maximum number of lines in a frame including blanking
+Lines per frame should be set to the maximum number of lines in a frame (or field if interlaced) including blanking
 e.g. 312 for PAL and 262 for NTSC
 
 Max V Height should be set to the maximum number of lines for the video standard.
