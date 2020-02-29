@@ -60,7 +60,7 @@ Note: The horizontal adjustment is only to the nearest 4 pixels so you may not g
 If all the values mentioned above are correct, that should be all that is required in the geometry menu.
 
 If you don't know the "Clock Frequency" or "Line Length" settings you can adjust them visually as follows:  
-First fill multiple lines with text or fine detailed graphics.  
+First fill multiple lines across the whole computer screen with text or fine detailed graphics.  
 Change Setup Mode to "Set Clock/Line"
 
 If you already know the line length and have set it, adjust the clock frequency and the correct clock value will be displayed in a helper line at the top of the screen in Hz so you can set it from that.
