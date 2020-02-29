@@ -38,3 +38,57 @@ The challenge is identifying which numbers in the geometry= param correspond to 
 Startup the system and select the new profile.
 
 Then play around in the geometry menu until you get it right!
+
+### Setting up the Geometry Menu
+
+Unlike many general purpose converters, RGBtoHD needs to know some details about the video source in order to produce the very high quality results with integer scaling so you first need to do some research about the computer you intend to use with it.
+
+You will need to know at least some of the following:
+1. The resolution of the computer video output. (If it has multiple resolutions you need the highest one)
+2. The pixel aspect ratio (not the screen aspect ratio)
+3. The sync type (composite or separate H/V)
+4. The pixel clock frequency
+5. The number of clock cycles per line
+
+Select the Custom profile and enter any of the above information you have:
+1. The resolution should be entered in the "Min H Width" and "Min V Height" settings
+2. The pixel aspect ratio should be entered in H and V pixel aspect. If you don't know the aspect or are unsure put 0 for both values which will ignore the setting and fill the screen as much as possible with the source.
+3. Put the type of sync in "Sync Type".
+4. Enter the pixel clock frequency in "Clock frequency".
+5. Enter the number of clock cycles per line in "Line Length".
+If you don't know 4 or 5 it is possible to determine them visually which will be detailed later on.
+
+Lines per frame should be set to the maximum number of lines in a frame including blanking
+e.g. 312 for PAL and 262 for NTSC
+
+Max V Height should be set to the maximum number of lines for the video standard.
+e.g. 288 for PAL, 240 for NTSC
+Max H Width should be set to the Max V Height multiplied by the screen aspect ratio and then divided by the pixel aspect ratio
+
+e.g. for a BBC micro the screen aspect ratio is 4:3 (4/3) and the pixel aspect ratio is 1:2 (1/2)
+so that would be (288 * 4/3) / (1/2) = 768
+
+Note the Max H & V values can be adjusted to suit as they control the maximum amount of border captured around the computer's pixel display area but the above gives a suitable starting point.
+
+Once these initial values have been setup, go to the "Setup Mode" at the top of the Geometry Menu and select "Set Minimum". The border will change colour to indicate the minimum area and you should adjust the H offset and V offset until the video source in centred in the border area.
+Note: The horizontal adjustment is only to the nearest 4 pixels so you may not get a perfect result but you can make the final fine adjustment later in the Sampling menu.
+If all the values mentioned above are correct, that should be all that is required in the geometry menu.
+
+If you don't know the "Clock Frequency" or "Line Length" settings you can adjust them visually as follows:
+First fill multiple lines with text or fine detailed graphics.
+Change Setup Mode to "Set Clock/Line"
+
+If you already know the line length and have set it, adjust the clock frequency and the correct clock value will be displayed in a helper line at the top of the screen in Hz so you can set it from that.
+
+If you already know the clock frequency and have set it, adjust the line length which will result in the helper info displaying the "PPM" error and the line length should be altered until this value is as close to 0 as possible (It will be a +ve or -ve number)
+
+Note the actual final value might be one or two either side of the closest to 0 value and that can be determined by looking at the source video. If the value is correct, all pixels across the screen will either be noisy or clean. If there are bands of noisy and clean pixels across the screen then the value is incorrect and should be adjusted a few either way.
+
+Finally if you don't know either value, adjust the line length as above using the all noisy or all clean pixels to determine the correct value. After that, the helper info will show the clock frequency.
+
+
+
+
+
+
+
