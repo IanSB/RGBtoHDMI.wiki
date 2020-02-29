@@ -71,7 +71,16 @@ Note the actual final value might be one or two either side of the closest to 0 
 
 Finally if you don't know either value, adjust the line length as above using the 'all noisy' or 'all clean' pixels to determine the correct value. As you get closer to the correct value, the bands will get wider so if they are getting narrower you are adjusting in the wrong direction. After that, the helper info will show the clock frequency.
 
+The FB size should be adjusted according to the following:
 
+If the horizontal resolution is less than 400 then use Double Width
+If the vertical resolution is less than 288 the use Double Height
+
+Other geometry settings:
+FB Bits/Pixel should be left on 8
+Clock Tolerance should be left on 5000
+V Sync Type should generally be left on "Auto"
+Video Type should be left on "Progressive"
 
 
 
