@@ -37,8 +37,8 @@ You will need to know at least some of the following:
 Select the Custom profile and enter any of the above information you have:
 1. The resolution should be entered in the "Min H Width" and "Min V Height" settings
 2. The approximate pixel aspect ratio should be entered in H and V pixel aspect. If you don't know the aspect or are unsure put 0 for both values which will ignore the setting and fill the screen as much as possible with the source.
-Note this value is an approximation, not necessarily the exact pixel aspect. If the pixels look roughly square, use 1:1 if they look roughly twice as high as wide use 1:2 etc.  
-Note that many aspect ratios will be impossible to display e.g. 8:1 and such invalid combinations will be ignored and it will default to filling the screen. When you adjust the aspect ratio values some helper info is displayed at the top of the screen which shows the actual aspect ratio in use at the moment. If that differs from the manual setting it means that the setting is invalid or set to 0. If you have set the H & V values to 0 you and the display looks correct you can adjust the settings to match the helper values.  
+Note this value is an approximation, not necessarily the exact pixel aspect. If the pixels look roughly square, use 1:1, if they look roughly twice as high as wide use 1:2 etc.  
+Note that many aspect ratios will be impossible to display e.g. 8:1 and such invalid combinations will be ignored and it will default to filling the screen. When you adjust the aspect ratio values some helper info is displayed at the top of the screen which shows the actual aspect ratio in use at the moment. If that differs from the manual setting it means that the setting is invalid or set to 0. If you have set the H & V values to 0 and the display looks correct you can adjust the settings to match the helper values.  
 3. Put the type of sync in "Sync Type".
 4. Enter the pixel clock frequency in "Clock frequency".
 5. Enter the number of clock cycles per line in "Line Length".
