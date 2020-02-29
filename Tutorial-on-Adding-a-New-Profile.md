@@ -69,7 +69,7 @@ If you already know the clock frequency and have set it, adjust the line length 
 
 Note the actual final value might be one or two either side of the closest to 0 value and that can be determined by looking at the source video. If the value is correct, all pixels across the screen will either be noisy or clean. If there are bands of noisy and clean pixels across the screen then the value is incorrect and should be adjusted a few either way.
 
-Finally if you don't know either value, adjust the line length as above using the 'all noisy' or 'all clean' pixels to determine the correct value. After that, the helper info will show the clock frequency.
+Finally if you don't know either value, adjust the line length as above using the 'all noisy' or 'all clean' pixels to determine the correct value. As you get closer to the correct value, the bands will get wider so if they are getting narrower you are adjusting in the wrong direction. After that, the helper info will show the clock frequency.
 
 
 
