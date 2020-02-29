@@ -23,36 +23,21 @@ geometry=152,21,672,270,672,270,1,8,16000000,1024,0,312,4,0
 
 _Another question: should we ever be expecting a user to edit these files manually. The only setting that's a little tricky to set accurately in the UI is the clock frequency. Thoughts Ian?_
 
-## General Approach
-
-Start by copying Profiles/Custom.txt to MyProfile.txt
-
-Manually edit the following geometry settings:
-   * Clock Frequency
-   * Line Length
-   * Lines per Frame
-   * Min H Width / V Height
-
-The challenge is identifying which numbers in the geometry= param correspond to these.
-
-Startup the system and select the new profile.
-
-Then play around in the geometry menu until you get it right!
-
 ### Setting up the Geometry Menu
 
 Unlike many general purpose converters, RGBtoHD needs to know some details about the video source in order to produce the very high quality results with integer scaling so you first need to do some research about the computer you intend to use with it.
 
 You will need to know at least some of the following:
 1. The resolution of the computer video output. (If it has multiple resolutions you need the highest one)
-2. The pixel aspect ratio (not the screen aspect ratio)
+2. The approximate pixel aspect ratio (not the screen aspect ratio)
 3. The sync type (composite or separate H/V)
 4. The pixel clock frequency
 5. The number of clock cycles per line
 
 Select the Custom profile and enter any of the above information you have:
 1. The resolution should be entered in the "Min H Width" and "Min V Height" settings
-2. The pixel aspect ratio should be entered in H and V pixel aspect. If you don't know the aspect or are unsure put 0 for both values which will ignore the setting and fill the screen as much as possible with the source.
+2. The approximate pixel aspect ratio should be entered in H and V pixel aspect. If you don't know the aspect or are unsure put 0 for both values which will ignore the setting and fill the screen as much as possible with the source.
+Note this value is an approximation, not necessarily the exact pixel aspect. If the pixels look roughly square, use 1:1 of they look roughly twice as high as wide use 1:2 etc.
 3. Put the type of sync in "Sync Type".
 4. Enter the pixel clock frequency in "Clock frequency".
 5. Enter the number of clock cycles per line in "Line Length".
