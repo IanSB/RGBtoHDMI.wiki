@@ -305,7 +305,8 @@ _Values: 0-8_
 
 Sets the horizontal pixel aspect ratio (not the screen aspect ratio)  
 This is used to determine the integer scaling ratio. If it is set to 0, integer scaling will try to fill as much of the screen as possible without maintaining a fixed aspect ratio.    
-e.g. for a BBC micro this would be set to 1 (1:2 aspect pixels)
+e.g. for a BBC micro this would be set to 1 (1:2 aspect pixels)  
+When you adjust this value some helper info is displayed on the status line 
 
 ### V Pixel Aspect
 
@@ -313,7 +314,8 @@ _Values: 0-8_
 
 Sets the vertical pixel aspect ratio (not the screen aspect ratio)  
 This is used to determine the integer scaling ratio. If it is set to 0, integer scaling will try to fill as much of the screen as possible without maintaining a fixed aspect ratio.    
-e.g. for a BBC micro this would be set to 2 (1:2 aspect pixels)
+e.g. for a BBC micro this would be set to 2 (1:2 aspect pixels)  
+When you adjust this value some helper info is displayed on the status line 
 
 ### FB Size
 
@@ -338,6 +340,7 @@ _Values: 1000000 - 40000000_
 i.e. 1MHz to 40MHz
 
 Sets the pixel clock frequency used to sample the incoming video.  
+Starting to adjust this value automatically sets the setup mode to "Set Clock/Line"  
 When you adjust this value some helper info is displayed on the status line
 
 ### Line Length
@@ -345,13 +348,15 @@ When you adjust this value some helper info is displayed on the status line
 _Values: 100-5000_
 
 Sets the number of clock cycles per video line on the incoming video.  
+Starting to adjust this value automatically sets the setup mode to "Set Clock/Line"  
 When you adjust this value some helper info is displayed on the status line
 
 ### Clock Tolerance
 
 _Values: 0-100000_
 
-Sets the range of adjustment of the above clock frequency when locking to the incoming video.  
+Sets the range of adjustment in PPM of the above clock frequency when locking to the incoming video.  
+If the adjusted clock is outside this range then the previous frequency or default frequency is used. This allows software that creates non-standard video timings to work.
 Normally in the range 4500 - 25000 depending on the source.  
 When you adjust this value some helper info is displayed on the status line  
 
