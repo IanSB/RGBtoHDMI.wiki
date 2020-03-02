@@ -242,15 +242,17 @@ Sets the capture area sampling size, clock and sync etc.
 [[images/reference/geometry.png]]
 ### Setup Mode
 
-_Values: Normal / Set Minimum / Set Maximum / Set Clock/Line_
+_Values: Normal / Set Min/Offset / Set Maximum / Set Clock/Line / Fine Set Clock_
 
 This setting makes it easier to setup the associated values below.  
-When setting the offset and minimum values, select "Set Minimum" which reduces the capture area to the minimum values and you can adjust these 4 values so that exactly the screen output of the source is captured.
+When setting the offset and minimum values, select "Set Min/Offset" which reduces the capture area to the minimum values and you can adjust these 4 values so that exactly the screen output of the source is captured.
 
 Similarly select "Set Maximum" before adjusting the maximum values as this forces the capture area to the maximum values
 
-Finally select "Set Clock/Line" when setting the clock and line values as this disables the clock tolerance which is required when making clock and line adjustments.  
+Select "Set Clock/Line" when setting the clock and line values as this disables the clock tolerance which is required when making clock and line adjustments. The clock is adjusted in 1000Hz increments
 
+Finally "Fine Set Clock" changes the clock increment to 1
+  
 This setting is automatically returned to "Normal" when you leave the geometry menu.
 
 ### H Offset
@@ -303,7 +305,8 @@ _Values: 0-8_
 
 Sets the horizontal pixel aspect ratio (not the screen aspect ratio)  
 This is used to determine the integer scaling ratio. If it is set to 0, integer scaling will try to fill as much of the screen as possible without maintaining a fixed aspect ratio.    
-e.g. for a BBC micro this would be set to 1 (1:2 aspect pixels)
+e.g. for a BBC micro this would be set to 1 (1:2 aspect pixels)  
+When you adjust this value some helper info is displayed on the status line 
 
 ### V Pixel Aspect
 
@@ -311,7 +314,8 @@ _Values: 0-8_
 
 Sets the vertical pixel aspect ratio (not the screen aspect ratio)  
 This is used to determine the integer scaling ratio. If it is set to 0, integer scaling will try to fill as much of the screen as possible without maintaining a fixed aspect ratio.    
-e.g. for a BBC micro this would be set to 2 (1:2 aspect pixels)
+e.g. for a BBC micro this would be set to 2 (1:2 aspect pixels)  
+When you adjust this value some helper info is displayed on the status line 
 
 ### FB Size
 
@@ -336,6 +340,7 @@ _Values: 1000000 - 40000000_
 i.e. 1MHz to 40MHz
 
 Sets the pixel clock frequency used to sample the incoming video.  
+Starting to adjust this value automatically sets the setup mode to "Set Clock/Line"  
 When you adjust this value some helper info is displayed on the status line
 
 ### Line Length
@@ -343,13 +348,15 @@ When you adjust this value some helper info is displayed on the status line
 _Values: 100-5000_
 
 Sets the number of clock cycles per video line on the incoming video.  
+Starting to adjust this value automatically sets the setup mode to "Set Clock/Line"  
 When you adjust this value some helper info is displayed on the status line
 
 ### Clock Tolerance
 
 _Values: 0-100000_
 
-Sets the range of adjustment of the above clock frequency when locking to the incoming video.  
+Sets the range of adjustment in PPM of the above clock frequency when locking to the incoming video.  
+If the adjusted clock is outside this range then the previous frequency or default frequency is used. This allows software that creates non-standard video timings to work.
 Normally in the range 4500 - 25000 depending on the source.  
 When you adjust this value some helper info is displayed on the status line  
 
@@ -473,8 +480,8 @@ DC/75R Termination = the G signal is DC coupled and all RGB inputs are 75 Ohm te
 AC/75R Termination = the G signal is AC coupled via a capacitor and clamp circuit. All RGB inputs are 75 Ohm terminated.  
 Note the R and B signals are always DC coupled. 
 
-Generally, only the DC modes should be used with RGB signals as the AC option is primarily for use with YUV sources.
-If AC coupling is selected, the DAC-G setting will have to be adjusted.
+Generally, only the DC modes should be used with RGB signals as the AC option is primarily for use with YUV sources.  
+If AC coupling is selected, the DAC-G setting will have to be adjusted appropriately.
 
 ### DAC-A: G Hi
 
@@ -517,7 +524,7 @@ Sets the voltage threshold of the sync input
 
 _Values: 0 to 255_  
 
-The G input is clamped using sync tip clamping in AC coupling mode and this sets the clamping voltage level
+The G input is clamped using sync tip clamping in AC coupling mode and this sets the clamping voltage level.  
 For RGB inputs, this is normally set to 0
 
 
@@ -526,7 +533,7 @@ For RGB inputs, this is normally set to 0
 When the the CPLD reprogrammed to the YUV version, the following menu options are displayed:
 
 [[images/reference/sampling_yuv.png]]
-The eight DACs below are used to set the thresholds for comparators which allow 3 levels of YUV to be discriminated.  
+The DACs below are used to set the thresholds for comparators which allow 3 levels of YUV to be discriminated.  
 
 ### Setup Mode
 
@@ -608,7 +615,7 @@ DC/75R Termination = the Y signal is DC coupled and all YUV inputs are 75 Ohm te
 AC/75R Termination = the Y signal is AC coupled via a capacitor and clamp circuit. All YUV inputs are 75 Ohm terminated.  
 Note the U and V signals are always DC coupled.  
 
-If AC coupling is selected, the Clamp type and DAC-G settings will have to be adjusted.  
+If AC coupling is selected, the Clamp type and DAC-G settings will have to be adjusted appropriately.  
 
 ### DAC-A: Y Hi
 

@@ -21,20 +21,80 @@ geometry=152,21,672,270,672,270,1,8,16000000,1024,0,312,4,0
 * Correspondance to Sampling and Geometry Menus
 * Inheritance of settings
 
-_Another question: should we ever be expecting a user to edit these files manually. The only setting that's a little tricky to set accurately in the UI is the clock frequency. Thoughts Ian?_
+### Setting up the Geometry Menu
 
-## General Approach
+Unlike many general purpose converters, RGBtoHD needs to know some details about the video source in order to produce the very high quality results with integer scaling so you first need to do some research about the computer you intend to use with it.
 
-Start by copying Profiles/Custom.txt to MyProfile.txt
+You will need to know at least some of the following:
+1. The resolution of the computer video output. (If it has multiple resolutions you need the highest one)
+2. The approximate pixel aspect ratio (not the screen aspect ratio)
+3. The sync type (composite or separate H/V)
+4. The pixel clock frequency
+5. The number of clock cycles per line
 
-Manually edit the following geometry settings:
-   * Clock Frequency
-   * Line Length
-   * Lines per Frame
-   * Min H Width / V Height
+Select the Custom profile and enter any of the above information you have:
+1. The resolution should be entered in the "Min H Width" and "Min V Height" settings
+2. The approximate pixel aspect ratio should be entered in H and V pixel aspect. If you don't know the aspect or are unsure put 0 for both values which will ignore the setting and fill the screen as much as possible with the source.
+Note this value is an approximation, not necessarily the exact pixel aspect. If the pixels look roughly square, use 1:1, if they look roughly twice as high as wide use 1:2 etc.  
+e.g. The real aspect ratio of BBC micro pixels is approx 59:128 but this value could not be used for sensible integer scaling so 1:2 is a close approximation.  
+Note that many aspect ratio settings will be impossible to display e.g. 8:1 and such invalid combinations will be ignored and it will default to filling the screen.  
+When you adjust the aspect ratio values some helper info is displayed at the top of the screen which shows the actual aspect ratio in use at the moment. If that differs from the manual setting it means that the setting is invalid or set to 0.  
+Also the values are relative, not absolute so 1:1, 2:2, 3:3, 4:4 etc are all treated as 1:1. If you have set the H & V values to 0 and the display looks correct you can adjust the settings to match the helper values.  
+3. Put the type of sync in "Sync Type".
+4. Enter the pixel clock frequency in "Clock frequency". (Note adjusting the clock will automatically put the setup mode to "Set Clock/Line" - The clock is adjusted in 1000Hz increments but to make finer adjustments, change the setup mode to "Fine Set Clock" which allows 1Hz increments). Holding down the + or - buttons will accelerate the amount of change. 
+5. Enter the number of clock cycles per line in "Line Length". (Note adjusting the line length will automatically put the setup mode to "Set Clock/Line")  
+If you don't know 4 or 5 it is possible to determine them visually which will be detailed later on.
 
-The challenge is identifying which numbers in the geometry= param correspond to these.
+Lines per frame should be set to the maximum number of lines in a frame (or field if interlaced) including blanking
+e.g. 312 for PAL and 262 for NTSC. Adjusting this value displays helper info at the top of the screen including the number of lines detected by the converter and you should set it to this detected value.
 
-Startup the system and select the new profile.
+Max V Height should be set to the maximum number of lines for the video standard.
+e.g. 288 for PAL, 240 for NTSC  
+Max H Width should be set to the Max V Height multiplied by the screen aspect ratio and then divided by the pixel aspect ratio
 
-Then play around in the geometry menu until you get it right!
+e.g. for a BBC micro the screen aspect ratio is 4:3 (4/3) and the pixel aspect ratio is 1:2 (1/2)
+so that would be (288 * 4/3) / (1/2) = 768
+
+Note the Max H & V values can be adjusted to suit as they control the maximum amount of border captured around the computer's pixel display area but the above gives a suitable starting point.
+
+Once these initial values have been setup, go to the "Setup Mode" at the top of the Geometry Menu and select "Set Min/Offset". The border will change colour to indicate the minimum area and you should adjust the H offset and V offset until the video source in centred in the border area.  
+Note: The horizontal adjustment is only to the nearest 4 pixels so you may not get a perfectly aligned result but you can make the final fine adjustment later in the Sampling menu.
+  
+If you want to visually adjust the Min H and V settings, first change the Setup Mode line at the top to "Set Min/Offset" which will show a coloured border around the min area.  
+If you want to visually adjust the Max H and V settings, first change the Setup Mode line at the top to "Set Maximum" which will show a coloured border around the max area.
+
+
+The FB size setting should be adjusted according to the following:
+
+If the horizontal resolution is less than 400 then use Double Width  
+If the vertical resolution is less than 288 the use Double Height  
+
+This setting causes captured pixels to be written twice horizontally, vertically or both into a double sized buffer.
+This setting reduces the softness of non-integer scaled frame buffers as there is less difference between the frame buffer size and the screen size so less interpolation is needed.  
+Also if you want to use scanlines then double height must be enabled.
+
+Other geometry settings:  
+FB Bits/Pixel should be left on 8  
+Clock Tolerance should be left on 5000  
+V Sync Type should generally be left on "Auto"  
+Video Type should be left on "Progressive"  
+
+If all the values mentioned above are correct, that should be all that is required in the geometry menu.
+
+If you don't know the "Clock Frequency" or "Line Length" settings you can adjust them visually as follows:  
+First fill multiple lines across the whole computer screen with text or fine detailed graphics.  
+
+If you already know the line length and have set it, adjust the clock frequency and the correct clock value will be displayed in a helper line at the top of the screen in Hz so you can set it from that.
+
+If you already know the clock frequency and have set it, adjust the line length which will result in the helper info displaying the "PPM" error and the line length should be altered until this value is as close to 0 as possible (It will be a +ve or -ve number)
+
+Note the actual final value might be one or two either side of the closest to 0 value and that can be determined by looking at the source video. If the value is correct, all pixels across the screen will either be noisy or clean. If there are bands of noisy and clean pixels across the screen then the value is incorrect and should be adjusted a few either way.
+
+Finally if you don't know either value, adjust the line length as above using the 'all noisy' or 'all clean' pixels to determine the correct value. As you get closer to the correct value, the bands will get wider so if they are getting narrower you are adjusting in the wrong direction. After that, the helper info will show the clock frequency.
+
+
+
+
+
+
+
