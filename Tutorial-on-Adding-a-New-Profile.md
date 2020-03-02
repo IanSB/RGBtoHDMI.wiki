@@ -21,8 +21,6 @@ geometry=152,21,672,270,672,270,1,8,16000000,1024,0,312,4,0
 * Correspondance to Sampling and Geometry Menus
 * Inheritance of settings
 
-_Another question: should we ever be expecting a user to edit these files manually. The only setting that's a little tricky to set accurately in the UI is the clock frequency. Thoughts Ian?_
-
 ### Setting up the Geometry Menu
 
 Unlike many general purpose converters, RGBtoHD needs to know some details about the video source in order to produce the very high quality results with integer scaling so you first need to do some research about the computer you intend to use with it.
@@ -41,8 +39,8 @@ Note this value is an approximation, not necessarily the exact pixel aspect. If 
 e.g. The real aspect ratio of BBC micro pixels is approx 59:128 but this value could not be used for sensible integer scaling so 1:2 is a close approximation.  
 Note that many aspect ratio settings will be impossible to display e.g. 8:1 and such invalid combinations will be ignored and it will default to filling the screen. When you adjust the aspect ratio values some helper info is displayed at the top of the screen which shows the actual aspect ratio in use at the moment. If that differs from the manual setting it means that the setting is invalid or set to 0. If you have set the H & V values to 0 and the display looks correct you can adjust the settings to match the helper values.  
 3. Put the type of sync in "Sync Type".
-4. Enter the pixel clock frequency in "Clock frequency".
-5. Enter the number of clock cycles per line in "Line Length".
+4. Enter the pixel clock frequency in "Clock frequency". (Note adjusting the clock will automatically put the setup mode to "Set Clock/Line" - The clock is adjusted in 1000Hz increments but to make finer adjustments, change the setup mode to "Fine Set Clock" which allows 1Hz increments) 
+5. Enter the number of clock cycles per line in "Line Length". (Note adjusting the line length will automatically put the setup mode to "Set Clock/Line")
 If you don't know 4 or 5 it is possible to determine them visually which will be detailed later on.
 
 Lines per frame should be set to the maximum number of lines in a frame (or field if interlaced) including blanking
@@ -83,7 +81,6 @@ If all the values mentioned above are correct, that should be all that is requir
 
 If you don't know the "Clock Frequency" or "Line Length" settings you can adjust them visually as follows:  
 First fill multiple lines across the whole computer screen with text or fine detailed graphics.  
-Change Setup Mode to "Set Clock/Line"
 
 If you already know the line length and have set it, adjust the clock frequency and the correct clock value will be displayed in a helper line at the top of the screen in Hz so you can set it from that.
 
