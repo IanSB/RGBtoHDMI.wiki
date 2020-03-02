@@ -242,15 +242,17 @@ Sets the capture area sampling size, clock and sync etc.
 [[images/reference/geometry.png]]
 ### Setup Mode
 
-_Values: Normal / Set Minimum / Set Maximum / Set Clock/Line_
+_Values: Normal / Set Min/Offset / Set Maximum / Set Clock/Line / Fine Set Clock_
 
 This setting makes it easier to setup the associated values below.  
-When setting the offset and minimum values, select "Set Minimum" which reduces the capture area to the minimum values and you can adjust these 4 values so that exactly the screen output of the source is captured.
+When setting the offset and minimum values, select "Set Min/Offset" which reduces the capture area to the minimum values and you can adjust these 4 values so that exactly the screen output of the source is captured.
 
 Similarly select "Set Maximum" before adjusting the maximum values as this forces the capture area to the maximum values
 
-Finally select "Set Clock/Line" when setting the clock and line values as this disables the clock tolerance which is required when making clock and line adjustments.  
+Select "Set Clock/Line" when setting the clock and line values as this disables the clock tolerance which is required when making clock and line adjustments. The clock is adjusted in 1000Hz increments
 
+Finally "Fine Set Clock" changes the clock increment to 1
+  
 This setting is automatically returned to "Normal" when you leave the geometry menu.
 
 ### H Offset
