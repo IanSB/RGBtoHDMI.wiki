@@ -43,6 +43,7 @@ Also the values are relative, not absolute so 1:1, 2:2, 3:3, 4:4 etc are all tre
 3. Put the type of sync in "Sync Type". When you adjust this value some helper info it displayed at the top of the screen which shows the detected sync type and you can use that to determine the correct setting. (See below for limitations on the detected sync type)
 4. Enter the pixel clock frequency in "Clock frequency". (Note adjusting the clock will automatically put the setup mode to "Set Clock/Line" - The clock is adjusted in 1000Hz increments but to make finer adjustments, change the setup mode to "Fine Set Clock" which allows 1Hz increments). Holding down the + or - buttons will accelerate the amount of change. 
 5. Enter the number of clock cycles per line in "Line Length". (Note adjusting the line length will automatically put the setup mode to "Set Clock/Line")  
+
 If you don't know 4 or 5 it is possible to determine them visually which will be detailed later on.
 
 Lines per frame should be set to the maximum number of lines in a frame (or field if interlaced) including blanking
