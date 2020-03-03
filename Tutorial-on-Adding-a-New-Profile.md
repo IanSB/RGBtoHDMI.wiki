@@ -111,6 +111,27 @@ If you have selected one of the four separate sync types (+H+V +H-V -H+V -H-V) i
 It will not try to identify if the sync is composite when you have selected separate or separate when you have selected composite.  
 
 
+### Setting up the Sampling Menu
+The sampling menu will vary depending on which CPLD is running and whether you have the analog interface installed.
+
+The standard RGB TTL menu has the following:
+Setup mode: - should be changed when manually setting the delay (see below)
+All Offsets - This can be manually adjusted to set the sampling point which eliminates noise in the image.
+Half - Also part of the noise elimination setuop
+Offsets A-F - Extra offsets for teletext mode only (will not be present in other modes)
+All of the above are normally set automatically when using the "Auto Calibrate Video Sampling" option on the main menu.
+The Divider setting determines the division ratio between the internal clock and the pixel clock and should normally be set to 8 for teletext and 6 for all other modes.
+The Delay setting can be used to fine tune the horizontal pixel position to get the screen centred exactly. This is automatically set when using "Auto Calibrate Video Sampling" with the BBC micro but will have to be set manually for all other micros. Note this setting is important for the In Band Signalling option.
+The Sample mode can be set to 3 or 6 bits per pixel and should be set appropriately for the computer. There are two further 3 bit odd/even modes which are used for double rate sampling BBC micro teletext only and should not be used for other computers.
+Input Mux function varies depending on the CPLD in use:
+3 Bit RGB - When "On" routes the RGB signals via a TTL buffer for improved RGB detection thresholds
+6 Bit RGB - When "On" uses the Vsync input as the sync source instead of the main sync input so will lose sync if there is no signal present on that input
+6 Bit YUV - When "On" enables the Vsync input as an additional analog level for the Y Input.
+
+
+  
+
+
 
 
 
