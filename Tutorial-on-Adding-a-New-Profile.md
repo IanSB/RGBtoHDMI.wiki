@@ -92,6 +92,22 @@ Note the actual final value might be one or two either side of the closest to 0 
 
 Finally if you don't know either value, adjust the line length as above using the 'all noisy' or 'all clean' pixels to determine the correct value. As you get closer to the correct value, the bands will get wider so if they are getting narrower you are adjusting in the wrong direction. After that, the helper info will show the clock frequency.
 
+The 'helper' info shown at the top of the menu when adjusting some values shows the follwing:  
+
+Current actual pixel aspect ratio  
+Calculated clock frequency based on the line length setting and the input sync pulses  
+The PPM (Parts Per Million) error beween the menu clock setting and the calculated value above  
+The number of lines in each frame (field)  
+The detected sync type  
+The detected refresh rate  
+
+Note the detected sync type is limited as follows:  
+If you have selected one of the two composite sync types (composite or inverted composite) it will display what it thinks is the correct one of those two.  
+If you have selected one of the four separate sync types (+H+V +H-V -H+V -H-V) it will display what it thinks is the correct one of those four.  
+
+It will not try to identify if the sync is composite when you have selected separate or separate when you have selected composite.  
+
+
 
 
 
