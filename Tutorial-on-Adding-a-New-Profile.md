@@ -99,7 +99,7 @@ Calculated clock frequency based on the line length setting and the input sync p
 The PPM (Parts Per Million) error beween the menu clock setting and the calculated value above  
 The number of lines in each frame (field)  
 The detected sync type  
-The detected refresh rate  
+The detected frame rate  
 
 Note the detected sync type is limited as follows:  
 If you have selected one of the two composite sync types (composite or inverted composite) it will display what it thinks is the correct one of those two.  
