@@ -137,17 +137,30 @@ The above is the entire menu when in RGB TTL mode
 When The Analog Interface is added, the following additional options are available:
 
 Input Coupling. This has four options that select whether the G input is DC coupled or AC coupled with clamping and whether all 3 RGB inputs are high impedance or 75 Ohm terminated.
-Generally speaking, the AC coupling is only useful in YUV mode so you should always use DC coupling for RGB. The termination setting depends on the connection. If you are using a normal 1V Scart type signal you should enable termination. If you are using a 5V TTL type source or are picking up signals internally from the computer then you should use high impedance.
+Generally speaking, the AC coupling is only useful in YUV mode so you should always use DC coupling for RGB. The termination setting depends on the connection. If you are using a normal 1V Scart type signal you should enable termination. If you are using a 5V TTL type source or are picking up signals internally from the computer then you should use high impedance.  
+
 The remaining settings are the DACs A-G which set the reference voltages for detecting the appropriate RGB and sync levels.
 These levels vary from 0-255 and a value of 0 = 0V and a value of 255 = 3.3V so if you have a rough idea of the signal levels being fed into the converter you can setup their initial values.
 
 The first one to setup would be DAC-F: Sync which should be adjusted until you have a locked picture.
-Then setup G Hi and RB Hi with the highest level then G Lo and RB low with the lower level.
+Then setup G Hi and RB Hi with the highest level then G Lo and RB lo with the lower level.
 G/V Sync should normally be left on 255 and G Clamp should normally be left on 0
 
-In YUV mode, the sampling menu is different as follows:
-
+In YUV mode, the sampling menu is as follows:  
+Setup mode - same as above to help setting the delay  
+Offset - same as above to set the sampling point - normally set automatically when using the "Auto Calibrate Video Sampling" option  
+Filter Y - Enables simple noise reduction on the Y input  
+Filter UV - Enables simple noise reduction on the U & V inputs  
+Subsample UV - should be enabled when capturing 6847 based video sources only.  
+PAL Switch - Inverts the V signal on alternate lines and currently only needed for the Spectrum 48K YUV source.  
+Sync Edge - Determines whether timing is taken from the leading or trailing edge of the sync pulse. The default is trailing edge and you should only try leading edge if you get pixel noise which can't be eliminated.  
+Clamp Type - Sets the type of clamp to sync tip or back porch. Back porch is the best option but sometimes can't be used if there is the back porch isn't at black level, in which case sync tip should be used. Examples of computers where back porch can't be used are ZX80/81, UK101 and Ohio superboard. If using back porch, usually select the Back Porch Auto option.  
+Delay - sets the fine pixel position same as RGB above  
 Input Mux - When "On" enables the Vsync input as an additional analog level for the Y Input.  
+Input Coupling - Same as RGB above except that AC mode with clamp is more likely to be used.  
+DACs A-G set the thresholds for Sync, Y and UV as above. Also sets the clamp level.  
 
+AC mode (with clamp) generally only needs to be used if the Y source is already AC coupled or if it has a lot of mains hum. It may be useful to setup in DC mode first and then select AC mode, adjusting the Y Clamp level until you get the same picture as DC mode.
+ 
 
 
