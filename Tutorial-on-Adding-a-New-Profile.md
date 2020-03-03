@@ -97,7 +97,7 @@ The 'helper' info shown at the top of the menu when adjusting some values shows 
 The current actual pixel aspect ratio  
 The calculated clock frequency based on the line length setting and the input sync pulses  
 The PPM (Parts Per Million) error beween the menu clock setting and the calculated value above  
-The number of lines in each frame (field)  
+The number of lines in each frame or field if interlaced  
 The detected sync type  
 The detected frame rate  
 
