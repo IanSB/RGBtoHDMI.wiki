@@ -94,8 +94,8 @@ Finally if you don't know either value, adjust the line length as above using th
 
 The 'helper' info shown at the top of the menu when adjusting some values shows the follwing:  
 
-Current actual pixel aspect ratio  
-Calculated clock frequency based on the line length setting and the input sync pulses  
+The current actual pixel aspect ratio  
+The calculated clock frequency based on the line length setting and the input sync pulses  
 The PPM (Parts Per Million) error beween the menu clock setting and the calculated value above  
 The number of lines in each frame (field)  
 The detected sync type  
