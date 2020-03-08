@@ -22,21 +22,19 @@ Atom modification:
 [[images/Atom-cpldmod.jpg]]  
 
 ## Programming the CPLD directly from the Pi
-
-TODO: finalise this
   
-If a blank CPLD is detected on power up, you will be presented with the CPLD recovery menu. Select the correct CPLD for your system (3 Bit or 6 Bit) to program it, pressing the menu button a second time to confirm.
+If a blank CPLD is detected on power up, you will be presented with the CPLD recovery menu.  
+Select the correct CPLD for your system (3 Bit or 6 Bit) to program it, pressing the menu button a second time to confirm.
 
-NOTE: The Atom board CPLD is hidden by default as it will "brick" the 3 or 6 bit systems if programmed in requiring an external xilinx programmer to recover.
+NOTE: The Atom board CPLD is hidden by default as it will make the 3 or 6 bit systems unusable (i.e. "brick" them) if programmed in accidentally requiring an external xilinx programmer to recover.
 
-To unhide the Atom board CPLD, go to the settings menu and turn "Debug" on then return to the CPLD recovery menu.
+If you are trying to program an Atom board after making the above modifications, go to the settings menu and turn "Debug" on then return to the CPLD recovery menu to unhide the Atom CPLD.
 
-If you have programmed the wrong CPLD or have a corrupted CPLD, hold all 3 menu buttons down during reset until you get the "rainbow" screen then wait a few seconds and release the buttons. This will get you back into the recovery menu. The recovery menu will not work if you have programmed the Atom CPLD into the 3 or 6 bit boards.
+If you have programmed the wrong 3 or 6 bit CPLD or have a corrupted CPLD, hold all 3 menu buttons down during reset until you get the "rainbow" screen then wait a few seconds and release the buttons. This will get you back into the recovery menu. The recovery menu will not work if you have accidentally programmed the Atom CPLD into the 3 or 6 bit boards.
 
-To update the CPLD in an already working system, go to the Info menu and select the "Update CPLD Menu" and select the new CPLD. In this case you will only be offered correct versions for your system so don't need to worry about programming the wrong version.
+To update the CPLD in an already working system, go to the Info menu and select the "Update CPLD Menu" and select the new CPLD again pressing the menu button a second time to confirm. In this case you will only be offered correct versions for your system so don't need to worry about programming the wrong version.
 
-Placeholder image:
-[[images/reference/info_update_cpld.png]]  
+[[images/reference/recovery.png]]  
 
 
 ## Programming the CPLD with an external programmer

@@ -34,15 +34,16 @@ You will need to know at least some of the following:
 
 Select the Custom profile and enter any of the above information you have:
 1. The resolution should be entered in the "Min H Width" and "Min V Height" settings
-2. The approximate pixel aspect ratio should be entered in H and V pixel aspect. If you don't know the aspect or are unsure put 0 for both values which will ignore the setting and fill the screen as much as possible with the source.
+2. The approximate pixel aspect ratio should be entered in H and V pixel aspect as this is used with integer scaling (it has no effect in the 'Fill' scaling modes). If you don't know the aspect or are unsure put 0 for both values which will ignore the setting and fill the screen as much as possible with the source.
 Note this value is an approximation, not necessarily the exact pixel aspect. If the pixels look roughly square, use 1:1, if they look roughly twice as high as wide use 1:2 etc.  
 e.g. The real aspect ratio of BBC micro pixels is approx 59:128 but this value could not be used for sensible integer scaling so 1:2 is a close approximation.  
 Note that many aspect ratio settings will be impossible to display e.g. 8:1 and such invalid combinations will be ignored and it will default to filling the screen.  
 When you adjust the aspect ratio values some helper info is displayed at the top of the screen which shows the actual aspect ratio in use at the moment. If that differs from the manual setting it means that the setting is invalid or set to 0.  
 Also the values are relative, not absolute so 1:1, 2:2, 3:3, 4:4 etc are all treated as 1:1. If you have set the H & V values to 0 and the display looks correct you can adjust the settings to match the helper values.  
-3. Put the type of sync in "Sync Type".
+3. Put the type of sync in "Sync Type". When you adjust this value some helper info it displayed at the top of the screen which shows the detected sync type and you can use that to determine the correct setting. (See below for limitations on the detected sync type)
 4. Enter the pixel clock frequency in "Clock frequency". (Note adjusting the clock will automatically put the setup mode to "Set Clock/Line" - The clock is adjusted in 1000Hz increments but to make finer adjustments, change the setup mode to "Fine Set Clock" which allows 1Hz increments). Holding down the + or - buttons will accelerate the amount of change. 
 5. Enter the number of clock cycles per line in "Line Length". (Note adjusting the line length will automatically put the setup mode to "Set Clock/Line")  
+
 If you don't know 4 or 5 it is possible to determine them visually which will be detailed later on.
 
 Lines per frame should be set to the maximum number of lines in a frame (or field if interlaced) including blanking
@@ -56,6 +57,8 @@ e.g. for a BBC micro the screen aspect ratio is 4:3 (4/3) and the pixel aspect r
 so that would be (288 * 4/3) / (1/2) = 768
 
 Note the Max H & V values can be adjusted to suit as they control the maximum amount of border captured around the computer's pixel display area but the above gives a suitable starting point.
+
+Similarly, the Min H & V values can be adjusted. e.g if the computer has a coloured border you can increase the Min H & V values by a few pixels to ensure that at least some border is always captured as part of the image.
 
 Once these initial values have been setup, go to the "Setup Mode" at the top of the Geometry Menu and select "Set Min/Offset". The border will change colour to indicate the minimum area and you should adjust the H offset and V offset until the video source in centred in the border area.  
 Note: The horizontal adjustment is only to the nearest 4 pixels so you may not get a perfectly aligned result but you can make the final fine adjustment later in the Sampling menu.
@@ -92,9 +95,72 @@ Note the actual final value might be one or two either side of the closest to 0 
 
 Finally if you don't know either value, adjust the line length as above using the 'all noisy' or 'all clean' pixels to determine the correct value. As you get closer to the correct value, the bands will get wider so if they are getting narrower you are adjusting in the wrong direction. After that, the helper info will show the clock frequency.
 
+The 'helper' info shown at the top of the menu when adjusting some values shows the follwing:  
+
+The current actual pixel aspect ratio  
+The calculated clock frequency based on the line length setting and the input sync pulses  
+The PPM (Parts Per Million) error beween the menu clock setting and the calculated value above  
+The number of lines in each frame or field if interlaced  
+The detected sync type  
+The detected frame rate  
+
+Note the detected sync type is limited as follows:  
+If you have selected one of the two composite sync types (composite or inverted composite) it will display what it thinks is the correct one of those two.  
+If you have selected one of the four separate sync types (+H+V +H-V -H+V -H-V) it will display what it thinks is the correct one of those four.  
+
+It will not try to identify if the sync is composite when you have selected separate or separate when you have selected composite.  
 
 
+### Setting up the Sampling Menu
+The sampling menu will vary depending on which CPLD is running and whether you have the analog interface installed.
 
+The analog and TTL RGB sampling menu have the following:  
 
+Setup Mode: - should be changed when manually setting the delay (see below)  
+
+All Offsets - This can be manually adjusted to set the sampling point which eliminates noise in the image.  
+Half - Also part of the noise elimination setup  
+Offsets A-F - Extra offsets for teletext mode only (will not be present in other modes)  
+All of the above are normally set automatically when using the "Auto Calibrate Video Sampling" option on the main menu.  
+The Divider setting determines the division ratio between the internal clock and the pixel clock and should normally be set to 8 for teletext and 6 for all other modes.  
+
+The Delay setting can be used to fine tune the horizontal pixel position to get the screen centred exactly. This is automatically set when using "Auto Calibrate Video Sampling" with the BBC micro but will have to be set manually for all other micros. Note this setting is important for the In Band Signalling option. When manually adjusting this setting, you can change the "Setup Mode" to "Set Delay" which reduces the screen capture area to the minimum to make adjustment easier.  
+
+The Sample mode can be set to 3 or 6 bits per pixel and should be set appropriately for the computer. There are two further 3 bit odd/even modes which are used for double rate sampling BBC micro teletext only and should not be used for other computers.  
+
+Input Mux function varies depending on the CPLD in use:  
+3 Bit RGB - When "On" routes the RGB signals via a TTL buffer for improved RGB detection thresholds  
+6 Bit RGB - When "On" uses the Vsync input as the sync source instead of the main sync input so will lose sync if there is no signal present on that input  
+
+The above is the entire menu when in RGB TTL mode
+
+When The Analog Interface is added, the following additional options are available:
+
+Input Coupling. This has four options that select whether the G input is DC coupled or AC coupled with clamping and whether all 3 RGB inputs are high impedance or 75 Ohm terminated.
+Generally speaking, the AC coupling is only useful in YUV mode so you should always use DC coupling for RGB. The termination setting depends on the connection. If you are using a normal 1V Scart type signal you should enable termination. If you are using a 5V TTL type source or are picking up signals internally from the computer then you should use high impedance.  
+
+The remaining settings are the DACs A-G which set the reference voltages for detecting the appropriate RGB and sync levels.
+These levels vary from 0-255 and a value of 0 = 0V and a value of 255 = 3.3V so if you have a rough idea of the signal levels being fed into the converter you can setup their initial values.
+
+The first one to setup would be DAC-F: Sync which should be adjusted until you have a locked picture.
+Then setup G Hi and RB Hi with the highest level then G Lo and RB lo with the lower level.
+G/V Sync should normally be left on 255 and G Clamp should normally be left on 0
+
+In YUV mode, the sampling menu is as follows:  
+Setup mode - same as above to help setting the delay  
+Offset - same as above to set the sampling point - normally set automatically when using the "Auto Calibrate Video Sampling" option  
+Filter Y - Enables simple noise reduction on the Y input  
+Filter UV - Enables simple noise reduction on the U & V inputs  
+Subsample UV - should be enabled when capturing 6847 based video sources only.  
+PAL Switch - Inverts the V signal on alternate lines and currently only needed for the Spectrum 48K YUV source.  
+Sync Edge - Determines whether timing is taken from the leading or trailing edge of the sync pulse. The default is trailing edge and you should only try leading edge if you get pixel noise which can't be eliminated.  
+Clamp Type - Sets the type of clamp to sync tip or back porch. Back porch is the best option but sometimes can't be used if there is the back porch isn't at black level, in which case sync tip should be used. Examples of computers where back porch can't be used are ZX80/81, UK101 and Ohio superboard. If using back porch, usually select the Back Porch Auto option.  
+Delay - sets the fine pixel position same as RGB above  
+Input Mux - When "On" enables the Vsync input as an additional analog level for the Y Input.  
+Input Coupling - Same as RGB above except that AC mode with clamp is more likely to be used.  
+DACs A-G set the thresholds for Sync, Y and UV as above. Also sets the clamp level.  
+
+AC mode (with clamp) generally only needs to be used if the Y source is already AC coupled or if it has a lot of mains hum. It may be useful to setup in DC mode first and then select AC mode, adjusting the Y Clamp level until you get the same picture as DC mode.
+ 
 
 
