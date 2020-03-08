@@ -41,13 +41,16 @@ Switch on the Monitor first and select the HDMI input
 
 Switch on the Source Computer
 
-If this is the first time powering up a newly built board you will be presented with the CPLD recovery menu and you should select the correct CPLD for your board, clicking a second time to confirm programming.
+If this is the first time powering up a newly built board you will be presented with the CPLD recovery menu and you should select the correct CPLD for your board, clicking a second time to confirm programming:
+
 [[images/reference/recovery.png]]
   
 For more details see [[CPLD Programming]]
 
 Once the CPLD has been programmed, after about two seconds you should see the normal startup screen of your computer:
+
 [[images/quick_start/capture0.png]]
+
 Don't worry at this stage if the image is a bit fuzzy or jittery, we'll address that shortly.
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings:
