@@ -12,6 +12,7 @@ Assemble in the following order
 - Parts marked NF on the PCB need not be fitted
 - Surface mount (Xilinx CPLD, three 0805 capacitors and SOT-23 IC)
 - Visually check the CPLD for solder bridges, as these are harder to fix when the through-hole parts are mounted
+- Capacitors on the underside, under the IC sockets
 - Resistors
 - IC Sockets
 - Capacitors

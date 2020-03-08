@@ -32,9 +32,13 @@ If you are trying to program an Atom board after making the above modifications,
 
 If you have programmed the wrong 3 or 6 bit CPLD or have a corrupted CPLD, hold all 3 menu buttons down during reset until you get the "rainbow" screen then wait a few seconds and release the buttons. This will get you back into the recovery menu. The recovery menu will not work if you have accidentally programmed the Atom CPLD into the 3 or 6 bit boards.
 
-To update the CPLD in an already working system, go to the Info menu and select the "Update CPLD Menu" and select the new CPLD again pressing the menu button a second time to confirm. In this case you will only be offered correct versions for your system so don't need to worry about programming the wrong version.
-
+CPLD recovery menu:
 [[images/reference/recovery.png]]  
+
+To update the CPLD in an already working system, go to the Info menu and select the "Update CPLD Menu" and select the new CPLD, pressing the menu button a second time to confirm. In this case you will only be offered correct versions for your system so don't need to worry about programming the wrong version.
+
+Normal CPLD programming menu accessed from Info menu:
+[[images/reference/info_update_cpld.png]]
 
 
 ## Programming the CPLD with an external programmer
