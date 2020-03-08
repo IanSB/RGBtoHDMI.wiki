@@ -2,10 +2,6 @@
 
 :warning: Under Construction
 
-## Overview
-
-Quite short, purpose of this guide, other documentation.
-
 ## Core Concepts
 
 Either here, or in the Adding a new Profile Tutorial, we need some diagrams that cover:
