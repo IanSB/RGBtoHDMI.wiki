@@ -37,18 +37,16 @@ Note there is an optional extra IC on the underside of the pcb (U7 - also MAX910
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| Samtec SSW-105-02-T-D-RA 2x5 way 0.1" female right angle PCB Header | [Farnell 2308470](https://uk.farnell.com/samtec/ssw-105-02-t-d-ra/connector-receptacle-2-54mm-ra/dp/2308470) | 1 off | P1 | 1 | 
-| Samtec TLW-104-06-T-S 1x4 way male header |  [Farnell 2856893](https://uk.farnell.com/samtec/tlw-104-06-t-s/connector-header-4pos-1row-2-54mm/dp/2856893) | 1 off | P2 | 10 |
-| Molex 53048-0610 Picoblade Connector|  [Farnell 1012260](https://uk.farnell.com/molex/53048-0610/connector-header-6pos-1row-1-25mm/dp/1012260) | 1 off | P3 | 1 |
-
+| Samtec SSW-106-02-T-D-RA 2x5 way 0.1" female right angle PCB Header | [Farnell 2779580](https://uk.farnell.com/samtec/ssw-106-02-t-d-ra/connector-rcpt-12pos-2row-2-54mm/dp/2779580) | 1 off | P1 | 1 | 
+| Samtec TLW-104-06-T-S 1x4 way male header |  [Farnell 2856893](https://uk.farnell.com/samtec/tlw-104-06-t-s/connector-header-4pos-1row-2-54mm/dp/2856893) | 2 off | P2, P6, P7 (P6 & P7 use single pins from second header | 10 |
+| 6 Way IDC header (vertical)|  [Farnell 2215302](https://uk.farnell.com/amphenol/t821106a1s100ceu/header-vertical-2-54mm-6way/dp/2215302) | 1 off | P4 | 1 |
 
 ## Cable assembly
 
 | Part Description | Supplier | Quantity |  Min Order | Notes |
 | ---------------- | -------- | -------- | ---------  | ----- |
-| Molex 15134-0606 Picoblade Cable Assembly| [RS](https://uk.rs-online.com/web/p/wire-to-board-cable-assemblies/1617539/) | 1 off | 1 |
-| 6 way DIN plug | [CPC CN00039](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=CN00039&storeId=10180) | 1 off | 1 |
-
-This cable assembly is 600mm long, and has a connector on each end. It can be cut in half, giving two identical 300mm long cables.
+| 6 Way IDC header | [Farnell 2215245](https://uk.farnell.com/amphenol/t812106a101ceu/socket-idc-s-relief-2-54mm-6way/dp/2215245) | 1 off | 1 |
+| 6 way Ribbon cable | [Farnell 2628361](https://uk.farnell.com/pro-power/r2651dtsy06sc85/ribbon-cable-6-core-28awg-per/dp/2628361) | 1 off | 1 |
+| 6 way DIN plug | [Farnell 2787094](https://uk.farnell.com/pro-signal/ps000054/din-audio-video-conn-plug-6pos/dp/2787094) | 1 off | 1 |
 
 The computer end of the cable is obviously system specific. The 6-pin DIN connector listed above is suitable for the Amstrad CPC, BBC and Electron.
