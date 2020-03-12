@@ -54,6 +54,6 @@ Notes:
 | Part Description | Supplier | Quantity |  Min Order | Notes |
 | ---------------- | -------- | -------- | ---------  | ----- |
 | 10 way cable mounting IDC socket with strain relief | [Farnell 2215247](https://uk.farnell.com/amphenol/t812110a101ceu/socket-idc-s-relief-2-54mm-10way/dp/2215247) | 1 off | 1 |
-| 10 way IDC cable |  [Farnell 2628362](https://uk.farnell.com/pro-power/r2651dtsy10sc85/ribbon-cable-10-core-28awg-per/dp/2628362)| 1m | 1m | 1m max length recommended | 
+| 10 way IDC cable |  [Farnell 2628362](https://uk.farnell.com/pro-power/r2651dtsy10sc85/ribbon-cable-10-core-28awg-per/dp/2628362)| 1m | 1m | 1m max length recommended 50cm or less preferred | 
 | 6 way DIN plug | [CPC CN00039](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=CN00039&storeId=10180) | 1 off | 1 |
 
