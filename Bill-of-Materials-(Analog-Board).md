@@ -54,7 +54,7 @@ The computer end of the cable is obviously system specific. The 6-pin DIN connec
 
 ## Alternative RGB Input Connector (Not required if using above connectors)
 
-Instead of using the 6 way IDC header (P4), there is space for a molex picoblade connector (P3) and you can buy a premade cable with such connectors on both ends which can be cut in half to provide two picoblade to bare end cables which can be connected to the 6 way DIN or other suitable connectors as above.
+Instead of using the 6 way IDC header (P4), there is space for a molex picoblade connector (P3) and you can buy a premade cable with such connectors on both ends which can be cut in half to provide two picoblade to bare end cables which can be connected to 6 way DIN or other suitable connectors as above.
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
