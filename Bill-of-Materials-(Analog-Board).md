@@ -50,3 +50,13 @@ Note there is an optional extra IC on the underside of the pcb (U7 - also MAX910
 | 6 way DIN plug | [Farnell 2787094](https://uk.farnell.com/pro-signal/ps000054/din-audio-video-conn-plug-6pos/dp/2787094) | 1 off | 1 |
 
 The computer end of the cable is obviously system specific. The 6-pin DIN connector listed above is suitable for the Amstrad CPC, BBC and Electron.
+
+
+## Alternative RGB Input Connector (Not required if using above connectors)
+
+Instead of using the 6 way IDC header (P4), there is space for a molex picoblade connector (P3) and you can buy a premade cable with such connectors on both ends which can be cut in half to provide two picoblade to bare end cables which can be connected to the 6 way DIN or other suitable connectors as above.
+
+| Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
+| ---------------- | -------- | -------- | ---------- | ---------  |----- |
+| Molex 53048-0610 Picoblade Connector|  [Farnell 1012260](https://uk.farnell.com/molex/53048-0610/connector-header-6pos-1row-1-25mm/dp/1012260) | 1 off | P3 | 1 |
+| Molex 15134-0606 Picoblade Cable Assembly| [RS](https://uk.rs-online.com/web/p/wire-to-board-cable-assemblies/1617539/) | 1 off | 1 |
