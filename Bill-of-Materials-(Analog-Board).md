@@ -10,8 +10,8 @@ TODO: Add Photo
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | 75R 0805 Resistor | [RS 679&#8209;1673](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/6791673) | 4 off | R1,R9-11 | 50 |
 | 1K 0805 Resistors | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 3 off | R2-4 | 50 |
-| 10K 0805 Resistors |  | 1 off | R5 | 50 |
-| 47K 0805 Resistors |  | 3 off | R6-8 | 50 |
+| 10K 0805 Resistors | [RS 740&#8209;9072](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409072) | 1 off | R5 | 50 |
+| 47K 0805 Resistors | [RS 905&#8209;2928](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/9052928) | 3 off | R6-8 | 50 |
 
 ## Capacitors
 
