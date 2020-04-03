@@ -151,10 +151,10 @@ With "Fill" scaling, Auto always uses the Max area.
 _Values: Normal / Full Screen / 4:3 Crop / Full 4:3 Crop_
 
 The Pi can capture a frame of the displayed video and write it to the SD card as a PNG file and this setting controls the size and shape of the screencap:  
-Normal - captures with screen aspect ratio usually at half size
-Full Screen - captures with screen aspect ratio at full screen size
-4:3 Crop - captures with 4:3 aspect ratio usually at half size
-Full 4:3 Crop - captures with 4:3 aspect ratio at full screen size
+Normal - captures with screen aspect ratio usually at half size  
+Full Screen - captures with screen aspect ratio at full screen size  
+4:3 Crop - captures with 4:3 aspect ratio usually at half size  
+Full 4:3 Crop - captures with 4:3 aspect ratio at full screen size  
 
 ## Settings Menu
 Adjusts setting that are generally left unchanged
