@@ -221,7 +221,7 @@ Full Range allows the Pi to lock to any frequency so it would change the 50Hz to
 
 _Values: single / double / triple / quadruple_
 
-Controls the number of frame buffers used to buffer the video signal. Each setting above single adds another frame of lag to the output.  
+Controls the number of frame buffers used to buffer the video signal. Settings above single add 1, 2 or 3 frames of lag respectively to the output.  
 The default is single and it is only useful to use other options to prevent tearing if genlock is disabled.
 
 ### Return Position
