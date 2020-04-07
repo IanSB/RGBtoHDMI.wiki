@@ -162,5 +162,8 @@ DACs A-G set the thresholds for Sync, Y and UV as above. Also sets the clamp lev
 
 AC mode (with clamp) generally only needs to be used if the Y source is already AC coupled or if it has a lot of mains hum. It may be useful to setup in DC mode first and then select AC mode, adjusting the Y Clamp level until you get the same picture as DC mode.
  
-
+Once you have created a working profile, use the save configuration option to save it.
+If you want it to appear as a correctly named profile in the default profiles, remove the SD card from the Pi, put it in a computer and browse to the /Saved_Profiles folder and then into the appropriate sub-folder which will vary depending on the hardware/interface configuration.
+Rename your saved profile to an appropriate name and then move it to the identical sub-folder in the /Profiles folder instead.
+After rebooting the Pi, your named profile should appear in the profiles list.
 
