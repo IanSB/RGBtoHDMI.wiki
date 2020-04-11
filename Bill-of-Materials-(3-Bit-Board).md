@@ -1,6 +1,6 @@
 ## Introduction
 
-This page lists the parts needed for the 3-Bit (Beeb) version of RGBtoHDMI (by Hoglet):
+This page lists the parts needed for the 3-Bit (Beeb) version of RGBtoHDMI (by Hoglet):  
 (Please use the 6 bit design for new builds)
 
 [[images/IMG_1390.JPG]]
