@@ -69,7 +69,7 @@ overscan_bottom=0
 ```
 If you need any additional resolutions, let me know and I'll add them.
 
-The complete config.txt file can be seen [here](https://github.com/hoglet67/RGBtoHDMI/blob/dev/src/scripts/config.txt). 
+The complete config.txt file can be seen [here](https://github.com/hoglet67/RGBtoHDMI/blob/20180723_156dec8/src/scripts/config.txt). 
 
 ## Electron
 
@@ -83,7 +83,7 @@ Electron users need to also edit **cmdline.txt** on the SD Card. Specifically:
 sampling06=3 sampling7=0,2,2,2,2,2,2,0 info=1 palette=0 scanlines=0 mux=1 elk=1 debug=0
 ```
 
-The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGBtoHDMI/blob/dev/src/scripts/cmdline.txt). 
+The complete cmdline.txt file can be seen [here](https://github.com/hoglet67/RGBtoHDMI/blob/20180723_156dec8/src/scripts/cmdline.txt). 
 
 # Connecting everything together
 
