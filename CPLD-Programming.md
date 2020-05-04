@@ -45,9 +45,9 @@ Normal CPLD programming menu accessed from Info menu:
 
 These instructions apply to both the Atom and Beeb versions of RGB to HDMI. The adaptor board is referred to generically as the "RGBtoHDMI hat", or just "the hat".
 
-Download the latest JEDEC file (currently these links point to the dev branch):
-- for the Beeb Adapter board: [vhdl/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/dev/vhdl/RGBtoHDMI.jed)
-- for the Atom Adapter board: [vhdl_atom/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/dev/vhdl_atom/RGBtoHDMI.jed)
+Download the latest JEDEC file (currently these links point to the master branch):
+- for the 3-bit Beeb Adapter board: [vhdl_bbc/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/master/vhdl_bbc/RGBtoHDMI.jed)
+- for the Atom Adapter board: [vhdl_atom/RGBtoHDMI.jed](https://github.com/hoglet67/RGBtoHDMI/blob/master/vhdl_atom/RGBtoHDMI.jed)
 
 (in githib you need to click on RAW, then do Save-As and make sure the suffix is .jed)
 

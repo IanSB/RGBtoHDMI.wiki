@@ -1,6 +1,10 @@
 ## Introduction
 
-This page lists the parts needed for the 6-Bit version of RGBtoHDMI (by IanB):
+This page lists the parts needed for the 6-Bit version of RGBtoHDMI (by IanB)
+
+The latest schematics are here:
+- [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/Kicad_6Bit/v3_Standard/rgb-to-hdmi.pdf)
+- [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/Kicad_6Bit/v3_Standard/rgb-to-hdmi.pdf)
 
 [[images/6bit.jpg]]
 
@@ -24,7 +28,7 @@ This page lists the parts needed for the 6-Bit version of RGBtoHDMI (by IanB):
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | XC9572XL-10VQG44C | [Farnell&nbsp;2831287](https://uk.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=15001&langId=44&urlRequestType=Base&partNumber=2831287&storeId=10151) | 1 off | U1 | 1 |
-| 3mm Green LED | [Farnell 1581123](https://uk.farnell.com/multicomp/mcl034gt/led-3mm-32-green/dp/1581123) | 2 off | D1-2 | 5 |
+| 3mm Green LED | [Farnell 1142509](https://uk.farnell.com/kingbright/l-934lgd/led-3mm-green-2mcd-568nm/dp/1142509) | 2 off | D1-2 | 5 |
 
 ## Sockets / Connectors
 
@@ -54,6 +58,6 @@ Notes:
 | Part Description | Supplier | Quantity |  Min Order | Notes |
 | ---------------- | -------- | -------- | ---------  | ----- |
 | 10 way cable mounting IDC socket with strain relief | [Farnell 2215247](https://uk.farnell.com/amphenol/t812110a101ceu/socket-idc-s-relief-2-54mm-10way/dp/2215247) | 1 off | 1 |
-| 10 way IDC cable |  [Farnell 2628362](https://uk.farnell.com/pro-power/r2651dtsy10sc85/ribbon-cable-10-core-28awg-per/dp/2628362)| 1m | 1m | 1m max length recommended | 
+| 10 way IDC cable |  [Farnell 2628362](https://uk.farnell.com/pro-power/r2651dtsy10sc85/ribbon-cable-10-core-28awg-per/dp/2628362)| 1m | 1m | 50cm or less recommended, 1m max | 
 | 6 way DIN plug | [CPC CN00039](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=CN00039&storeId=10180) | 1 off | 1 |
 

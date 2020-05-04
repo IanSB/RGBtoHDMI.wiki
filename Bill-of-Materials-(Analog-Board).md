@@ -1,8 +1,14 @@
 ## Introduction
-### THIS BOM REFERS TO THE ISSUE 3 ANALOG BOARD AND IS SUBJECT TO CHANGE.
-This page lists the parts needed for the optional Analog frontend for the 6-bit Board:
+### THIS BOM REFERS TO THE ISSUE 3 ANALOG BOARD.
+This page lists the parts needed for the optional Analog frontend for the 6-bit Board
 
-TODO: Add Photo
+Latest schematics are here:
+- [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/kicad_analog_6bit/V3/analog.pdf)
+- [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/kicad_analog_6bit/V3/analog.pdf)
+
+[[images/V3_analog_front.jpg]]
+
+[[images/V3_analog_back.jpg]]
 
 ## Resistors
 
@@ -10,8 +16,8 @@ TODO: Add Photo
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | 75R 0805 Resistor | [RS 679&#8209;1673](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/6791673) | 4 off | R1,R9-11 | 50 |
 | 1K 0805 Resistors | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 3 off | R2-4 | 50 |
-| 10K 0805 Resistors |  | 1 off | R5 | 50 |
-| 47K 0805 Resistors |  | 3 off | R6-8 | 50 |
+| 10K 0805 Resistors | [RS 740&#8209;9072](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409072) | 1 off | R5 | 50 |
+| 47K 0805 Resistors | [RS 905&#8209;2928](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/9052928) | 3 off | R6-8 | 50 |
 
 ## Capacitors
 
@@ -28,8 +34,8 @@ TODO: Add Photo
 | TS12A44514DR | [RS 825&#8209;5368](https://uk.rs-online.com/web/p/multiplexer-switch-ics/8255368) | 1 off | U3 | 5 | SOIC-14 |
 |  MAX5259EEE+ | [Farnell 2514646](https://uk.farnell.com/maxim-integrated-products/max5259eee/dac-8bit-octal-qsop-16/dp/2514646) | 1 off | U4 | 1 | QSOP-16 |
 | MCP1754ST-3302 | [RS 755&#8209;9521](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/7559521) | 1 off | U5 | 5 | SOT23A package |
-| TS5A3159ADBVR | | 1 off | U6 | 5 | SOT23A package |
-| Schottky diode | | 1 off | D1 | 5 | 0805 package |
+| TS5A3159ADBVR |[Farnell 3118293](https://uk.farnell.com/texas-instruments/ts5a3159adbvr/analogue-switch-1-ch-sot-23-6/dp/3118293) | 1 off | U6 | 1 | SOT23A package |
+| Schottky diode MBR130LSFT1G  |[Farnell 2463407](https://uk.farnell.com/on-semiconductor/mbr130lsft1g/rectifier-1a-30v-sod-123fl/dp/2463407) | 1 off | D1 | 5 | SOD-123FL package |
 
 Note there is an optional extra IC on the underside of the pcb (U7 - also MAX9108ESD+) this is not normally fitted
 
@@ -37,18 +43,26 @@ Note there is an optional extra IC on the underside of the pcb (U7 - also MAX910
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| Samtec SSW-105-02-T-D-RA 2x5 way 0.1" female right angle PCB Header | [Farnell 2308470](https://uk.farnell.com/samtec/ssw-105-02-t-d-ra/connector-receptacle-2-54mm-ra/dp/2308470) | 1 off | P1 | 1 | 
-| Samtec TLW-104-06-T-S 1x4 way male header |  [Farnell 2856893](https://uk.farnell.com/samtec/tlw-104-06-t-s/connector-header-4pos-1row-2-54mm/dp/2856893) | 1 off | P2 | 10 |
-| Molex 53048-0610 Picoblade Connector|  [Farnell 1012260](https://uk.farnell.com/molex/53048-0610/connector-header-6pos-1row-1-25mm/dp/1012260) | 1 off | P3 | 1 |
-
+| Samtec SSW-106-02-T-D-RA 2x5 way 0.1" female right angle PCB Header | [Farnell 2779580](https://uk.farnell.com/samtec/ssw-106-02-t-d-ra/connector-rcpt-12pos-2row-2-54mm/dp/2779580) | 1 off | P1 | 1 | 
+| Samtec TLW-104-06-T-S 1x4 way male header |  [Farnell 2856893](https://uk.farnell.com/samtec/tlw-104-06-t-s/connector-header-4pos-1row-2-54mm/dp/2856893) | 2 off | P2, P6, P7 (P6 & P7 use single pins from second header | 10 |
+| 6 Way IDC header (vertical)|  [Farnell 2215302](https://uk.farnell.com/amphenol/t821106a1s100ceu/header-vertical-2-54mm-6way/dp/2215302) | 1 off | P4 | 1 |
 
 ## Cable assembly
 
 | Part Description | Supplier | Quantity |  Min Order | Notes |
 | ---------------- | -------- | -------- | ---------  | ----- |
-| Molex 15134-0606 Picoblade Cable Assembly| [RS](https://uk.rs-online.com/web/p/wire-to-board-cable-assemblies/1617539/) | 1 off | 1 |
-| 6 way DIN plug | [CPC CN00039](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=CN00039&storeId=10180) | 1 off | 1 |
-
-This cable assembly is 600mm long, and has a connector on each end. It can be cut in half, giving two identical 300mm long cables.
+| 6 Way IDC header | [Farnell 2215245](https://uk.farnell.com/amphenol/t812106a101ceu/socket-idc-s-relief-2-54mm-6way/dp/2215245) | 1 off | 1 |
+| 6 way Ribbon cable | [Farnell 2628361](https://uk.farnell.com/pro-power/r2651dtsy06sc85/ribbon-cable-6-core-28awg-per/dp/2628361) | 1 off | 1 |
+| 6 way DIN plug | [Farnell 2787094](https://uk.farnell.com/pro-signal/ps000054/din-audio-video-conn-plug-6pos/dp/2787094) | 1 off | 1 |
 
 The computer end of the cable is obviously system specific. The 6-pin DIN connector listed above is suitable for the Amstrad CPC, BBC and Electron.
+
+
+## Alternative RGB Input Connector (Not required if using above connectors)
+
+Instead of using the 6 way IDC header (P4), there is space for a molex picoblade connector (P3) and you can buy a premade cable with such connectors on both ends which can be cut in half to provide two picoblade to bare end cables which can be connected to 6 way DIN or other suitable connectors as above.
+
+| Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
+| ---------------- | -------- | -------- | ---------- | ---------  |----- |
+| Molex 53048-0610 Picoblade Connector|  [Farnell 1012260](https://uk.farnell.com/molex/53048-0610/connector-header-6pos-1row-1-25mm/dp/1012260) | 1 off | P3 | 1 |
+| Molex 15134-0606 Picoblade Cable Assembly| [RS](https://uk.rs-online.com/web/p/wire-to-board-cable-assemblies/1617539/) | 1 off |   | 1 |

@@ -146,12 +146,15 @@ Auto selects the best capture area.
 With "Integer" scaling, Auto picks a value between the Min and Max settings that is an integer multiple of the screen resolution.  
 With "Fill" scaling, Auto always uses the Max area. 
 
-### ScreenCap Scaling
+### ScreenCap Size
 
-_Values: Off / On_
+_Values: Normal / Full Screen / 4:3 Crop / Full 4:3 Crop_
 
-The Pi can capture a frame of the displayed video and write it to the SD card as a PNG file.  
-Normally it writes a smaller image than the screen area (usually half size) but if you turn ScreenCap scaling on it will always capture at the screen resolution. 
+The Pi can capture a frame of the displayed video and write it to the SD card as a PNG file and this setting controls the size and shape of the screencap:  
+Normal - captures with screen aspect ratio usually at half size  
+Full Screen - captures with screen aspect ratio at full screen size  
+4:3 Crop - captures with 4:3 aspect ratio usually at half size  
+Full 4:3 Crop - captures with 4:3 aspect ratio at full screen size  
 
 ## Settings Menu
 Adjusts setting that are generally left unchanged
@@ -216,10 +219,10 @@ Full Range allows the Pi to lock to any frequency so it would change the 50Hz to
 
 ### Num Buffers
 
-_Values: 0-3_
+_Values: single / double / triple / quadruple_
 
-Controls the number of frame buffers used to buffer the video signal. Each one adds 1 frame of lag to the output.  
-The default is 0 and it is only useful to use other options to prevent tearing if genlock is disabled.
+Controls the number of frame buffers used to buffer the video signal. Settings above single add 1, 2 or 3 frames of lag respectively to the output.  
+The default is single and it is only useful to use other options to prevent tearing if genlock is disabled.
 
 ### Return Position
 
