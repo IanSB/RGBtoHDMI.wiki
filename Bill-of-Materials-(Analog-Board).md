@@ -6,7 +6,9 @@ Latest schematics are here:
 - [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/kicad_analog_6bit/V3/analog.pdf)
 - [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/kicad_analog_6bit/V3/analog.pdf)
 
-TODO: Add Photo
+[[images/V3_analog_front.jpg]]
+
+[[images/V3_analog_back.jpg]]
 
 ## Resistors
 
