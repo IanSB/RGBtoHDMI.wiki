@@ -1,6 +1,11 @@
 ## Introduction
 
-This page lists the parts needed for the 3-Bit (Beeb) version of RGBtoHDMI (by Hoglet):  
+This page lists the parts needed for the 3-Bit (Beeb) version of RGBtoHDMI (by Hoglet):
+
+The original schematics are here:
+- [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/kicad/v4/rgb-to-hdmi.pdf)
+- [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/kicad/v4/rgb-to-hdmi.pdf)
+  
 (Please use the 6 bit design for new builds)
 
 [[images/IMG_1390.JPG]]
