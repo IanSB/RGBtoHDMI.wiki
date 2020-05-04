@@ -1,6 +1,10 @@
 ## Introduction
 ### THIS BOM REFERS TO THE ISSUE 3 ANALOG BOARD.
-This page lists the parts needed for the optional Analog frontend for the 6-bit Board:
+This page lists the parts needed for the optional Analog frontend for the 6-bit Board
+
+Latest schematics are here:
+- [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/kicad_analog_6bit/V3/analog.pdf)
+- [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/kicad_analog_6bit/V3/analog.pdf)
 
 TODO: Add Photo
 
