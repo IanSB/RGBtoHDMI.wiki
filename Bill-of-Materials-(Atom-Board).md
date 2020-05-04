@@ -4,7 +4,7 @@ This is a bill of materials for the Atom Video to HDMI Adapter.
 
 Latest schematics are here:
 - [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/kicad_atom/v2/rgb-to-hdmi.pdf)
-- [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/tree/master/kicad_atom/v2/rgb-to-hdmi.pdf)
+- [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/kicad_atom/v2/rgb-to-hdmi.pdf)
 
 ## Resistors
 
