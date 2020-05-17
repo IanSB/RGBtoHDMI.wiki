@@ -27,7 +27,7 @@ The latest schematics are here:
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| XC9572XL-10VQG44C | [Farnell&nbsp;2831287](https://uk.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=15001&langId=44&urlRequestType=Base&partNumber=2831287&storeId=10151) | 1 off | U1 | 1 |
+| XC9572XL-10VQG44C | [Farnell&nbsp;2831287](https://uk.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=15001&langId=44&urlRequestType=Base&partNumber=2831287&storeId=10151) Alt: [Farnell 2984660](https://uk.farnell.com/xilinx/xc9572xl-7vqg44c/cpld-34-i-o-0-to-70deg-c/dp/2984660)| 1 off | U1 | 1 |
 | 3mm Green LED | [Farnell 1142509](https://uk.farnell.com/kingbright/l-934lgd/led-3mm-green-2mcd-568nm/dp/1142509) | 2 off | D1-2 | 5 |
 
 ## Sockets / Connectors

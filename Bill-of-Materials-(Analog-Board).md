@@ -44,7 +44,7 @@ Note there is an optional extra IC on the underside of the pcb (U7 - also MAX910
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | Samtec SSW-106-02-T-D-RA 2x5 way 0.1" female right angle PCB Header | [Farnell 2779580](https://uk.farnell.com/samtec/ssw-106-02-t-d-ra/connector-rcpt-12pos-2row-2-54mm/dp/2779580) | 1 off | P1 | 1 | 
-| Samtec TLW-104-06-T-S 1x4 way male header |  [Farnell 2856893](https://uk.farnell.com/samtec/tlw-104-06-t-s/connector-header-4pos-1row-2-54mm/dp/2856893) | 2 off | P2, P6, P7 (P6 & P7 use single pins from second header | 10 |
+| Samtec TLW-104-06-T-S 1x4 way male header |  [Farnell 2856893](https://uk.farnell.com/samtec/tlw-104-06-t-s/connector-header-4pos-1row-2-54mm/dp/2856893) | 2 off | P2, P6, P7  | 10 |P6 & P7 use single pins cut from second header and trimmed flush with the plastic to act as support/spacers (see photo)|
 | 6 Way IDC header (vertical)|  [Farnell 2215302](https://uk.farnell.com/amphenol/t821106a1s100ceu/header-vertical-2-54mm-6way/dp/2215302) | 1 off | P4 | 1 |
 
 ## Cable assembly
