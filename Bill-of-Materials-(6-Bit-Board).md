@@ -15,7 +15,7 @@ The latest schematics are here:
 | 1K 0805 Resistor | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 5 or 6 off | R1-5, R7| 50 | R7 for 6/8 BIT ISSUE 3 BOARD ONLY (Should be installed to indicate full 8 bit header fitted)|
 | 10K 0805 Resistor | [RS 740&#8209;9072](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409072) | 1 off | R6 | 50 |
 | ALT: Bourns 4605X-101-472LF 4K7 Resistor Network | [Farnell 9356100](https://uk.farnell.com/bourns/4605x-101-472lf/resistor-network-4k7/dp/9356100) | 2 off | RN1-2 | 1 | SIX BIT ISSUE 2 BOARD ONLY|
-| ALT: Bourns 4606X-101-472LF 4K7 Resistor Network | [Farnell 9356240](https://uk.farnell.com/bourns/4606x-101-472lf/resistor-network-4k7/dp/9356240) | 2 off | RN1-2 | 1 | 6/8 BIT ISSUE 3 BOARD ONLY (Must be fitted even if fitting 6 way header on 8 bit board)|
+| ALT: Bourns 4606X-101-472LF 4K7 Resistor Network | [Farnell 9356240](https://uk.farnell.com/bourns/4606x-101-472lf/resistor-network-4k7/dp/9356240) | 2 off | RN1-2 | 1 | 6/8 BIT ISSUE 3 BOARD ONLY (Must be fitted even if fitting 6 bit header on 8 bit board)|
 ## Capacitors
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
