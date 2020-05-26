@@ -35,8 +35,8 @@ The latest schematics are here:
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | 2x20 way 0.1" female PCB header | [Farnell&nbsp;2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 1 off | P1 | 1 | 
-| ALT: Samtec TSW-105-08-L-D-RA 2x5 way 0.1" male right angle PCB Header| [RS 767-0915](https://uk.rs-online.com/web/p/pcb-headers/7670915)| 1 off | P2 | 1 | ALWAYS FIT ON SIX BIT ISSUE 2 BOARD|
-| ALT: Samtec TSW-106-08-L-D-RA 2x6 way 0.1" male right angle PCB Header| [RS 767-0934](https://uk.rs-online.com/web/p/pcb-headers/7670934)| 1 off | P2 | 1 | FIT ON 6/8 BIT ISSUE 3 BOARD FOR 8 BIT SUPPORT|
+| ALT: Samtec TSW-105-08-L-D-RA 2x5 way 0.1" male right angle PCB Header| [RS 767-0915](https://uk.rs-online.com/web/p/pcb-headers/7670915)| 1 off | P2 | 1 | Fit on 6/8 Bit Issue 3 Board for 6 bit support. Always fit on Six Bit Issue 2 Board. |
+| ALT: Samtec TSW-106-08-L-D-RA 2x6 way 0.1" male right angle PCB Header| [RS 767-0934](https://uk.rs-online.com/web/p/pcb-headers/7670934)| 1 off | P2 | 1 | Fit on 6/8 Bit Issue 3 Board for 8 bit support|
 | 1x2 way 0.1" female PCB header | [Farnell 2827907](https://uk.farnell.com/wurth-elektronik/61302011821/connector-rcpt-20pos-1row-2-54mm/dp/2827907) | 1 off | P4 | 1 | cut as required |
 | Samtec SLW-104-01-T-S 1x4 way female header | [RS 180-0389](https://uk.rs-online.com/web/p/pcb-sockets/1800389) | 1 off | P5 | 10 | 
 
