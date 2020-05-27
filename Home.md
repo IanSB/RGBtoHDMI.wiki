@@ -8,14 +8,14 @@ An addon analog interface is available for the 6 bit version of the converter to
 
 One unusual feature of the converter is optional integer scaling where one original pixel on the computer is scaled to an exact number of lcd pixels without using any interpolation filtering. This results in the low resolution output from real hardware looking as clean and sharp as sources output at the native resolution of the lcd (see the gallery for examples) although you can use filtering if you prefer.
 
-Converter 'hat' fitted to Raspberry Pi zero:
-[[images/IMG_1390.JPG]]
-
 RGBtoHDMI integer scaling output:
 [[images/integer.jpg]]
 
 Typical output from other scalers that have interpolation filtering:
 [[images/interpolated.jpg]]
+
+3 bit converter 'hat' fitted to Raspberry Pi zero:
+[[images/IMG_1390.JPG]]
 
 6 bit RGBtoHDMI fitted into recommended case with optional analog interface:
 [[images/case.jpg]]
