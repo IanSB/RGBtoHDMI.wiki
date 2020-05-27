@@ -7,7 +7,7 @@ Latest schematics are here:
 - [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/kicad_analog_6bit/V3/analog.pdf)
 
 Latest gerbers are here:
-- [github](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_analog_6bit/V3/manufacturing/analog-issue3.zip)
+- [Issue 3 gerber](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_analog_6bit/V3/manufacturing/analog-issue3.zip)
 
 [[images/V3_analog_front.jpg]]
 
