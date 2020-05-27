@@ -17,6 +17,9 @@ RGBtoHDMI integer scaling output:
 Typical output from other scalers that have interpolation filtering:
 [[images/interpolated.jpg]]
 
+6 bit RGBtoHDMI fitted into recommended case with optional analog interface:
+[[images/case.jpg]]
+
 ## Purchasing
 
 RGBtoHDMI is currently a DIY project although a small manufacturing run is being investigated.
