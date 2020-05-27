@@ -6,6 +6,9 @@ Latest schematics are here:
 - [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/kicad_analog_6bit/V3/analog.pdf)
 - [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/kicad_analog_6bit/V3/analog.pdf)
 
+Latest gerbers are here:
+- [github](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_analog_6bit/V3/manufacturing/analog-issue3.zip)
+
 [[images/V3_analog_front.jpg]]
 
 [[images/V3_analog_back.jpg]]
@@ -44,7 +47,7 @@ Note there is an optional extra IC on the underside of the pcb (U7 - also MAX910
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | Samtec SSW-106-02-T-D-RA 2x5 way 0.1" female right angle PCB Header | [Farnell 2779580](https://uk.farnell.com/samtec/ssw-106-02-t-d-ra/connector-rcpt-12pos-2row-2-54mm/dp/2779580) | 1 off | P1 | 1 | 
-| Samtec TLW-104-06-T-S 1x4 way male header |  [Farnell 2856893](https://uk.farnell.com/samtec/tlw-104-06-t-s/connector-header-4pos-1row-2-54mm/dp/2856893) | 2 off | P2, P6, P7  | 10 |P6 & P7 use single pins cut from second header and trimmed flush with the plastic to act as support/spacers (see photo)|
+| Samtec TLW-104-06-T-S 1x4 way male header |  [RS 1982815](https://uk.rs-online.com/web/p/pcb-headers/1982815) | 2 off | P2, P6, P7  | 1 |P6 & P7 use single pins cut from second header and trimmed flush with the plastic to act as support/spacers (see photo)|
 | 6 Way IDC header (vertical)|  [Farnell 2215302](https://uk.farnell.com/amphenol/t821106a1s100ceu/header-vertical-2-54mm-6way/dp/2215302) | 1 off | P4 | 1 |
 
 ## Cable assembly
