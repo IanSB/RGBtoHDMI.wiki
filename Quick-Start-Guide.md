@@ -108,11 +108,14 @@ Use SW2/SW3 to cycle through the possible values:
 * 1920x1200@50Hz
 * 1920x1200@60Hz
 
-Choose a resolution that matches your monitor's native resolution. For example, if you have a Full-HD monitor, pick 1920x1080. The refresh rate (@50Hz or @60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
+Choose a resolution that matches your monitor's native physical resolution. For example, if you have a Full-HD monitor, pick 1920x1080. The refresh rate (@50Hz or @60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
 
 [[images/quick_start/capture3.png]]
 
 A message at the top will indicate a reboot is required, but first we need to configure the Scaling setting and choose the Profile to use.
+
+NOTE: It is important to select the physical resolution of the lcd pixels on your monitor, not the claimed maximum resolution the monitor supports.
+e.g. on ebay you can find many small monitors that claim to display 1920x1080 but if you look at the specifications in detail, they will have a much lower physical resolution like 1024x600 or even 800x480 and it is this lower physical resolution you must select for the best quality results.
 
 ### Configuring the Scaling setting
 
