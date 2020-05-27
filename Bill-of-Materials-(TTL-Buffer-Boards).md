@@ -1,6 +1,6 @@
 ## Introduction
 
-This page lists the parts needed for the TTL buffer boards for use with the 6 or 8 bit RGBtoHDMI (by IanB)
+This page lists the parts needed by the TTL buffer boards for use with the 6 or 8 bit RGBtoHDMI (by IanB)
 
 These boards are not essential as you can connect directly to the 6 or 8 bit header on the main board. However they perform two functions:
 1. They buffer the signals and protect the CPLD from damage
