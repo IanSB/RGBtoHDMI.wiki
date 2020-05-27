@@ -6,6 +6,9 @@ The latest schematics are here:
 - [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/Kicad_6Bit/v3_Standard/rgb-to-hdmi.pdf)
 - [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/Kicad_6Bit/v3_Standard/rgb-to-hdmi.pdf)
 
+The latest gerbers are here:
+- [github](https://github.com/hoglet67/RGBtoHDMI/blob/master/Kicad_6Bit/v3_Standard/manufacturing/rgb-to-hdmi-issue3-standard.zip)
+
 [[images/6bit.jpg]]
 
 ## Resistors
