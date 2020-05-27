@@ -6,6 +6,8 @@ Latest schematics are here:
 - [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/kicad_atom/v2/rgb-to-hdmi.pdf)
 - [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/kicad_atom/v2/rgb-to-hdmi.pdf)
 
+Note the 6 bit board combined with the analog board will also work with the Atom
+
 [[images/atom_video_to_hdmi1.jpg]]
 
 ## Resistors
