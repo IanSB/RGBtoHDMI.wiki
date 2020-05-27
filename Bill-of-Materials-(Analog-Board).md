@@ -9,9 +9,14 @@ Latest schematics are here:
 Latest gerbers are here:
 - [Issue 3 gerber](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_analog_6bit/V3/manufacturing/analog-issue3.zip)
 
+Front:
 [[images/V3_analog_front.jpg]]
 
+Back:
 [[images/V3_analog_back.jpg]]
+
+Fitting:
+[[images/edge.jpg]]
 
 ## Resistors
 
