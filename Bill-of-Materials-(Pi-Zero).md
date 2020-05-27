@@ -12,8 +12,8 @@ You need either a Raspberry Pi Zero or a Raspberry Pi Zero W. There is no benefi
 | Adafruit Serial Cable |[PiHut](https://thepihut.com/products/adafruit-usb-to-ttl-serial-cable) | optional, for diagnostics |
 
 Only the following Pi Models are officially supported:
-- Raspberry Pi Zero v1.3 ( [PiHut](https://thepihut.com/products/raspberry-pi-zero) [Pimorani](https://shop.pimoroni.com/products/raspberry-pi-zero) ) [ without headers ]
-- Raspberry Pi Zero W ( [PiHut](https://thepihut.com/products/raspberry-pi-zero-w) [Pimorani](https://shop.pimoroni.com/products/raspberry-pi-zero-w) ) [ without headers ]
-- Raspberry Pi Zero WH ( [PiHut](https://thepihut.com/products/raspberry-pi-zero-w) [Pimorani](https://shop.pimoroni.com/products/raspberry-pi-zero-wh-with-pre-soldered-header) ) [ with headers ]
+- Raspberry Pi Zero v1.3 ( [PiHut](https://thepihut.com/products/raspberry-pi-zero) [Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-zero) ) [ without headers ]
+- Raspberry Pi Zero W ( [PiHut](https://thepihut.com/products/raspberry-pi-zero-w) [Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-zero-w) ) [ without headers ]
+- Raspberry Pi Zero WH ( [PiHut](https://thepihut.com/products/raspberry-pi-zero-wh-with-pre-soldered-header) [Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-zero-wh-with-pre-soldered-header) ) [ with headers ]
 
 Supplies of these can be located using: http://www.thepilocator.com/
