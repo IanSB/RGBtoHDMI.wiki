@@ -1,6 +1,6 @@
 ## Introduction
 
-This page lists the parts needed for the TTL buffer boards for use with RGBtoHDMI (by IanB)
+This page lists the parts needed for the TTL buffer boards for use with the 6 or 8 bit RGBtoHDMI (by IanB)
 
 These boards are not essential as you can connect directly to the 6 or 8 bit header on the main board. However they perform two functions:
 1. They buffer the signals and protect the CPLD from damage
@@ -19,7 +19,7 @@ The latest gerbers are here:
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| 1K 0805 Resistor | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 4 off | R1-4| 50 | R5 Not fitted|
+| 4K7 0805 Resistor | [RS 905-2924](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/9052924/) | 4 off | R1-4| 50 | R5 Not fitted|
 | 100nf 0805 Multilayer Ceramic Capacitor | [RS 464&#8209;6688](https://uk.rs-online.com/web/p/ceramic-multilayer-capacitors/4646688) | 1 off | C1 | 50 | working voltage ≥ 10V |
 | Schottky diode MBR130LSFT1G  |[Farnell 2463407](https://uk.farnell.com/on-semiconductor/mbr130lsft1g/rectifier-1a-30v-sod-123fl/dp/2463407) | 1 off | D1 | 5 | SOD-123FL package |
 | 74LS08 TTL |[Farnell 1287549](https://uk.farnell.com/texas-instruments/sn74ls08d/ic-gate-quad-2-input-smd/dp/1287549) | 1 off | U1 | 1 | SOIC package |
@@ -68,25 +68,9 @@ The latest gerbers are here:
 | 12 Way IDC header (vertical)|  [Farnell 2843528](https://uk.farnell.com/multicomp/mc-254-12-00-st-dip/connector-header-12pos-2row-2/dp/2843528) | 1 off | P4 | 10 |
 
 
-
-
-| 2x20 way 0.1" female PCB header | [Farnell&nbsp;2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 1 off | P1 | 1 | 
-| ALT: Samtec TSW-105-08-L-D-RA 2x5 way 0.1" male right angle PCB Header| [RS 767-0915](https://uk.rs-online.com/web/p/pcb-headers/7670915)| 1 off | P2 | 1 | Fit on 6/8 Bit Issue 3 Board for 6 bit support. Always fit on Six Bit Issue 2 Board. |
-| ALT: Samtec TSW-106-08-L-D-RA 2x6 way 0.1" male right angle PCB Header| [RS 767-0934](https://uk.rs-online.com/web/p/pcb-headers/7670934)| 1 off | P2 | 1 | Fit on 6/8 Bit Issue 3 Board for 8 bit support|
-| 1x2 way 0.1" female PCB header | [Farnell 2827907](https://uk.farnell.com/wurth-elektronik/61302011821/connector-rcpt-20pos-1row-2-54mm/dp/2827907) | 1 off | P4 | 1 | cut as required |
-| Samtec SLW-104-01-T-S 1x4 way female header | [RS 180-0389](https://uk.rs-online.com/web/p/pcb-sockets/1800389) | 1 off | P5 | 10 | 
-https://uk.farnell.com/multicomp/mc-254-12-00-st-dip/connector-header-12pos-2row-2/dp/2843528
-Notes:
-   * P3 should not be fitted (as the Pi can program the CPLD)
-   * P5 is only needed if any of the extension boards such as the analog board is to be used
-
-
 ## Cable assembly
 
-| Part Description | Supplier | Quantity |  Min Order | Notes |
-| ---------------- | -------- | -------- | ---------  | ----- |
-|ALT: 10 way cable mounting IDC socket with strain relief | [Farnell 2215247](https://uk.farnell.com/amphenol/t812110a101ceu/socket-idc-s-relief-2-54mm-10way/dp/2215247) | 1 off | 1 | Use if 6 bit header fitted|
-|ALT: 12 way cable mounting IDC socket with strain relief | [Farnell 2215248](https://uk.farnell.com/amphenol/t812112a101ceu/socket-idc-s-relief-2-54mm-12way/dp/2215248) | 1 off | 1 | Use if 8 bit header fitted|
-| 10 way IDC cable |  [Farnell 2628362](https://uk.farnell.com/pro-power/r2651dtsy10sc85/ribbon-cable-10-core-28awg-per/dp/2628362)| 1m | 1m | 50cm or less recommended, 1m max | 
-| 6 way DIN plug | [CPC CN00039](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=CN00039&storeId=10180) | 1 off | 1 |
+The cable assembly will vary with each board and will require a matching IDC connector and ribbon cable plus an appropriate connector for the computer.
+A standard 9 way CGA/EGA/MDA cable should plug into the PC buffer board.
+
 
