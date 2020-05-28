@@ -24,16 +24,17 @@ Assemble in the following order
 
 ## Configure the Pi
 
-Basically just download and unzip the "Atom Video to HDMI Testers Release #1" from [here](https://github.com/hoglet67/RGBtoHDMI/releases) onto a blank FAT32 formatted SD Card.
+Basically just download and unzip the latest RGBtoHDMI release [here](https://github.com/hoglet67/RGBtoHDMI/releases/latest) onto a blank FAT32 formatted SD Card.
 
 ## Program the CPLD
+
+Skip this step if your board was supplies by Dave with a CPLD fitted - it has already been programmed.
 
 IMPORTANT: MAKE SURE YOU PROGRAM THE RIGHT FILE (!!!!)
 
 CPLD programming instructions can be found [here](https://github.com/hoglet67/RGBtoHDMI/wiki/CPLD-Programming).
 
 ## Adjust and test
-
 
 Use the following program:
 ```
@@ -64,6 +65,7 @@ Use the following program:
   250]
   260 RETURN
 ```
+To save typing this in, it is included in the Atom Software Archive, Chapter D, as "COLOUR TEST 1".
 
 ## Finalise the Case
 
