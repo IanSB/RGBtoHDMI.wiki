@@ -56,6 +56,8 @@ Note there is an optional extra IC on the underside of the pcb (U7 - also MAX910
 | Samtec TLW-101-06-T-S 1x1 way male header |  [RS 198-2806](https://uk.rs-online.com/web/p/pcb-headers/1982806) | 2 off | P6, P7  | 1 |P6 & P7 should be trimmed flush with the plastic to act as support/spacers (see photo)|
 | 6 Way IDC header (vertical)|  [Farnell 2215302](https://uk.farnell.com/amphenol/t821106a1s100ceu/header-vertical-2-54mm-6way/dp/2215302) | 1 off | P4 | 1 |
 
+Note after trimming their pins as mentioned above, P6 and P7 act as feet and rest on top of the Pi zero's camera connector to stop P2 on the analog board from falling out of it's socket if you push down on the six way header which might result in the bottom of the analog board shorting against components on the Pi zero.
+
 ## Cable assembly
 
 | Part Description | Supplier | Quantity |  Min Order | Notes |
