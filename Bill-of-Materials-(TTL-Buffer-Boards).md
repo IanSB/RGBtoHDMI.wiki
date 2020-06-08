@@ -77,4 +77,4 @@ The latest gerbers are here:
 The cable assembly will vary with each board and will require a matching IDC connector and ribbon cable plus an appropriate connector for the computer.
 A standard 9 way CGA/EGA/MDA cable should plug into the PC buffer board.
 
-
+Note after trimming their pins as mentioned above, P6 and P7 act as feet and rest on top of the Pi zero's camera connector to stop P2 on the buffer board from falling out of it's socket if you push down on the external connector which might result in the bottom of the analog board shorting against components on the Pi zero.
