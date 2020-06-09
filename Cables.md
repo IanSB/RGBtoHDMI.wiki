@@ -50,7 +50,7 @@
 | Pin 5  V | 17B | |
 | Pin 6  +5V| N/C | |
 
-## Apple II / ZX80 / ZX81 / UK101 / Superboard II or any other mono computer
+## Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
 | RGBtoHDMI 6 way IDC | Phono Connector | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | GND | |
