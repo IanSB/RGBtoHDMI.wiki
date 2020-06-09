@@ -13,7 +13,7 @@
 | Pin 7  GREEN | Pin 9  GREEN | Pin 2 | |
 | Pin 8  VSYNC | Pin 10  VSYNC | | |
 | Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
-| Pin 10  +5V | Pin 12  +5V | Pin 6 | |
+| Pin 10  +5V | Pin 12  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
 ## Oric 1 (TTL) or Atmos (TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 5 way DIN | Notes |
@@ -76,7 +76,7 @@ Note: The TTL computers will also work with the analog interface
 | Pin 3  BLUE | Pin 3 | |
 | Pin 4  GREEN | Pin 2 | |
 | Pin 5  RED | Pin 1 | |
-| Pin 6  +5V | Pin 6 | |
+| Pin 6  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
 ## Oric 1 (TTL) or Atmos (TTL)
 | RGBtoHDMI 6 way IDC | 5 way DIN | Notes |
@@ -126,7 +126,7 @@ Note: The TTL computers will also work with the analog interface
 | Pin 3  U | Pin 7 | |
 | Pin 4  Y | Pin 9 | |
 | Pin 5  V | Pin 3 | |
-| Pin 6  +5V| Pin 2 | |
+| Pin 6  +5V| Pin 2 | Leave unconnected if powering Pi externally |
 
 ## Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
 | RGBtoHDMI 6 way IDC | Phono Connector | Notes |
