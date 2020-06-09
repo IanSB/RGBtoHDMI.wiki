@@ -48,7 +48,7 @@
 | Pin 10  +5V | Pin 12  +5V | | |
 
 
-## IBM PC MDA / CGA / EGA (TTL)
+## IBM PC MDA / CGA / EGA (TTL) / Olivetti Prodest PC1 (TTL) / Commodore 128 80 column (TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 9 way D-Type | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
