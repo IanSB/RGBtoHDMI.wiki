@@ -1,5 +1,5 @@
 # 10 way (6 bit) or 12 way (8 bit) IDC header to computer connections
-## BBC micro
+## BBC micro (TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 6 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -15,7 +15,7 @@
 | Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
 | Pin 10  +5V | Pin 12  +5V | Pin 6 | |
 
-## IBM PC MDA / CGA / EGA
+## IBM PC MDA / CGA / EGA (TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 9 way D-Type | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -35,7 +35,7 @@
 
 # Analog interface or 3 bit TTL buffer 6 way IDC to computer connections
 
-## BBC micro or Amstrad CPC
+## BBC micro (TTL) or Amstrad CPC
 | RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 5 | |
@@ -45,7 +45,7 @@
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V| Pin 6 | |
 
-## Oric 1 or Atmos
+## Oric 1 or Atmos (TTL)
 | RGBtoHDMI 6 way IDC | 5 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 5 | |
