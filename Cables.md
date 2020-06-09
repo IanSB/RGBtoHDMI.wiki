@@ -20,16 +20,6 @@
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V| N/C | |
 
-## 48K Spectrum
-| RGBtoHDMI 6 way IDC | Spectrum Edge Connector | Notes |
-| --------- | ------------- | ----- |
-| Pin 1  GND | 14B | |
-| Pin 2  SYNC | 16B | same as Y |
-| Pin 3  U | 18B | |
-| Pin 4  Y | 16B | |
-| Pin 5  V | 17B | |
-| Pin 6  +5V| N/C | |
-
 ## Spectrum +2A or +3
 | RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- |
@@ -38,6 +28,16 @@
 | Pin 3  BLUE | Pin 8 | |
 | Pin 4  GREEN | Pin 6 | |
 | Pin 5  RED | Pin 7 | |
+| Pin 6  +5V| N/C | |
+
+## 48K Spectrum
+| RGBtoHDMI 6 way IDC | Spectrum Edge Connector | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | 14B | |
+| Pin 2  SYNC | 16B | same as Y |
+| Pin 3  U | 18B | |
+| Pin 4  Y | 16B | |
+| Pin 5  V | 17B | |
 | Pin 6  +5V| N/C | |
 
 ## Atom
