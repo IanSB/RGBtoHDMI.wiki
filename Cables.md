@@ -64,7 +64,7 @@
 | Pin 9  BLUE | Pin 11  BLUE | Pin 5 | |
 | Pin 10  +5V | Pin 12  +5V | N/C | |
   
-  
+Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector  
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
