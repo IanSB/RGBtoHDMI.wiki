@@ -137,3 +137,5 @@ Note: The TTL computers will also work with the analog interface
 | Pin 4  Y | VIDEO | |
 | Pin 5  V | GND | |
 | Pin 6  +5V| N/C | |
+
+Note: the ZX80/81 require an external video mod
