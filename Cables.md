@@ -66,7 +66,7 @@
   
   
 
-# Analog interface or 3 bit TTL buffer 6 way IDC to computer connections
+# 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 
 ## BBC micro (TTL) or Amstrad CPC
 | RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
