@@ -67,8 +67,8 @@
   
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
-
-## BBC micro (TTL) or Amstrad CPC
+Note: The TTL computers will also work with the analog interface
+## BBC micro (TTL)
 | RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 5 | |
@@ -76,7 +76,7 @@
 | Pin 3  BLUE | Pin 3 | |
 | Pin 4  GREEN | Pin 2 | |
 | Pin 5  RED | Pin 1 | |
-| Pin 6  +5V| Pin 6 | |
+| Pin 6  +5V | Pin 6 | |
 
 ## Oric 1 (TTL) or Atmos (TTL)
 | RGBtoHDMI 6 way IDC | 5 way DIN | Notes |
@@ -87,6 +87,16 @@
 | Pin 4  GREEN | Pin 2 | |
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V| N/C | |
+
+## Amstrad CPC
+| RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | Pin 5 | |
+| Pin 2  SYNC | Pin 4 | |
+| Pin 3  BLUE | Pin 3 | |
+| Pin 4  GREEN | Pin 2 | |
+| Pin 5  RED | Pin 1 | |
+| Pin 6  +5V | N/C | |
 
 ## Spectrum +2A or +3
 | RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
