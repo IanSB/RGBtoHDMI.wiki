@@ -1,3 +1,38 @@
+# 10 way (6 bit) or 12 way (8 bit) IDC header to computer connections
+## BBC micro
+| RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 6 way DIN | Notes |
+| --------- | ------------- | ----- | ----- |
+|   | Pin 1  X1 | | |
+|   | Pin 2  X2 | | |
+| Pin 1  GND | Pin 3  GND | Pin 5 | |
+| Pin 2  green | Pin 4  green | | |
+| Pin 3  red | Pin 5  red | | |
+| Pin 4  blue | Pin 6  blue | | |
+| Pin 5  RED | Pin 7  RED | Pin 1 | |
+| Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
+| Pin 7  GREEN | Pin 9  GREEN | Pin 2 | |
+| Pin 8  VSYNC | Pin 10  VSYNC | | |
+| Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
+| Pin 10  +5V | Pin 12  +5V | Pin 6 | |
+
+## IBM PC MDA / CGA / EGA
+| RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 9 way D-Type | Notes |
+| --------- | ------------- | ----- | ----- |
+|   | Pin 1  X1 | | |
+|   | Pin 2  X2 | | |
+| Pin 1  GND | Pin 3  GND | Pin 1 | |
+| Pin 2  green | Pin 4  green | Pin 2| |
+| Pin 3  red | Pin 5  red | Pin 3| |
+| Pin 4  blue | Pin 6  blue | Pin 4| |
+| Pin 5  RED | Pin 7  RED | Pin 5 | |
+| Pin 6  HSYNC | Pin 8  HSYNC | Pin 6 | |
+| Pin 7  GREEN | Pin 9  GREEN | Pin 7 | |
+| Pin 8  VSYNC | Pin 10  VSYNC | Pin 8 | |
+| Pin 9  BLUE | Pin 11  BLUE | Pin 9 | |
+| Pin 10  +5V | Pin 12  +5V | N/C | |
+  
+  
+
 # Analog interface 6 way IDC to computer connections
 
 ## BBC micro or Amstrad CPC
