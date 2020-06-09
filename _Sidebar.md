@@ -7,6 +7,7 @@ Construction (current designs)
 * [[Bill of Materials (TTL Buffer Boards)]]
 * [[Bill of Materials (Pi Zero)]]
 * [[CPLD Programming]]
+* [[Cables]]
 
 Construction (older designs)
 * [[Bill of Materials (3-Bit Board)]]

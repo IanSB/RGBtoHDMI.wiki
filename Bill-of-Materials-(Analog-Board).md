@@ -39,7 +39,7 @@ Fitting:
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | MAX9108ESD+ | [Farnell 2515069](https://uk.farnell.com/maxim-integrated-products/max9108esd/comparator-quad-25ns-nsoic/dp/2515069)  | 2 off | U1,2 |  1 | SOIC-14 |
-| TS12A44514DR | [RS 825&#8209;5368](https://uk.rs-online.com/web/p/multiplexer-switch-ics/8255368) | 1 off | U3 | 5 | SOIC-14 |
+| 74LVC4066D | [RS 051-0493](https://uk.rs-online.com/web/p/multiplexer-switch-ics/0510493/) | 1 off | U3 | 10 | SOIC-14 |
 |  MAX5259EEE+ | [Farnell 2514646](https://uk.farnell.com/maxim-integrated-products/max5259eee/dac-8bit-octal-qsop-16/dp/2514646) | 1 off | U4 | 1 | QSOP-16 |
 | MCP1754ST-3302 | [RS 755&#8209;9521](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/7559521) | 1 off | U5 | 5 | SOT23A package |
 | TS5A3159ADBVR |[Farnell 3118293](https://uk.farnell.com/texas-instruments/ts5a3159adbvr/analogue-switch-1-ch-sot-23-6/dp/3118293) | 1 off | U6 | 1 | SOT23A package |
@@ -52,8 +52,11 @@ Note there is an optional extra IC on the underside of the pcb (U7 - also MAX910
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | Samtec SSW-106-02-T-D-RA 2x5 way 0.1" female right angle PCB Header | [Farnell 2779580](https://uk.farnell.com/samtec/ssw-106-02-t-d-ra/connector-rcpt-12pos-2row-2-54mm/dp/2779580) | 1 off | P1 | 1 | 
-| Samtec TLW-104-06-T-S 1x4 way male header |  [RS 1982815](https://uk.rs-online.com/web/p/pcb-headers/1982815) | 2 off | P2, P6, P7  | 1 |P6 & P7 use single pins cut from second header and trimmed flush with the plastic to act as support/spacers (see photo)|
+| Samtec TLW-104-06-T-S 1x4 way male header |  [RS 198-2815](https://uk.rs-online.com/web/p/pcb-headers/1982815) | 1 off | P2 | 1 | Long side of pins goes in PCB |
+| Samtec TLW-101-06-T-S 1x1 way male header |  [RS 198-2806](https://uk.rs-online.com/web/p/pcb-headers/1982806) | 2 off | P6, P7  | 1 |P6 & P7 should be trimmed flush with the plastic to act as support/spacers (see photo)|
 | 6 Way IDC header (vertical)|  [Farnell 2215302](https://uk.farnell.com/amphenol/t821106a1s100ceu/header-vertical-2-54mm-6way/dp/2215302) | 1 off | P4 | 1 |
+
+Note after trimming their pins as mentioned above, P6 and P7 act as feet and rest on top of the Pi zero's camera connector to stop P2 on the analog board from falling out of it's socket if you push down on the six way header which might result in the bottom of the analog board shorting against components on the Pi zero.
 
 ## Cable assembly
 
