@@ -39,3 +39,23 @@
 | Pin 4  Y | Pin 9 | |
 | Pin 5  V | Pin 3 | |
 | Pin 6  +5V| Pin 2 | |
+
+## 48K Spectrum
+| RGBtoHDMI 6 way IDC | Spectrum Edge Connector | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | 14B | |
+| Pin 2  SYNC | 16B | same as Y |
+| Pin 3  U | 18B | |
+| Pin 4  Y | 16B | |
+| Pin 5  V | 17B | |
+| Pin 6  +5V| N/C | |
+
+## Apple II / ZX80 / ZX81 / UK101 / Superboard II or any other mono computer
+| RGBtoHDMI 6 way IDC | Phono Connector | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | GND | |
+| Pin 2  SYNC | VIDEO | same as Y |
+| Pin 3  U | GND | |
+| Pin 4  Y | VIDEO | |
+| Pin 5  V | GND | |
+| Pin 6  +5V| N/C | |
