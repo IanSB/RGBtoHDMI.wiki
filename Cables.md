@@ -45,7 +45,7 @@
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V| Pin 6 | |
 
-## Oric 1 or Atmos (TTL)
+## Oric 1 (TTL) or Atmos (TTL)
 | RGBtoHDMI 6 way IDC | 5 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 5 | |
