@@ -18,7 +18,7 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 | Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
 | Pin 10  +5V | Pin 12  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
-## Oric 1 (RGB TTL) or Atmos (RGB TTL)
+## Oric 1 / Atmos (RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 5 way 180° DIN | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -115,7 +115,7 @@ Note: The TTL computers will also work with the analog interface
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
-## Oric 1 (RGB TTL) or Atmos (RGB TTL)
+## Oric 1 / Atmos (RGB TTL)
 | RGBtoHDMI 6 way IDC | 5 way 180° DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 5 | |
