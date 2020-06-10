@@ -216,9 +216,9 @@ Note One end of R65 must be disconnected to disable the colour subcarrier on the
 | --------- | ------------- | ----- |
 | Pin 1  GND | TCC1000 PIN 1 | |
 | Pin 2  SYNC | TCC1000 PIN 17 | PAL HS |
-| Pin 3  U | TCC1000 PIN 8 | PAL PB |
+| Pin 3  U | 6847 PIN 10  | PB |
 | Pin 4  Y | TCC1000 PIN 6 | PAL Y |
-| Pin 5  V | TCC1000 PIN 10 | PAL PA |
+| Pin 5  V | 6847 PIN 11 | PA |
 | Pin 6  +5V| N/C | |
 
 ## NTSC Tandy color computer 1/2/MC10 (Analog YUV)
