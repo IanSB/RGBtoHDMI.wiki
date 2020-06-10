@@ -68,13 +68,13 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 
 Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 
-## Spectrum +2 (RGBI TTL)
+## Spectrum 128 or +2 (RGBI TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
 |   | Pin 2  X2 | | |
 | Pin 1  GND | Pin 3  GND | Pin 2 | |
-| Pin 2  green | Pin 4  green | Pin 5 | Intensity |
+| Pin 2  green | Pin 4  green | Pin 3 | Intensity |
 | Pin 3  red | Pin 5  red | | |
 | Pin 4  blue | Pin 6  blue | | |
 | Pin 5  RED | Pin 7  RED | Pin 7 | |
