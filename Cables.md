@@ -59,11 +59,11 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 | Pin 2  green | Pin 4  green | | |
 | Pin 3  red | Pin 5  red | | |
 | Pin 4  blue | Pin 6  blue | | |
-| Pin 5  RED | Pin 7  RED | Pin 5 | |
+| Pin 5  RED | Pin 7  RED | Pin 3 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 1 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 4 | |
+| Pin 7  GREEN | Pin 9  GREEN | Pin 5 | |
 | Pin 8  VSYNC | Pin 10  VSYNC | | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 2 | |
+| Pin 9  BLUE | Pin 11  BLUE | Pin 4 | |
 | Pin 10  +5V | Pin 12  +5V | | |
 
 ## Spectrum +2 (RGBI TTL)
@@ -138,9 +138,9 @@ Note: The TTL computers will also work with the analog interface
 | --------- | ------------- | ----- |
 | Pin 1  GND | Shield | Must be connected to both shield halves |
 | Pin 2  SYNC | Pin 1 | |
-| Pin 3  BLUE | Pin 2 | |
-| Pin 4  GREEN | Pin 4 | |
-| Pin 5  RED | Pin 5 | |
+| Pin 3  BLUE | Pin 4 | |
+| Pin 4  GREEN | Pin 5 | |
+| Pin 5  RED | Pin 3 | |
 | Pin 6  +5V| N/C | |
 
 ## Amstrad CPC
