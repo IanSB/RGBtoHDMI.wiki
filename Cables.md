@@ -187,8 +187,6 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 5  V | Pin 3 | |
 | Pin 6  +5V| Pin 2 | Leave unconnected if powering Pi externally |
 
-Note: the ZX80/81 require an external video mod
-
 ## Dragon 32 (Analog YUV)
 | RGBtoHDMI 6 way IDC | 3 way DIN + Internal Connections | Notes |
 | --------- | ------------- | ----- |
@@ -230,3 +228,5 @@ Note One end of R65 must be disconnected to disable the colour subcarrier on the
 | Pin 4  Y | VIDEO | |
 | Pin 5  V | GND | |
 | Pin 6  +5V| N/C | |
+
+Note: the ZX80/81 require an external video mod
