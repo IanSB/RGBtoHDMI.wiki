@@ -211,7 +211,7 @@ Note: the ZX80/81 require an external video mod
 
 Note One end of R65 must be disconnected to disable the colour subcarrier on the video output
 
-## PAL Tandy color computer (Analog YUV)
+## PAL Tandy color computer 1/2/MC10 (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | TCC1000 PIN 1 | |
@@ -221,7 +221,7 @@ Note One end of R65 must be disconnected to disable the colour subcarrier on the
 | Pin 5  V | TCC1000 PIN 10 | PAL PA |
 | Pin 6  +5V| N/C | |
 
-## NTSC Tandy color computer (Analog YUV)
+## NTSC Tandy color computer 1/2/MC10 (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | 6847 PIN 1 | |
