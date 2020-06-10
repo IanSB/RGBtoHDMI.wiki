@@ -54,17 +54,17 @@
 |   | Pin 1  X1 | | |
 |   | Pin 2  X2 | | |
 | Pin 1  GND | Pin 3  GND | Pin 1 | |
-| Pin 2  green | Pin 4  green | Pin 2| |
-| Pin 3  red | Pin 5  red | Pin 3| |
-| Pin 4  blue | Pin 6  blue | Pin 4| |
-| Pin 5  RED | Pin 7  RED | Pin 5 | |
-| Pin 6  HSYNC | Pin 8  HSYNC | Pin 6 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 7 | |
-| Pin 8  VSYNC | Pin 10  VSYNC | Pin 8 | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 9 | |
+| Pin 2  green | Pin 4  green | Pin 6| Intensity in CGA |
+| Pin 3  red | Pin 5  red | Pin 2| |
+| Pin 4  blue | Pin 6  blue | Pin 7| |
+| Pin 5  RED | Pin 7  RED | Pin 3 | |
+| Pin 6  HSYNC | Pin 8  HSYNC | Pin 8 | |
+| Pin 7  GREEN | Pin 9  GREEN | Pin 4 | |
+| Pin 8  VSYNC | Pin 10  VSYNC | Pin 9 | |
+| Pin 9  BLUE | Pin 11  BLUE | Pin 5 | |
 | Pin 10  +5V | Pin 12  +5V | N/C | |
   
-  
+Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector  
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
