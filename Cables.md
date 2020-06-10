@@ -143,7 +143,7 @@ Note: The TTL computers will also work with the analog interface
 | Pin 5  RED | Pin 3 | |
 | Pin 6  +5V| N/C | |
 
-## Amstrad CPC
+## Amstrad CPC (Analog RGB)
 | RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 5 | |
@@ -153,7 +153,7 @@ Note: The TTL computers will also work with the analog interface
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V | N/C | |
 
-## Spectrum +2A or +3
+## Spectrum +2A or +3 (Analog RGB)
 | RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 2 | |
@@ -163,7 +163,7 @@ Note: The TTL computers will also work with the analog interface
 | Pin 5  RED | Pin 7 | |
 | Pin 6  +5V| N/C | |
 
-## 48K Spectrum
+## 48K Spectrum (Analog YUV)
 | RGBtoHDMI 6 way IDC | Spectrum Edge Connector | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | 14B | |
@@ -173,7 +173,7 @@ Note: The TTL computers will also work with the analog interface
 | Pin 5  V | 17B | |
 | Pin 6  +5V| N/C | |
 
-## Atom
+## Atom (Analog YUV)
 | RGBtoHDMI 6 way IDC | 10 way IDC | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 10 | |
