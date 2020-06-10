@@ -198,3 +198,23 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 6  +5V| N/C | |
 
 Note: the ZX80/81 require an external video mod
+
+## Tandy color computer (PAL)
+| RGBtoHDMI 6 way IDC | Internal Connections | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | MC1372 PIN 4 | |
+| Pin 2  SYNC | TCC1000 PIN 17 | PAL HSYNC |
+| Pin 3  U | 6847 PIN 10 | PB |
+| Pin 4  Y | MC1372 PIN 9 | PAL Y |
+| Pin 5  V | 6847 PIN 11 | PA |
+| Pin 6  +5V| N/C | |
+
+## Tandy color computer (NTSC)
+| RGBtoHDMI 6 way IDC | Internal Connections | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | 6847 PIN 1 | |
+| Pin 2  SYNC | 6847 PIN 38 | HS |
+| Pin 3  U | 6847 PIN 10 | PB |
+| Pin 4  Y | 6847 pin 28 | Y |
+| Pin 5  V | 6847 PIN 11 | PA |
+| Pin 6  +5V| N/C | |
