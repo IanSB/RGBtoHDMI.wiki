@@ -202,11 +202,11 @@ Note: the ZX80/81 require an external video mod
 ## Tandy color computer (PAL)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
 | --------- | ------------- | ----- |
-| Pin 1  GND | MC1372 PIN 4 | |
-| Pin 2  SYNC | TCC1000 PIN 17 | PAL HSYNC |
-| Pin 3  U | 6847 PIN 10 | PB |
-| Pin 4  Y | MC1372 PIN 9 | PAL Y |
-| Pin 5  V | 6847 PIN 11 | PA |
+| Pin 1  GND | TCC1000 PIN 1 | |
+| Pin 2  SYNC | TCC1000 PIN 17 | PAL HS |
+| Pin 3  U | TCC1000 PIN 8 | PAL PB |
+| Pin 4  Y | TCC1000 PIN 6 | PAL Y |
+| Pin 5  V | TCC1000 PIN 10 | PAL PA |
 | Pin 6  +5V| N/C | |
 
 ## Tandy color computer (NTSC)
