@@ -187,16 +187,6 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 5  V | Pin 3 | |
 | Pin 6  +5V| Pin 2 | Leave unconnected if powering Pi externally |
 
-## Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
-| RGBtoHDMI 6 way IDC | Phono Connector | Notes |
-| --------- | ------------- | ----- |
-| Pin 1  GND | GND | |
-| Pin 2  SYNC | VIDEO | same as Y |
-| Pin 3  U | GND | |
-| Pin 4  Y | VIDEO | |
-| Pin 5  V | GND | |
-| Pin 6  +5V| N/C | |
-
 Note: the ZX80/81 require an external video mod
 
 ## Dragon 32 (Analog YUV)
@@ -229,4 +219,14 @@ Note One end of R65 must be disconnected to disable the colour subcarrier on the
 | Pin 3  U | 6847 PIN 10 | PB |
 | Pin 4  Y | 6847 PIN 28 | Y |
 | Pin 5  V | 6847 PIN 11 | PA |
+| Pin 6  +5V| N/C | |
+
+## Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
+| RGBtoHDMI 6 way IDC | Phono Connector | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | GND | |
+| Pin 2  SYNC | VIDEO | same as Y |
+| Pin 3  U | GND | |
+| Pin 4  Y | VIDEO | |
+| Pin 5  V | GND | |
 | Pin 6  +5V| N/C | |
