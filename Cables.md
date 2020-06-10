@@ -227,6 +227,6 @@ Note One end of R65 must be disconnected to disable the colour subcarrier on the
 | Pin 1  GND | 6847 PIN 1 | |
 | Pin 2  SYNC | 6847 PIN 38 | HS |
 | Pin 3  U | 6847 PIN 10 | PB |
-| Pin 4  Y | 6847 pin 28 | Y |
+| Pin 4  Y | 6847 PIN 28 | Y |
 | Pin 5  V | 6847 PIN 11 | PA |
 | Pin 6  +5V| N/C | |
