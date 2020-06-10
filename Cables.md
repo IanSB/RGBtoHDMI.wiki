@@ -199,7 +199,19 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 
 Note: the ZX80/81 require an external video mod
 
-## Tandy color computer (PAL)
+## Dragon 32 (Analog YUV)
+| RGBtoHDMI 6 way IDC | 3 way DIN + Internal Connections | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | DIN PIN 2 | |
+| Pin 2  SYNC | DIN PIN 3 | Same as Y |
+| Pin 3  U | 6847 PIN 10 | PB |
+| Pin 4  Y | DIN PIN 3 | Y |
+| Pin 5  V | 6847 PIN 11 | PA |
+| Pin 6  +5V| N/C | |
+
+Note One end of R65 must be disconnected to disable the colour subcarrier on the video output
+
+## PAL Tandy color computer (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | TCC1000 PIN 1 | |
@@ -209,7 +221,7 @@ Note: the ZX80/81 require an external video mod
 | Pin 5  V | TCC1000 PIN 10 | PAL PA |
 | Pin 6  +5V| N/C | |
 
-## Tandy color computer (NTSC)
+## NTSC Tandy color computer (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | 6847 PIN 1 | |
