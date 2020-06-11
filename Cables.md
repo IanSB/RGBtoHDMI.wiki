@@ -34,7 +34,7 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 | Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
 | Pin 10  +5V | Pin 12  +5V | | |
 
-## QL (RGB TTL)
+## Sinclair QL (RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -125,7 +125,7 @@ Note: The TTL computers will also work with the analog interface
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V| N/C | |
 
-## QL (RGB TTL)
+## Sinclair QL (RGB TTL)
 | RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 2 | |
