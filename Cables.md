@@ -2,7 +2,7 @@
 
 Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Lynx can also be connected via the 6 way IDC on the analog board or 3 bit TTL buffer board. (See below)
 
-## BBC micro (RGB TTL)
+## BBC micro / Master 128 / Electron (RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 6 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -105,7 +105,7 @@ Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
-## BBC micro (RGB TTL)
+## BBC micro / Master 128 / Electron (RGB TTL)
 | RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 5 | |
