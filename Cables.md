@@ -146,16 +146,6 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 5  RED | Pin 7 | |
 | Pin 6  +5V| N/C | |
 
-## Amstrad CPC (Analog RGB)
-| RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
-| --------- | ------------- | ----- |
-| Pin 1  GND | Pin 5 | |
-| Pin 2  SYNC | Pin 4 | |
-| Pin 3  BLUE | Pin 3 | |
-| Pin 4  GREEN | Pin 2 | |
-| Pin 5  RED | Pin 1 | |
-| Pin 6  +5V | N/C | |
-
 ## Spectrum +2A or +3 (Analog RGB)
 | RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- |
@@ -165,6 +155,16 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 4  GREEN | Pin 6 | |
 | Pin 5  RED | Pin 7 | |
 | Pin 6  +5V| N/C | |
+
+## Amstrad CPC (Analog RGB)
+| RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | Pin 5 | |
+| Pin 2  SYNC | Pin 4 | |
+| Pin 3  BLUE | Pin 3 | |
+| Pin 4  GREEN | Pin 2 | |
+| Pin 5  RED | Pin 1 | |
+| Pin 6  +5V | N/C | |
 
 ## 48K Spectrum (Analog YUV)
 | RGBtoHDMI 6 way IDC | Spectrum Edge Connector | Notes |
