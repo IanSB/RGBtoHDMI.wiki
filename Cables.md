@@ -1,8 +1,8 @@
-# 10 way (6 bit) or 12 way (8 bit) IDC header to computer connections
+# 10 way (6 bit) or 12 way (8 bit) IDC header to TTL computer connections
 
 Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Lynx can also be connected via the 6 way IDC on the analog board or 3 bit TTL buffer board. (See below)
 
-## BBC micro (RGB TTL)
+## BBC micro / Master 128 / Electron (3 bit RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 6 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -18,7 +18,7 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 | Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
 | Pin 10  +5V | Pin 12  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
-## Oric 1 / Atmos (RGB TTL)
+## Oric 1 / Atmos (3 bit RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 5 way 180° DIN | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -34,23 +34,7 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 | Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
 | Pin 10  +5V | Pin 12  +5V | | |
 
-## QL (RGB TTL)
-| RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
-| --------- | ------------- | ----- | ----- |
-|   | Pin 1  X1 | | |
-|   | Pin 2  X2 | | |
-| Pin 1  GND | Pin 3  GND | Pin 2 | |
-| Pin 2  green | Pin 4  green | | |
-| Pin 3  red | Pin 5  red | | |
-| Pin 4  blue | Pin 6  blue | | |
-| Pin 5  RED | Pin 7  RED | Pin 7 | |
-| Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 6 | |
-| Pin 8  VSYNC | Pin 10  VSYNC | | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 8 | |
-| Pin 10  +5V | Pin 12  +5V | | |
-
-## Camputers Lynx (RGB TTL)
+## Camputers Lynx (3 bit RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 5 way 240° DIN | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -68,7 +52,23 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 
 Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 
-## Spectrum 128 or +2 (RGBI TTL)
+## Sinclair QL (3 bit RGB TTL)
+| RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
+| --------- | ------------- | ----- | ----- |
+|   | Pin 1  X1 | | |
+|   | Pin 2  X2 | | |
+| Pin 1  GND | Pin 3  GND | Pin 2 | |
+| Pin 2  green | Pin 4  green | | |
+| Pin 3  red | Pin 5  red | | |
+| Pin 4  blue | Pin 6  blue | | |
+| Pin 5  RED | Pin 7  RED | Pin 7 | |
+| Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
+| Pin 7  GREEN | Pin 9  GREEN | Pin 6 | |
+| Pin 8  VSYNC | Pin 10  VSYNC | | |
+| Pin 9  BLUE | Pin 11  BLUE | Pin 8 | |
+| Pin 10  +5V | Pin 12  +5V | | |
+
+## Spectrum 128 or +2 (4 bit RGBI TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -85,7 +85,7 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 10  +5V | Pin 12  +5V | | |
 
 
-## IBM PC MDA + CGA + EGA (TTL) / Olivetti Prodest PC1 (RGBI TTL) / Commodore 128 80 column (RGBI TTL)
+## IBM PC MDA + CGA + EGA (2, 4 or 6 bit TTL) / Olivetti Prodest PC1 (4 bit RGBI TTL) / Commodore 128 80 column (4 bit RGBI TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 9 way D-Type | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -105,7 +105,7 @@ Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
-## BBC micro (RGB TTL)
+## BBC micro / Master 128 / Electron (3 bit RGB TTL)
 | RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 5 | |
@@ -115,7 +115,7 @@ Note: The TTL computers will also work with the analog interface
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
-## Oric 1 / Atmos (RGB TTL)
+## Oric 1 / Atmos (3 bit RGB TTL)
 | RGBtoHDMI 6 way IDC | 5 way 180° DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 5 | |
@@ -125,17 +125,7 @@ Note: The TTL computers will also work with the analog interface
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V| N/C | |
 
-## QL (RGB TTL)
-| RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
-| --------- | ------------- | ----- |
-| Pin 1  GND | Pin 2 | |
-| Pin 2  SYNC | Pin 4 | |
-| Pin 3  BLUE | Pin 8 | |
-| Pin 4  GREEN | Pin 6 | |
-| Pin 5  RED | Pin 7 | |
-| Pin 6  +5V| N/C | |
-
-## Camputers Lynx (RGB TTL)
+## Camputers Lynx (3 bit RGB TTL)
 | RGBtoHDMI 6 way IDC | 5 way 240° DIN  | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Shield | Must be connected to both shield halves |
@@ -146,16 +136,15 @@ Note: The TTL computers will also work with the analog interface
 | Pin 6  +5V| N/C | |
 
 Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
-
-## Amstrad CPC (Analog RGB)
-| RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
+## Sinclair QL (3 bit RGB TTL)
+| RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- |
-| Pin 1  GND | Pin 5 | |
+| Pin 1  GND | Pin 2 | |
 | Pin 2  SYNC | Pin 4 | |
-| Pin 3  BLUE | Pin 3 | |
-| Pin 4  GREEN | Pin 2 | |
-| Pin 5  RED | Pin 1 | |
-| Pin 6  +5V | N/C | |
+| Pin 3  BLUE | Pin 8 | |
+| Pin 4  GREEN | Pin 6 | |
+| Pin 5  RED | Pin 7 | |
+| Pin 6  +5V| N/C | |
 
 ## Spectrum +2A or +3 (Analog RGB)
 | RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
@@ -167,6 +156,16 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 5  RED | Pin 7 | |
 | Pin 6  +5V| N/C | |
 
+## Amstrad CPC (Analog RGB)
+| RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | Pin 5 | |
+| Pin 2  SYNC | Pin 4 | |
+| Pin 3  BLUE | Pin 3 | |
+| Pin 4  GREEN | Pin 2 | |
+| Pin 5  RED | Pin 1 | |
+| Pin 6  +5V | N/C | |
+
 ## 48K Spectrum (Analog YUV)
 | RGBtoHDMI 6 way IDC | Spectrum Edge Connector | Notes |
 | --------- | ------------- | ----- |
@@ -177,14 +176,16 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 5  V | 17B | |
 | Pin 6  +5V| N/C | |
 
+Note Some Issue 1 or 2 Boards may require links fitted to bring YUV to the edge connector
+
 ## Atom (Analog YUV)
 | RGBtoHDMI 6 way IDC | 10 way IDC | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 10 | |
-| Pin 2  SYNC | Pin 8 | Hsync |
-| Pin 3  U | Pin 7 | |
-| Pin 4  Y | Pin 9 | |
-| Pin 5  V | Pin 3 | |
+| Pin 2  SYNC | Pin 8 | HS |
+| Pin 3  U | Pin 7 | PB |
+| Pin 4  Y | Pin 9 | Video |
+| Pin 5  V | Pin 3 | PA |
 | Pin 6  +5V| Pin 2 | Leave unconnected if powering Pi externally |
 
 ## Dragon 32 (Analog YUV)
