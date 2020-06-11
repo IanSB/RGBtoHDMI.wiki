@@ -180,10 +180,10 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | RGBtoHDMI 6 way IDC | 10 way IDC | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 10 | |
-| Pin 2  SYNC | Pin 8 | Hsync |
-| Pin 3  U | Pin 7 | |
-| Pin 4  Y | Pin 9 | |
-| Pin 5  V | Pin 3 | |
+| Pin 2  SYNC | Pin 8 | HS |
+| Pin 3  U | Pin 7 | PB |
+| Pin 4  Y | Pin 9 | Video |
+| Pin 5  V | Pin 3 | PA |
 | Pin 6  +5V| Pin 2 | Leave unconnected if powering Pi externally |
 
 ## Dragon 32 (Analog YUV)
