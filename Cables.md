@@ -1,4 +1,4 @@
-# 10 way (6 bit) or 12 way (8 bit) IDC header to computer connections
+# 10 way (6 bit) or 12 way (8 bit) IDC header to TTL computer connections
 
 Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Lynx can also be connected via the 6 way IDC on the analog board or 3 bit TTL buffer board. (See below)
 
