@@ -176,6 +176,8 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 5  V | 17B | |
 | Pin 6  +5V| N/C | |
 
+Note Some Issue 1 or 2 Boards may require links fitted to bring YUV to the edge connector
+
 ## Atom (Analog YUV)
 | RGBtoHDMI 6 way IDC | 10 way IDC | Notes |
 | --------- | ------------- | ----- |
