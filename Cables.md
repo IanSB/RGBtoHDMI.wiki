@@ -210,7 +210,8 @@ You can now make up the following lead:
 | Pin 6  +5V| Pin 8 | Leave unconnected if powering Pi externally |
 
 Pick up the sound from DIN pin 1 to feed to an external amplifier.  
-You might also have to adjust RV2 to set the DC level of the video output so that sync tips are at 0V. (It won't lock if they are below 0V)
+You might also have to adjust RV2 to set the DC level of the video output so that sync tips are at 0V.  
+(It won't lock if they are below 0V)
 
 ## PAL Tandy color computer 1/2/MC10 (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
