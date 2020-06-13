@@ -190,8 +190,8 @@ Note Some Issue 1 or 2 Boards may require links fitted to bring YUV to the edge 
 
 ## Dragon 32 (Analog YUV)
 Modifications to create a Dragon external YUV video connector:  
-Remove the existing 3 pin 5 way sound and video DIN connector on the power supply board.  
-Take a 270° 8 way pcb mounted DIN socket and cut off all the solder pins except the 3 equivalent to the ones on the 3 way DIN connector.  
+Remove the existing 3 pin (5 way) sound and video DIN socket from the power supply board.  
+Take a 270° 8 way pcb mounting DIN socket and cut off all the solder pins except the 3 equivalent to the ones on the 3 pin DIN connector.  
 Solder this in place of the 3 pin connector on the power supply board.  
 Connect the following signals to the top of the DIN connector:  
 6847 Pin 10 (PB) to DIN pin 6  
