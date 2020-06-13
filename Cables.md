@@ -209,7 +209,7 @@ You can now make up the following lead:
 | Pin 5  V | Pin 7 | 6847 PIN 11 (PA) |
 | Pin 6  +5V| Pin 8 | Leave unconnected if powering Pi externally |
 
-You will also need to pick up the sound from DIN pin 1 and feed to an external amplifier.
+You will also need to pick up the sound from DIN pin 1 to feed to an external amplifier.
 
 
 ## PAL Tandy color computer 1/2/MC10 (Analog YUV)
