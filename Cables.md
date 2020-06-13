@@ -221,7 +221,7 @@ You might also have to adjust RV2 to set the DC level of the video output so tha
 | Pin 3  U | 6847 PIN 10  | PB |
 | Pin 4  Y | TCC1000 PIN 6 | PAL Y |
 | Pin 5  V | 6847 PIN 11 | PA |
-| Pin 6  +5V| N/C | |
+| Pin 6  +5V| 6847 Pin 17 | Leave unconnected if powering Pi externally |
 
 ## NTSC Tandy color computer 1/2/MC10 (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
@@ -231,7 +231,7 @@ You might also have to adjust RV2 to set the DC level of the video output so tha
 | Pin 3  U | 6847 PIN 10 | PB |
 | Pin 4  Y | 6847 PIN 28 | Y |
 | Pin 5  V | 6847 PIN 11 | PA |
-| Pin 6  +5V| N/C | |
+| Pin 6  +5V| 6847 Pin 17 | Leave unconnected if powering Pi externally |
 
 ## Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
 | RGBtoHDMI 6 way IDC | Phono Connector | Notes |
