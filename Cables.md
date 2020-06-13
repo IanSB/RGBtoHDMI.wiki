@@ -189,16 +189,28 @@ Note Some Issue 1 or 2 Boards may require links fitted to bring YUV to the edge 
 | Pin 6  +5V| Pin 2 | Leave unconnected if powering Pi externally |
 
 ## Dragon 32 (Analog YUV)
-| RGBtoHDMI 6 way IDC | 3 way DIN + Internal Connections | Notes |
-| --------- | ------------- | ----- |
-| Pin 1  GND | DIN PIN 2 | |
-| Pin 2  SYNC | DIN PIN 3 | Same as Y |
-| Pin 3  U | 6847 PIN 10 | PB |
-| Pin 4  Y | DIN PIN 3 | Y |
-| Pin 5  V | 6847 PIN 11 | PA |
-| Pin 6  +5V| N/C | |
+Modifications to create a Dragon external YUV video connector:  
+Remove the existing 3 pin 5 way sound and video DIN connector on the power supply board.  
+Take a 270° 8 way pcb mounted DIN socket and cut off all the solder pins except the 3 equivalent to the ones on the 3 way DIN connector.  
+Solder this in place of the 3 way connector on the power supply board.  
+Connect the following signals to the top of the DIN connector:  
+6847 Pin 10 (PB) to DIN pin 6  
+6847 Pin 11 (PA) to DIN pin 7  
+6847 Pin 17 (+5v) to DIN pin 8  
+Disconnect one end of R65 to disable the colour subcarrier and give mono video on the video output.
 
-Note One end of R65 must be disconnected to disable the colour subcarrier on the video output
+You can now make up the following lead:
+| RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | Pin 2 | |
+| Pin 2  SYNC | Pin 3 | Same as Y |
+| Pin 3  U | Pin 6 | 6847 PIN 10 (PB) |
+| Pin 4  Y | Pin 3 | Y |
+| Pin 5  V | Pin 7 | 6847 PIN 11 (PA) |
+| Pin 6  +5V| Pin 8 | Leave unconnected if powering Pi externally |
+
+You will also need to pick up the sound from DIN pin 1 and feed to an external amplifier.
+
 
 ## PAL Tandy color computer 1/2/MC10 (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
