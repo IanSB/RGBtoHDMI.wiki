@@ -85,7 +85,7 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 10  +5V | Pin 12  +5V | | |
 
 
-## IBM PC MDA + CGA + EGA (2, 4 or 6 bit TTL) / Olivetti Prodest PC1 (4 bit RGBI TTL) / Commodore 128 80 column (4 bit RGBI TTL)
+## IBM PC MDA, CGA, EGA (2, 4 or 6 bit TTL) / Olivetti Prodest PC1 (4 bit RGBI TTL) / Commodore 128 80 column (4 bit RGBI TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 9 way D-Type | Notes |
 | --------- | ------------- | ----- | ----- |
 |   | Pin 1  X1 | | |
@@ -189,16 +189,29 @@ Note Some Issue 1 or 2 Boards may require links fitted to bring YUV to the edge 
 | Pin 6  +5V| Pin 2 | Leave unconnected if powering Pi externally |
 
 ## Dragon 32 (Analog YUV)
-| RGBtoHDMI 6 way IDC | 3 way DIN + Internal Connections | Notes |
-| --------- | ------------- | ----- |
-| Pin 1  GND | DIN PIN 2 | |
-| Pin 2  SYNC | DIN PIN 3 | Same as Y |
-| Pin 3  U | 6847 PIN 10 | PB |
-| Pin 4  Y | DIN PIN 3 | Y |
-| Pin 5  V | 6847 PIN 11 | PA |
-| Pin 6  +5V| N/C | |
+Modifications to create a Dragon external YUV video connector:  
+Remove the existing 3 pin (5 way) sound and video DIN socket from the power supply board.  
+Take a 270° 8 way pcb mounting DIN socket and cut off all the solder pins except the 3 equivalent to the ones on the 3 pin DIN connector.  
+Solder this in place of the 3 pin connector on the power supply board.  
+Connect the following signals to the top of the DIN connector:  
+6847 Pin 10 (PB) to DIN pin 6  
+6847 Pin 11 (PA) to DIN pin 7  
+6847 Pin 17 (+5v) to DIN pin 8  
+Disconnect one end of R65 to disable the colour subcarrier and give mono video on the video output.
 
-Note One end of R65 must be disconnected to disable the colour subcarrier on the video output
+You can now make up the following lead:
+| RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | Pin 2 | |
+| Pin 2  SYNC | Pin 3 | Same as Y |
+| Pin 3  U | Pin 6 | 6847 PIN 10 (PB) |
+| Pin 4  Y | Pin 3 | Y |
+| Pin 5  V | Pin 7 | 6847 PIN 11 (PA) |
+| Pin 6  +5V| Pin 8 | Leave unconnected if powering Pi externally |
+
+Pick up the sound from DIN pin 1 to feed to an external amplifier.  
+You might also have to adjust RV2 to set the DC level of the video output so that sync tips are at 0V.  
+(It won't lock if they are below 0V)
 
 ## PAL Tandy color computer 1/2/MC10 (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
@@ -208,7 +221,9 @@ Note One end of R65 must be disconnected to disable the colour subcarrier on the
 | Pin 3  U | 6847 PIN 10  | PB |
 | Pin 4  Y | TCC1000 PIN 6 | PAL Y |
 | Pin 5  V | 6847 PIN 11 | PA |
-| Pin 6  +5V| N/C | |
+| Pin 6  +5V| 6847 PIN 17 | Leave unconnected if powering Pi externally |
+
+You will also have to pick up the sound internally to connect to an external amplifier
 
 ## NTSC Tandy color computer 1/2/MC10 (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
@@ -218,7 +233,9 @@ Note One end of R65 must be disconnected to disable the colour subcarrier on the
 | Pin 3  U | 6847 PIN 10 | PB |
 | Pin 4  Y | 6847 PIN 28 | Y |
 | Pin 5  V | 6847 PIN 11 | PA |
-| Pin 6  +5V| N/C | |
+| Pin 6  +5V| 6847 PIN 17 | Leave unconnected if powering Pi externally |
+
+You will also have to pick up the sound internally to connect to an external amplifier
 
 ## Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
 | RGBtoHDMI 6 way IDC | Phono Connector | Notes |

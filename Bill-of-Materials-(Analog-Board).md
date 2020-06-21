@@ -1,6 +1,7 @@
 ## Introduction
 ### THIS BOM REFERS TO THE ISSUE 3 ANALOG BOARD.
-This page lists the parts needed for the optional Analog frontend for the 6-bit Board
+This page lists the parts needed for the optional Analog frontend for the 6/8-bit Board.  
+This board is plugged into the 6 or 8 bit board and adds support for a limited range of computers with analog RGB or YUV output. It provides an external 6 way IDC connector so that cables for different computers can be easily swapped and it will also work with any 3 bit TTL computer like the BBC so you don't have to remove the board to use those computers as well.
 
 Latest schematics are here:
 - [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/kicad_analog_6bit/V3/analog.pdf)

@@ -52,8 +52,8 @@ Notes:
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | SPST Momentary Action Tactile Switch | [RS 758&#8209;1941](https://uk.rs-online.com/web/p/products/7581941/) Alt:&nbsp;[RS 758-1950](https://uk.rs-online.com/web/p/tactile-switches/7581950/) Longer:&nbsp;[RS 758-1957](https://uk.rs-online.com/web/p/tactile-switches/7581957/)| 4 off | SW1-SW4 | 20 |Cut pins flush with PCB before soldering|
-| Black Plastic Protective Case for Raspberry Pi Zero | [Ebay](https://www.ebay.co.uk/itm/1Pcs-Black-Plastic-Protective-Case-for-Raspberry-Pi-Zero-RC/402258642310) (If this link is sold out, search for the description to the left as there are multiple sellers)| 1 off |  | 1 | Also available from China at a cheaper price e.g. [Ebay](https://www.ebay.co.uk/itm/Protective-Case-for-Raspberry-Pi-Zero-Black-Does-not-include-zero-Raspberry-Pi/292526953499)
-| 11mm M2.5 threaded spacers | [CPC PC01982](https://cpc.farnell.com/ettinger/05-12-113/hex-spacer-standoff-m2-5-11mm/dp/PC01982) or [Farnell 2494583](https://uk.farnell.com/ettinger/05-12-113/standoff-hex-m-f-brass-11mm-m2/dp/2494583)   | 2 off |  | 1 or 10 | File about 0.5mm off the ends |
+| Black Plastic Protective Case for Raspberry Pi Zero | [Ebay](https://www.ebay.co.uk/itm/1Pcs-Black-Plastic-Protective-Case-for-Raspberry-Pi-Zero-JE-IJ/153961837151) (If this link is sold out, search for the description to the left as there are multiple sellers)| 1 off |  | 1 | Also available from China at a cheaper price e.g. [Ebay](https://www.ebay.co.uk/itm/Protective-Case-for-Raspberry-Pi-Zero-Black-Does-not-include-zero-Raspberry-Pi/292526953499)
+| 11mm M2.5 threaded spacers | [CPC PC01982](https://cpc.farnell.com/ettinger/05-12-113/hex-spacer-standoff-m2-5-11mm/dp/PC01982) or [Farnell 2494583](https://uk.farnell.com/ettinger/05-12-113/standoff-hex-m-f-brass-11mm-m2/dp/2494583)   | 2 off |  | 1 or 10 | File about 0.5mm off the thread end as it is slightly too long |
 
 [Drilling Template for above case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)
 
