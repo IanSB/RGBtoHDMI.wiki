@@ -23,7 +23,7 @@ Fitting:
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| 470R 0805 Resistor | [RS 6791428](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/6791428) | 1 off | R1 | 50 |
+| 470R 0805 Resistor | [RS 679-1428](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/6791428) | 1 off | R1 | 50 |
 | 75R 0805 Resistor | [RS 679&#8209;1673](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/6791673) | 3 off | R9-11 | 50 |
 | 1K 0805 Resistors | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 3 off | R2-4 | 50 |
 | 10K 0805 Resistors | [RS 740&#8209;9072](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409072) | 1 off | R5 | 50 |
