@@ -30,7 +30,7 @@ The latest gerbers are here:
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| XC9572XL-10VQG44C | [Farnell&nbsp;2831287](https://uk.farnell.com/xilinx/xc9572xl-10vqg44c/cpld-flash-10ns-100mhz-vqfp-44/dp/2831287) Alt:&nbsp;[Farnell&nbsp;2984660](https://uk.farnell.com/xilinx/xc9572xl-7vqg44c/cpld-34-i-o-0-to-70deg-c/dp/2984660)| 1 off | U1 | 1 | Currently [Digikey](https://www.digikey.co.uk/product-detail/en/xilinx-inc/XC9572XL-10VQG44C/122-1448-ND/966629) or [Mouser](https://www.mouser.co.uk/ProductDetail/217-C9572XL-10VQG44C) are a quarter of the Farnell price|
+| XC9572XL-10VQG44C | [Farnell&nbsp;2831287](https://uk.farnell.com/xilinx/xc9572xl-10vqg44c/cpld-flash-10ns-100mhz-vqfp-44/dp/2831287) Alt:&nbsp;[Farnell&nbsp;2984660](https://uk.farnell.com/xilinx/xc9572xl-7vqg44c/cpld-34-i-o-0-to-70deg-c/dp/2984660)| 1 off | U1 | 1 | [Digikey](https://www.digikey.co.uk/product-detail/en/xilinx-inc/XC9572XL-10VQG44C/122-1448-ND/966629) or [Mouser](https://www.mouser.co.uk/ProductDetail/217-C9572XL-10VQG44C) also stock them |
 | 3mm Green LED | [Farnell 1142509](https://uk.farnell.com/kingbright/l-934lgd/led-3mm-green-2mcd-568nm/dp/1142509) | 2 off | D1-2 | 5 |
 
 ## Sockets / Connectors
