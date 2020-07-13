@@ -8,9 +8,9 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 |   | Pin 1  X1 | | |
 |   | Pin 2  X2 | | |
 | Pin 1  GND | Pin 3  GND | Pin 5 | |
-| Pin 2  green | Pin 4  green | | |
-| Pin 3  red | Pin 5  red | | |
-| Pin 4  blue | Pin 6  blue | | |
+| Pin 2  Bgreen | Pin 4  Bgreen | | |
+| Pin 3  Bred | Pin 5  Bred | | |
+| Pin 4  Bblue | Pin 6  Bblue | | |
 | Pin 5  RED | Pin 7  RED | Pin 1 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
 | Pin 7  GREEN | Pin 9  GREEN | Pin 2 | |
@@ -24,9 +24,9 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 |   | Pin 1  X1 | | |
 |   | Pin 2  X2 | | |
 | Pin 1  GND | Pin 3  GND | Pin 5 | |
-| Pin 2  green | Pin 4  green | | |
-| Pin 3  red | Pin 5  red | | |
-| Pin 4  blue | Pin 6  blue | | |
+| Pin 2  Bgreen | Pin 4  Bgreen | | |
+| Pin 3  Bred | Pin 5  Bred | | |
+| Pin 4  Bblue | Pin 6  Bblue | | |
 | Pin 5  RED | Pin 7  RED | Pin 1 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
 | Pin 7  GREEN | Pin 9  GREEN | Pin 2 | |
@@ -40,9 +40,9 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 |   | Pin 1  X1 | | |
 |   | Pin 2  X2 | | |
 | Pin 1  GND | Pin 3  GND | Shield | Must be connected to both shield halves |
-| Pin 2  green | Pin 4  green | | |
-| Pin 3  red | Pin 5  red | | |
-| Pin 4  blue | Pin 6  blue | | |
+| Pin 2  Bgreen | Pin 4  Bgreen | | |
+| Pin 3  Bred | Pin 5  Bred | | |
+| Pin 4  Bblue | Pin 6  Bblue | | |
 | Pin 5  RED | Pin 7  RED | Pin 5 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 1 | |
 | Pin 7  GREEN | Pin 9  GREEN | Pin 4 | |
@@ -58,9 +58,9 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 |   | Pin 1  X1 | | |
 |   | Pin 2  X2 | | |
 | Pin 1  GND | Pin 3  GND | Pin 2 | |
-| Pin 2  green | Pin 4  green | | |
-| Pin 3  red | Pin 5  red | | |
-| Pin 4  blue | Pin 6  blue | | |
+| Pin 2  Bgreen | Pin 4  Bgreen | | |
+| Pin 3  Bred | Pin 5  Bred | | |
+| Pin 4  Bblue | Pin 6  Bblue | | |
 | Pin 5  RED | Pin 7  RED | Pin 7 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
 | Pin 7  GREEN | Pin 9  GREEN | Pin 6 | |
@@ -74,9 +74,9 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 |   | Pin 1  X1 | | |
 |   | Pin 2  X2 | | |
 | Pin 1  GND | Pin 3  GND | Pin 2 | |
-| Pin 2  green | Pin 4  green | Pin 3 | Intensity |
-| Pin 3  red | Pin 5  red | | |
-| Pin 4  blue | Pin 6  blue | | |
+| Pin 2  Bgreen | Pin 4  Bgreen | Pin 3 | Intensity |
+| Pin 3  Bred | Pin 5  Bred | | |
+| Pin 4  Bblue | Pin 6  Bblue | | |
 | Pin 5  RED | Pin 7  RED | Pin 7 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
 | Pin 7  GREEN | Pin 9  GREEN | Pin 6 | |
@@ -91,9 +91,9 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 |   | Pin 1  X1 | | |
 |   | Pin 2  X2 | | |
 | Pin 1  GND | Pin 3  GND | Pin 1 | |
-| Pin 2  green | Pin 4  green | Pin 6| Intensity in CGA |
-| Pin 3  red | Pin 5  red | Pin 2| |
-| Pin 4  blue | Pin 6  blue | Pin 7| |
+| Pin 2  Bgreen | Pin 4  Bgreen | Pin 6| Intensity in CGA |
+| Pin 3  Bred | Pin 5  Bred | Pin 2| |
+| Pin 4  Bblue | Pin 6  Bblue | Pin 7| |
 | Pin 5  RED | Pin 7  RED | Pin 3 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 8 | |
 | Pin 7  GREEN | Pin 9  GREEN | Pin 4 | |
