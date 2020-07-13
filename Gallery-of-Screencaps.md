@@ -58,20 +58,53 @@ Amstrad CPC:
 [Demo2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amstrad3.png)
 [[images/gallery/amstrad3.png]]
 
+Spectrum +3: (Also Spectrum 128, +2 and +2A)
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrumplus3.png)
+[[images/gallery/spectrumplus3.png]]
+
 Dragon 32:
 
 [Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/dragon32.png)
 [[images/gallery/dragon32.png]]
 
-Spectrum +3:
-
-[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrumplus3.png)
-[[images/gallery/spectrumplus3.png]]
-
 Tandy Color Computer:
 
 [Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/tandycoco.png)
 [[images/gallery/tandycoco.png]]
+
+Commodore 64: (Requires c0pperdragon YUV board + palette reprogram. https://github.com/c0pperdragon/C64-Video-Enhancement
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/c64boot.png)
+[[images/gallery/c64boot.png]]
+
+[Colours:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/c64palette.png)
+[[images/gallery/c64palette.png]]
+
+[Game:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/c64way1.png)
+[[images/gallery/c64way1.png]]
+
+[Game2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/c64way2.png)
+[[images/gallery/c64way2.png]]
+
+Apple II:
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiiboot.png)
+[[images/gallery/appleiiboot.png]]
+
+[NTSC Artifact Colours:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigraphics.png)
+[[images/gallery/appleiigraphics.png]]
+
+[Game:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame.png)
+[[images/gallery/appleiigame.png]]
+
+TI 99/4a: (Requires 4 level analog board with U7 fitted)
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/ti99-4a.png)
+[[images/gallery/ti99-4a.png]]
+
+[Game:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/ti99-4a-3.png)
+[[images/gallery/ti99-4a-3.png]]
 
 Spectrum 48K:
 
@@ -82,6 +115,16 @@ ZX81:
 
 [Test screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/zx81.png)
 [[images/gallery/zx81.png]]
+
+Tandy TRS80 Model 1 Level II:
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/trs80boot.png)
+[[images/gallery/trs80boot.png]]
+
+Acorn System 5 80 Column:
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/System_5.png)
+[[images/gallery/System_5.png]]
 
 UK101:
 
