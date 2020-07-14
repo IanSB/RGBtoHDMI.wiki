@@ -60,8 +60,18 @@ Amstrad CPC:
 
 Spectrum +3: (Also Spectrum 128, +2 and +2A)
 
-[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrumplus3.png)
+[Boot screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrumplus3.png)
 [[images/gallery/spectrumplus3.png]]
+
+[Test screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrumplus3test.png)
+[[images/gallery/spectrumplus3test.png]]
+
+Spectrum 48K: (Note no bright colours except white unlike other Spectrums above)
+
+[Boot screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrum48K.png)
+[[images/gallery/spectrum48K.png]]
+[Test screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrum48Ktest.png)
+[[images/gallery/spectrum48K.png]]
 
 Dragon 32:
 
@@ -106,10 +116,10 @@ TI 99/4a: (Requires 4 level analog board with U7 fitted)
 [Game:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/ti99-4a-3.png)
 [[images/gallery/ti99-4a-3.png]]
 
-Spectrum 48K:
+ZX80:
 
-[Test screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrum48K.png)
-[[images/gallery/spectrum48K.png]]
+[Test screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/zx80.png)
+[[images/gallery/zx80.png]]
 
 ZX81:
 
@@ -130,3 +140,6 @@ UK101:
 
 [Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/uk101.png)
 [[images/gallery/uk101.png]]
+
+[32 Line Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/uk101-32.png)
+[[images/gallery/uk101-32.png]]
