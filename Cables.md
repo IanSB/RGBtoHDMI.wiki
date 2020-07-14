@@ -285,6 +285,7 @@ Finally type:
 POKE 53311,138  
 Press Return  
 The interface should now be reprogrammed with the right YUV levels for use with RGBtoHDMI  
+(This only needs to be done once, the values are saved in the interface)
 
 To restore normal colours so the analog output can be used with an analog monitor, use this program:  
 https://github.com/Hojo-Norem/c0pperdragon-VIC-II-Palette-editor  
