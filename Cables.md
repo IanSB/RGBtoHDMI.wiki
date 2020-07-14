@@ -269,9 +269,13 @@ The 3 position switch on the interface should be set to 288p mode (towards the C
 After fitting, you must reprogram the YUV interface palette to output levels that RGBtoHDMI can discriminate.  
 This means the analog YUV output will not have correct colours but the colours will be correct through RGBtoHDMI  
 
-Type the following program into the Commodore 64:  
+Type the following program into the Commodore 64: 
+ 
 [[images/program.png]]
-Then run it to confirm it outputs the same numbers as below:  
+
+Then RUN it to confirm it outputs the same numbers as below:  
+(It won't have any effect at this stage)
+
 
 [[images/program2.png]]
 Finally to reprogram type:  
