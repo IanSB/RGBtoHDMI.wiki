@@ -68,11 +68,8 @@ Spectrum +3: (Also Spectrum 128, +2 and +2A)
 
 Spectrum 48K:
 
-[Boot screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrum48K.png)
-[[images/gallery/spectrum48K.png]]
-
 [Test screen: (Note no bright colours except white unlike other Spectrums 128/+2/+2A/+3 above)](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrum48Ktest.png)
-[[images/gallery/spectrum48Ktest.png]] (Note no bright colours except white unlike other Spectrums above)
+[[images/gallery/spectrum48Ktest.png]]
 
 Dragon 32:
 
