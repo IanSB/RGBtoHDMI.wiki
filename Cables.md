@@ -248,3 +248,44 @@ You will also have to pick up the sound internally to connect to an external amp
 | Pin 6  +5V| N/C | |
 
 Note: the ZX80/81 require an external video mod
+
+## Commodore 64 (with c0pperdragon's YUV interface)
+| RGBtoHDMI 6 way IDC | Phono Connector | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | GND | |
+| Pin 2  SYNC | N/C | |
+| Pin 3  U | B-Y | |
+| Pin 4  Y | Y | |
+| Pin 5  V | R-Y | |
+| Pin 6  +5V| N/C | |
+
+This will only work if c0pperdragon's YUV interface is fitted  
+See here:  
+https://github.com/c0pperdragon/C64-Video-Enhancement  
+Available here:  
+https://videogameperfection.com/products/commodore-component-video/  
+
+The 3 position switch on the interface should be set to 288p mode (towards the Commodore logo).  
+After fitting, you must reprogram the YUV interface palette to output levels that RGBtoHDMI can discriminate.  
+This means the analog YUV output will not have correct colours but the colours will be correct through RGBtoHDMI  
+
+Type the following program into the Commodore 64:  
+[[images/program.png]]
+Then run it to confirm it outputs the same numbers as below:  
+
+[[images/program2.png]]
+Finally to reprogram type:  
+POKE 53311,137  
+Press Return  
+Move the interface switch towards the Commodore 64 power led and back to the logo to signal you want to reprogram  
+Then type:  
+RUN  
+Press Return  
+Finally type:  
+POKE 53311,138  
+Press Return  
+The interface should now be reprogrammed with the right YUV levels for use with RGBtoHDMI  
+
+To restore normal colours so the analog output can be used with an analog monitor, use this program:  
+https://github.com/Hojo-Norem/c0pperdragon-VIC-II-Palette-editor  
+ 
