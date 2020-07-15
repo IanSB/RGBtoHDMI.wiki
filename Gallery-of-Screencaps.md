@@ -81,7 +81,10 @@ Tandy Color Computer:
 [Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/tandycoco.png)
 [[images/gallery/tandycoco.png]]
 
-Commodore 64: (Requires c0pperdragon YUV board + palette reprogram. https://github.com/c0pperdragon/C64-Video-Enhancement
+Commodore 64: (Requires c0pperdragon YUV board + palette reprogram.  
+https://github.com/c0pperdragon/C64-Video-Enhancement  
+Available here:  
+https://videogameperfection.com/products/commodore-component-video/  
 
 [Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/c64boot.png)
 [[images/gallery/c64boot.png]]
