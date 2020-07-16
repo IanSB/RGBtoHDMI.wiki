@@ -247,7 +247,7 @@ You will also have to pick up the sound internally to connect to an external amp
 | Pin 5  V | GND | |
 | Pin 6  +5V| N/C | |
 
-Note: the ZX80/81 require an external composite video mod
+Note: the ZX80/81 require a composite video mod
 
 ## Commodore 64 (with c0pperdragon's YUV interface)
 | RGBtoHDMI 6 way IDC | 4 pole 3.5mm jack plug | Notes |
