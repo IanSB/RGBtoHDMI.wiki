@@ -241,22 +241,22 @@ You will also have to pick up the sound internally to connect to an external amp
 | RGBtoHDMI 6 way IDC | Phono Connector | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | GND | |
-| Pin 2  SYNC | VIDEO | same as Y |
+| Pin 2  SYNC | GND | Sync is detected on Y |
 | Pin 3  U | GND | |
 | Pin 4  Y | VIDEO | |
 | Pin 5  V | GND | |
 | Pin 6  +5V| N/C | |
 
-Note: the ZX80/81 require an external video mod
+Note: the ZX80/81 require a composite video mod
 
 ## Commodore 64 (with c0pperdragon's YUV interface)
-| RGBtoHDMI 6 way IDC | Phono Connector | Notes |
+| RGBtoHDMI 6 way IDC | 4 pole 3.5mm jack plug | Notes |
 | --------- | ------------- | ----- |
-| Pin 1  GND | GND | |
-| Pin 2  SYNC | N/C | |
-| Pin 3  U | B-Y | |
-| Pin 4  Y | Y | |
-| Pin 5  V | R-Y | |
+| Pin 1  GND | Body | |
+| Pin 2  SYNC | Body (GND) | Sync is detected on Y |
+| Pin 3  U | Ring next to Tip | B-Y |
+| Pin 4  Y | Tip | Y |
+| Pin 5  V | Ring next to Body | R-Y |
 | Pin 6  +5V| N/C | |
 
 This will only work if c0pperdragon's YUV interface is fitted  
@@ -293,4 +293,5 @@ The interface should now be reprogrammed with the right YUV levels for use with 
 
 To restore normal colours so the analog output can be used with an analog monitor, use this program:  
 https://github.com/Hojo-Norem/c0pperdragon-VIC-II-Palette-editor  
+
  
