@@ -265,9 +265,17 @@ https://github.com/c0pperdragon/C64-Video-Enhancement
 Available here:  
 https://videogameperfection.com/products/commodore-component-video/  
 
+The latest version of the firmware for c0pperdragon's board has support for RGBtoHDMI built in so if you can update the firmware yourself, you can skip reprogramming the palette below.
+
+Latest firmware is here (requires a USB Blaster programmer & software): https://github.com/c0pperdragon/A-VideoBoard/tree/master/c64mod/experimental
+
+To enable support for RGBtoHDMI on the latest firmware, after programming, put a link across pins 9 & 10 of the jtag connector (two pins closest to the back of the case). After that, putting the switch towards the power led will output 288p with the special high contrast palette required by RGBtoHDMI so you should use it in that position. To output normal colours use one of the other two positions.
+
+However it is likely that for the forseeable future the boards from video game perfection will still have older firmware so you must follow the procedure below:
+
 The 3 position switch on the interface should be set to 288p mode (towards the Commodore logo).  
-After fitting, you must reprogram the YUV interface palette to output levels that RGBtoHDMI can discriminate.  
-This means the analog YUV output will not have correct colours but the colours will be correct through RGBtoHDMI  
+After fitting, you must reprogram the YUV interface palette to output a high contrast palette that RGBtoHDMI can discriminate to extract the raw digital pixel data.  
+This means the analog YUV output will not have 100% correct colours as they will be very saturated but the colours will be correct through RGBtoHDMI  
 
 Type the following program into the Commodore 64: 
  
@@ -278,6 +286,8 @@ Then RUN it to confirm it outputs the same numbers as below:
 
 
 [[images/program2.png]]
+
+
 Finally to reprogram type:  
 POKE 53311,137  
 Press Return  
@@ -291,7 +301,11 @@ Press Return
 The interface should now be reprogrammed with the right YUV levels for use with RGBtoHDMI  
 (This only needs to be done once, the values are saved in the interface)
 
-To restore normal colours so the analog output can be used with an analog monitor, use this program:  
-https://github.com/Hojo-Norem/c0pperdragon-VIC-II-Palette-editor  
+To restore normal colours so the analog output can be used with an analog monitor, type in this program:  
+
+
+[[images/program3.png]]
+
+
 
  
