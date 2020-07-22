@@ -269,11 +269,21 @@ The latest 2.7 version of the firmware for c0pperdragon's board has support for 
 
 Latest 2.7 firmware is here (requires a USB Blaster programmer & software): https://github.com/c0pperdragon/C64-Video-Enhancement/releases
 
-To enable support for RGBtoHDMI on the latest 2.7 firmware, after programming, put a link across pins 9 & 10 of the jtag connector (two pins closest to the back of the case). After that, putting the switch towards the power led will output 288p with the special high contrast palette required by RGBtoHDMI so you should use it in that position. To output normal colours use one of the other two positions.
+To enable support for RGBtoHDMI on the latest 2.7 firmware, after programming, put a link across pins 9 & 10 of the jtag connector (two pins closest to the back of the case). After that, putting the switch away from the YUV video connector outputs 288p with the special high contrast palette required by RGBtoHDMI so you should use it in that position. To output normal colours use one of the other two positions.
 
-However it is likely that for the forseeable future the boards from video game perfection will still have older 2.6 firmware so you must follow the procedure below:
+Before link fitted:  
+Switch towards YUV video connector = 288p  
+Switch in middle = 576p  
+Switch away from YUV video connector = 576p with scanlines  
 
-The 3 position switch on the interface should be set to 288p mode (towards the Commodore logo).  
+After fitting link on pins 9 & 10 on 2.7 firmware:  
+Switch towards YUV video connector = 288p  
+Switch in middle = 576p  
+Switch away from YUV video connector = 288p with high contrast palette for RGBtoHDMI  
+
+However it is likely that for the forseeable future the boards from video game perfection will still have older 2.6 firmware so you must follow the procedure below if you are unable to upgrade:
+
+The 3 position switch on the interface should be set to 288p mode (towards the YUV video connector).  
 After fitting, you must reprogram the YUV interface palette to output a high contrast palette that RGBtoHDMI can discriminate to extract the raw digital pixel data.  
 This means the analog YUV output will not have 100% correct colours as they will be very saturated but the colours will be correct through RGBtoHDMI  
 
@@ -291,7 +301,7 @@ Then RUN it to confirm it outputs the same numbers as below:
 Finally to reprogram type:  
 POKE 53311,137  
 Press Return  
-Move the interface switch towards the Commodore 64 power led and back to the logo to signal you want to reprogram  
+Move the interface switch to any other position and back again to signal you want to reprogram  
 Then type:  
 RUN  
 Press Return  
