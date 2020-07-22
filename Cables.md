@@ -265,13 +265,13 @@ https://github.com/c0pperdragon/C64-Video-Enhancement
 Available here:  
 https://videogameperfection.com/products/commodore-component-video/  
 
-The latest version of the firmware for c0pperdragon's board has support for RGBtoHDMI built in so if you can update the firmware yourself, you can skip reprogramming the palette below.
+The latest 2.7 version of the firmware for c0pperdragon's board has support for RGBtoHDMI built in so if you can update the firmware yourself, you can skip reprogramming the palette below.
 
-Latest firmware is here (requires a USB Blaster programmer & software): https://github.com/c0pperdragon/A-VideoBoard/tree/master/c64mod/experimental
+Latest 2.7 firmware is here (requires a USB Blaster programmer & software): https://github.com/c0pperdragon/C64-Video-Enhancement/releases
 
-To enable support for RGBtoHDMI on the latest firmware, after programming, put a link across pins 9 & 10 of the jtag connector (two pins closest to the back of the case). After that, putting the switch towards the power led will output 288p with the special high contrast palette required by RGBtoHDMI so you should use it in that position. To output normal colours use one of the other two positions.
+To enable support for RGBtoHDMI on the latest 2.7 firmware, after programming, put a link across pins 9 & 10 of the jtag connector (two pins closest to the back of the case). After that, putting the switch towards the power led will output 288p with the special high contrast palette required by RGBtoHDMI so you should use it in that position. To output normal colours use one of the other two positions.
 
-However it is likely that for the forseeable future the boards from video game perfection will still have older firmware so you must follow the procedure below:
+However it is likely that for the forseeable future the boards from video game perfection will still have older 2.6 firmware so you must follow the procedure below:
 
 The 3 position switch on the interface should be set to 288p mode (towards the Commodore logo).  
 After fitting, you must reprogram the YUV interface palette to output a high contrast palette that RGBtoHDMI can discriminate to extract the raw digital pixel data.  
