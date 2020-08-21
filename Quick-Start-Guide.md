@@ -43,7 +43,7 @@ Short press = Call up menu
 Long press = toggle scanlines (if available) on/off  
 
 SW2:  
-Short press = Screen capture (Filed written to SD card)  
+Short press = Screen capture (File is written to SD card)  
 Long press = Toggle NTSC artifact colours on/off  
 
 SW3:
