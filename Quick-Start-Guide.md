@@ -33,6 +33,31 @@ Using a PC or MAC:
 * Safely remove the SD Card from the PC
 * Insert the SD Card into the Raspberry Pi
 
+### Button controls
+
+There are 3 buttons on the interface, SW1, SW2 and SW3.
+Each button performs two functions, one when pressing briefly and one when holding down for a longer period:
+
+SW1:  
+Short press = Call up menu  
+Long press = toggle scanlines (if available) on/off  
+
+SW2:  
+Short press = Screen capture (Filed written to SD card)
+Long press = Toggle NTSC artifact colours on/off
+
+SW3:
+Short press = Enable (if disabled) or refresh genlock
+Long press = Calibrate sampling position
+
+When the menu is on screen:
+
+SW1: Select menu option or enter editing mode for the selected parameter
+SW2: Cursor Down or increase selected parameter
+SW3: Cursor Up of decrease selected parameter
+
+Pressing SW2 and SW3 together will take a screencap with the menu on screem
+
 ### Powering On
 
 :warning: When using RGBtoHDMI with a BBC or Atom, the Pi is powered by the RGBtoHDMI adapter (which is powered by the Beeb/Atom). Do not power the Pi from a separate power supply.
