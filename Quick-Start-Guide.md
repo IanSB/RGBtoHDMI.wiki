@@ -43,12 +43,12 @@ Short press = Call up menu
 Long press = toggle scanlines (if available) on/off  
 
 SW2:  
-Short press = Screen capture (Filed written to SD card)
-Long press = Toggle NTSC artifact colours on/off
+Short press = Screen capture (Filed written to SD card)  
+Long press = Toggle NTSC artifact colours on/off  
 
 SW3:
-Short press = Enable (if disabled) or refresh genlock
-Long press = Calibrate sampling position
+Short press = Enable (if disabled) or refresh genlock  
+Long press = Calibrate sampling position  
 
 When the menu is on screen:
 
