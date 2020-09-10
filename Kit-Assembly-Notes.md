@@ -13,7 +13,7 @@
 [[images/kit/mainparts.jpg]]
 
 Additional assembly info:  
-P2 should be fitted slightly slightly away from the pcb to allow clearance for an IDC header.  
+P2 should be fitted slightly away from the pcb to allow clearance for an IDC header.  
 To avoid errors, I have tack soldered the corners of P2 in the correct position.  
 Cut off the legs of the 4 switches flush with the PCB before soldering so there is no protusion which would make it difficult to plug an IDC header into P2  
 The cathode of the leds is marked with a "K" and is the shorter lead  
