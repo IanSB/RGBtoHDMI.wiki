@@ -58,7 +58,7 @@ Amstrad CPC:
 [Demo2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amstrad3.png)
 [[images/gallery/amstrad3.png]]
 
-Spectrum +3: (Also Spectrum 128, +2 and +2A)
+Spectrum +3: RGB output (Also Spectrum 128, +2 and +2A)
 
 [Boot screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrumplus3.png)
 [[images/gallery/spectrumplus3.png]]
@@ -66,7 +66,7 @@ Spectrum +3: (Also Spectrum 128, +2 and +2A)
 [Test screen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrumplus3test.png)
 [[images/gallery/spectrumplus3test.png]]
 
-Spectrum 48K:
+Spectrum 48K YUV output:
 
 [Test screen: (Note no bright colours except white unlike other Spectrums 128/+2/+2A/+3 above)](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/spectrum48Ktest.png)
 [[images/gallery/spectrum48Ktest.png]]
