@@ -97,3 +97,8 @@ This should be connected as follows:
 | Pin 4  GREEN | Pin 2 | |
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V | Pin 6 | Leave unconnected if powering Pi externally |
+
+  
+## 6 Way DIN plug pinout (viewed from solder side)  
+
+[[images/kit/6waydinplug.png]]
