@@ -102,3 +102,11 @@ This should be connected as follows:
 ## 6 Way DIN plug pinout (viewed from solder side)  
 
 [[images/kit/6waydinplug.png]]
+
+# Software  
+Download the latest version from here:  
+https://github.com/hoglet67/RGBtoHDMI/releases  
+Zip of current version: https://github.com/hoglet67/RGBtoHDMI/releases/download/20200908_ff298ac/RGBtoHDMI_20200908_ff298ac.zip  
+
+Unzip and write the files to a micro SD card.  
+Insert into the Pi zero and connect the above lead to a BBC micro. (No PSU is required as power comes from the Beeb)  
