@@ -43,6 +43,10 @@ Fit Long ends of P6 & P7 into pcb same as P2 above, then cut off the other ends 
 [[images/kit/case.jpg]]
 
 Additional info:  
+You need a Pi zero or zero-W with 40 way header (not supplied with kit). You can either purchase a Pi zero with header already fitted or purchase a Pi zero and separate header from one of the Pi zero retailers and fit it yourself.  
+More details Here: [[Bill of Materials (Pi Zero)]]
+
+  
 Solder the supplied two pin header into the "RUN" connector on the Pi zero. This connects the reset signal to the main board.
 
 The case is supplied with 4 bolts, use two of them to screw the Pi zero into the case and use the two supplied spacers in the other two holes.  
