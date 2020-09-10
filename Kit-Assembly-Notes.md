@@ -46,7 +46,8 @@ Additional info:
 Solder the supplied two pin header into the "RUN" connector on the Pi zero. This connects the reset signal to the main board.
 
 The case is supplied with 4 bolts, use two of them to screw the Pi zero into the case and use the two supplied spacers in the other two holes.  
-(File approx 0.5mm off the end of the spacers to ensure they don't push out of the bottom of the case)  
+File approx 0.5mm off the end of the spacers to ensure they don't push out of the bottom of the case
+(If you temporarily screw a case bolt into the end of the spacer you can use a screwdriver to screw the spacer into the case)
 Use the two remaining bolts to screw the main board into the spacers  
 [Drilling Template for the case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)
 
