@@ -13,7 +13,7 @@ Construction (older designs)
 * [[Bill of Materials (3-Bit Board)]]
 * [[Bill of Materials (Atom Board)]]
 * [[Assembly Notes (Atom Board)]]
-* [[Kit Assembly Notes (Kit Assembly)]]
+* [[Kit Assembly Notes]]
 
 
 User Documenataion
