@@ -1,14 +1,14 @@
-## Main Board:
+# Main Board:
 
-Top
+## Top
 
 [[images/kit/maintop.jpg]]
 
-Bottom
+## Bottom
 
 [[images/kit/mainbottom.jpg]]
 
-Parts
+## Parts
 
 [[images/kit/mainparts.jpg]]
 
@@ -18,17 +18,17 @@ To avoid errors, I have tack soldered the corners of P2 in the correct position.
 Cut off the legs of the 4 switches flush with the PCB before soldering so there is no protusion which would make it difficult to plug an IDC header into P2  
 The cathode of the leds is marked with a "K" and is the shorter lead  
 
-## Analog Board:
+# Analog Board:
 
-Top
+## Top
 
 [[images/kit/analogtop.jpg]]
 
-Bottom
+## Bottom
 
 [[images/kit/analogbottom.jpg]]
 
-Parts
+## Parts
 
 [[images/kit/analogparts.jpg]]
 
@@ -39,7 +39,7 @@ Tin the pads of P4 first, then push onto the pins before soldering as that will 
 Fit Long ends of P6 & P7 into pcb same as P2 above, then cut off the other ends of the pins at the plastic. They are intended to act as feet resting on the camera connector to stop the board making contact with the Pi zero.
 
 
-## Pi zero and case mounting:
+# Pi zero and case mounting:
 [[images/kit/case.jpg]]
 
 Additional info:  
@@ -50,7 +50,7 @@ The case is supplied with 4 bolts, use two of them to screw the Pi zero into the
 Use the two remaining bolts to screw the main board into the spacers  
 [Drilling Template for the case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)
 
-## Cabling:
+# Cabling:
 
 If you have ordered just the main board you will be supplied with a 12 way IDC header and 12 way ribbon cable:
 
@@ -73,6 +73,8 @@ This should be connected as follows:
 | Pin 10  VSYNC | | |
 | Pin 11  BLUE | Pin 3 | |
 | Pin 12  +5V | Pin 6 | Leave unconnected if powering Pi externally |
+
+
 
 
 If you have ordered an analog board as well, you will be supplied with a 6 way IDC header and 6 way ribbon cable:
