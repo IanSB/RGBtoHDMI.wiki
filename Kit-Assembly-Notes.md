@@ -106,7 +106,7 @@ This should be connected as follows:
 # Software  
 Download the latest version from here:  
 https://github.com/hoglet67/RGBtoHDMI/releases  
-Zip of current version: https://github.com/hoglet67/RGBtoHDMI/releases/download/20200908_ff298ac/RGBtoHDMI_20200908_ff298ac.zip  
+Zip of current version: https://github.com/hoglet67/RGBtoHDMI/releases/download/20200916_6310e8c/RGBtoHDMI_20200916_6310e8c.zip
 
 Unzip and write the files to a micro SD card.  
 Insert into the Pi zero and connect the above lead to a BBC micro. (No PSU is required as power comes from the Beeb)  
