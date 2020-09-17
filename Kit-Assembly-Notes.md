@@ -47,7 +47,10 @@ You need a Pi zero or zero-W with 40 way header (not supplied with kit). You can
 More details Here: [[Bill of Materials (Pi Zero)]]
 
   
-Solder the supplied two pin header into the "RUN" connector on the Pi zero. This connects the reset signal to the main board.
+Solder the supplied two pin header into the "RUN" connector on the Pi zero. This connects the reset signal to the main board. This is not essential as you can reset the Pi using the reboot option in the info menu.
+
+## When connecting the main board to the Pi make certain that the connector is pushed onto the right pins. If you are "off by one" you will almost certainly destroy the Pi and maybe the CPLD as well when power is applied. When connected properly, the four mounting holes in the main board will be aligned with the four mounting holes in the Pi.
+
 
 The case is supplied with 4 bolts, use two of them to screw the Pi zero into the case and use the two supplied spacers in the other two holes.  
 File approx 0.5mm off the end of the spacers to ensure they don't push out of the bottom of the case
