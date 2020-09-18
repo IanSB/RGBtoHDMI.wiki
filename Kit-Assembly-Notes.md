@@ -103,7 +103,8 @@ The case is supplied with 4 bolts, use two of them to screw the Pi zero into the
 File approx 0.5mm off the end of the spacers to ensure they don't push out of the bottom of the case
 (If you temporarily screw a case bolt into the end of the spacer you can use a screwdriver to screw the spacer into the case)
 Use the two remaining bolts to screw the main board into the spacers  
-[Drilling Template for the case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)
+[Drilling Template for the case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)  
+You will also need to cut a slot in one end of the case for the 12 way ribbon cable or the 6 way analog connector. 
 
 
 # Software  
