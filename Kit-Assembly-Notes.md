@@ -106,6 +106,8 @@ Use the two remaining bolts to screw the main board into the spacers
 [Drilling Template for the case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)  
 You will also need to cut a slot in one end of the case for the 12 way ribbon cable or the 6 way analog connector. 
 
+[[images/6bit.jpg]]
+[[images/edge.jpg]]
 
 # Software  
 Download the latest version from here:  
