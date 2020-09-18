@@ -91,18 +91,27 @@ This should be connected as follows:
 
 Additional info:  
 You need a Pi zero or zero-W with 40 way header (not supplied with kit). You can either purchase a Pi zero with header already fitted or purchase a Pi zero and separate header from one of the Pi zero retailers and fit it yourself.  
-More details Here (including drilling template): [[Bill of Materials (Pi Zero)]]
+More details Here: [[Bill of Materials (Pi Zero)]]
 
   
 Solder the supplied two pin header into the "RUN" connector on the Pi zero. This connects the reset signal to the main board. This is not essential as you can reset the Pi using the reboot option in the info menu.
 
-## When connecting the main board to the Pi make certain that the connector is pushed onto the right pins. If you are "off by one" you will almost certainly destroy the Pi and maybe the CPLD as well when power is applied. When connected properly, the four mounting holes in the main board will be aligned with the four mounting holes in the Pi.
+## When connecting the main board to the Pi make certain that the connector is pushed onto the right pins. If you are "off by one" you will almost certainly destroy the Pi and maybe the CPLD as well when power is applied. When connected properly, the four mounting holes in the main board will be aligned with the four mounting holes in the Pi. Also do not plug or unplug the two boards with power applied.
 
+If you have an analog board, that should be plugged into the 12 way connector with the 4 way header also plugged in at the other end of the board.
+
+# Case  
+A suitable case is available on eBay:  
+Search for: Black Plastic Protective Case for Raspberry Pi Zero  
+e.g. [Ebay](https://www.ebay.co.uk/itm/1Pcs-Black-Plastic-Protective-Case-for-Raspberry-Pi-Zero-kk/303695331060) (If this link is sold out, search for the description above as there are multiple sellers)  
+Also available from China at a cheaper price e.g. 
+[Ebay](https://www.ebay.co.uk/itm/Protective-Case-for-Raspberry-Pi-Zero-Black-Does-not-include-zero-Raspberry-Pi/292526953499)
 
 The case is supplied with 4 bolts, use two of them to screw the Pi zero into the case and use the two supplied spacers in the other two holes.  
 File approx 0.5mm off the end of the spacers to ensure they don't push out of the bottom of the case
 (If you temporarily screw a case bolt into the end of the spacer you can use a screwdriver to screw the spacer into the case)
 Use the two remaining bolts to screw the main board into the spacers  
+
 [Drilling Template for the case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)  
 You will also need to cut a slot in one end of the case for the 12 way ribbon cable or the 6 way analog connector. 
 
