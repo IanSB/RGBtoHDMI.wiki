@@ -13,8 +13,6 @@ Construction (older designs)
 * [[Bill of Materials (3-Bit Board)]]
 * [[Bill of Materials (Atom Board)]]
 * [[Assembly Notes (Atom Board)]]
-* [[Kit Assembly Notes]]
-
 
 User Documenataion
 * [[Quick Start Guide]]
@@ -22,3 +20,4 @@ User Documenataion
 * [[Hardware Guide]]
 * [[Tutorial on Adding a New Profile]]
 * [[Gallery of Screencaps]]
+* [[Kit Assembly Notes]]
