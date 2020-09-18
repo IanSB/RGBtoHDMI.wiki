@@ -39,25 +39,6 @@ Tin the pads of P4 first, then push onto the pins before soldering as that will 
 Fit Long ends of P6 & P7 into pcb same as P2 above, then cut off the other ends of the pins at the plastic. They are intended to act as feet resting on the camera connector to stop the board making contact with the Pi zero.
 
 
-# Pi zero and case mounting:
-[[images/kit/case.jpg]]
-
-Additional info:  
-You need a Pi zero or zero-W with 40 way header (not supplied with kit). You can either purchase a Pi zero with header already fitted or purchase a Pi zero and separate header from one of the Pi zero retailers and fit it yourself.  
-More details Here: [[Bill of Materials (Pi Zero)]]
-
-  
-Solder the supplied two pin header into the "RUN" connector on the Pi zero. This connects the reset signal to the main board. This is not essential as you can reset the Pi using the reboot option in the info menu.
-
-## When connecting the main board to the Pi make certain that the connector is pushed onto the right pins. If you are "off by one" you will almost certainly destroy the Pi and maybe the CPLD as well when power is applied. When connected properly, the four mounting holes in the main board will be aligned with the four mounting holes in the Pi.
-
-
-The case is supplied with 4 bolts, use two of them to screw the Pi zero into the case and use the two supplied spacers in the other two holes.  
-File approx 0.5mm off the end of the spacers to ensure they don't push out of the bottom of the case
-(If you temporarily screw a case bolt into the end of the spacer you can use a screwdriver to screw the spacer into the case)
-Use the two remaining bolts to screw the main board into the spacers  
-[Drilling Template for the case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)
-
 # Cabling:
 
 If you have ordered just the main board you will be supplied with a 12 way IDC header and 12 way ribbon cable:
@@ -83,8 +64,6 @@ This should be connected as follows:
 | Pin 12  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
 
-
-
 If you have ordered an analog board as well, you will be supplied with a 6 way IDC header and 6 way ribbon cable:
 
 [[images/kit/analogcable.jpg]]
@@ -105,6 +84,27 @@ This should be connected as follows:
 ## 6 Way DIN plug pinout (viewed from solder side)  
 
 [[images/kit/6waydinplug.png]]
+
+
+# Pi zero and case mounting:
+[[images/kit/case.jpg]]
+
+Additional info:  
+You need a Pi zero or zero-W with 40 way header (not supplied with kit). You can either purchase a Pi zero with header already fitted or purchase a Pi zero and separate header from one of the Pi zero retailers and fit it yourself.  
+More details Here (including drilling template): [[Bill of Materials (Pi Zero)]]
+
+  
+Solder the supplied two pin header into the "RUN" connector on the Pi zero. This connects the reset signal to the main board. This is not essential as you can reset the Pi using the reboot option in the info menu.
+
+## When connecting the main board to the Pi make certain that the connector is pushed onto the right pins. If you are "off by one" you will almost certainly destroy the Pi and maybe the CPLD as well when power is applied. When connected properly, the four mounting holes in the main board will be aligned with the four mounting holes in the Pi.
+
+
+The case is supplied with 4 bolts, use two of them to screw the Pi zero into the case and use the two supplied spacers in the other two holes.  
+File approx 0.5mm off the end of the spacers to ensure they don't push out of the bottom of the case
+(If you temporarily screw a case bolt into the end of the spacer you can use a screwdriver to screw the spacer into the case)
+Use the two remaining bolts to screw the main board into the spacers  
+[Drilling Template for the case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)
+
 
 # Software  
 Download the latest version from here:  
