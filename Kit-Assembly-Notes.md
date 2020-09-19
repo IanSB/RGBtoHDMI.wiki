@@ -94,7 +94,7 @@ You need a Pi zero or zero-W with 40 way header (not supplied with kit). You can
 More details Here: [[Bill of Materials (Pi Zero)]]
 
   
-Solder the supplied two pin header into the "RUN" connector on the Pi zero. This connects the reset signal to the main board. This is not essential as you can reset the Pi using the reboot option in the info menu.
+Solder the supplied two pin header into the "RUN" connector on the Pi zero. This connects the reset signal to the main board so if it isn't fitted the reset button will not work but this is not essential as you can reset the Pi using the reboot option in the info menu.
 
 ## When connecting the main board to the Pi make certain that the connector is pushed onto the right pins. If you are "off by one" you will almost certainly destroy the Pi and maybe the CPLD as well when power is applied. When connected properly, the four mounting holes in the main board will be aligned with the four mounting holes in the Pi. Also do not plug or unplug the two boards with power applied.
 
@@ -113,7 +113,10 @@ File approx 0.5mm off the end of the spacers to ensure they don't push out of th
 Use the two remaining bolts to screw the main board into the spacers  
 
 [Drilling Template for the case](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Drilling_template.pdf)  
-You will also need to cut a slot in one end of the case for the 12 way ribbon cable or the 6 way analog connector. 
+You will also need to cut a slot in one end of the case for the 12 way ribbon cable or the 6 way analog connector.
+
+Even if you don't want to drill and cut the top half of case it's still worth getting one as the bottom half provides a stable platform for the whole assembly (see photos)
+ 
 
 [[images/6bit.jpg]]
 [[images/edge.jpg]]
