@@ -96,7 +96,7 @@ More details Here: [[Bill of Materials (Pi Zero)]]
   
 Solder the supplied two pin header into the "RUN" connector on the Pi zero. This connects the reset signal to the main board so if it isn't fitted the reset button will not work but this is not essential as you can reset the Pi using the reboot option in the info menu.
 
-## When connecting the main board to the Pi make certain that the connector is pushed onto the right pins. If you are "off by one" you will almost certainly destroy the Pi and maybe the CPLD as well when power is applied. When connected properly, the four mounting holes in the main board will be aligned with the four mounting holes in the Pi. Also do not plug or unplug the two boards with power applied.
+## When connecting the main board to the Pi make certain that the connector is pushed onto the right pins. If you are "off by one" you will almost certainly destroy the Pi and maybe the CPLD as well when power is applied. When connected properly, the four mounting holes in the main board will be aligned with the four mounting holes in the Pi. Also do not plug or unplug the two boards or plug/unplug the RGB cable with power applied
 
 If you have an analog board, that should be plugged into the 12 way connector with the 4 way header also plugged in at the other end of the board.
 
