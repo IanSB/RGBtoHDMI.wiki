@@ -245,6 +245,12 @@ Note: The "Save Configuration" action applies only to the current profile. If yo
 
 If at any time you want to revert back to the original version of the current Profile (with all of your changes removed), then select the "Restore Default Configuration" action. Again, this affects only the current Profile.
 
+### Switching between RGB and YUV mode
+
+You will only be offered profiles that work with the default RGB CPLD. To select YUV profiles (e.g. Atom) you must first reprogram the CPLD to YUV mode as follows:  
+Select the "Info menu", then select the "Update CPLD Menu", finally select the YUV CPLD and click again to confirm programming. After reprogramming, the Pi will reboot and there will now be a different set of profiles that work with the YUV CPLD.  
+To revert back to RGB mode, repeat the above and select the RGB CPLD.
+
 ## Documentation
 
 The following documentation is available (or will be soon):
