@@ -24,6 +24,11 @@ Typical output from other scalers that have interpolation filtering:
 
 RGBtoHDMI is currently a DIY project although a small manufacturing run is being investigated.
 
+## Support
+
+There is a development thread on the stardot forums:
+https://stardot.org.uk/forums/viewtopic.php?f=3&t=14430
+
 ## Software
 * [Releases](/hoglet67/RGBtoHDMI/releases)
 * [Release Statistics](http://www.somsubhra.com/github-release-stats/?username=hoglet67&repository=RGBtoHDMI)
