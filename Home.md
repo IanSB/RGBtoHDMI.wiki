@@ -27,7 +27,7 @@ RGBtoHDMI is currently a DIY project although a small manufacturing run is being
 ## Support
 
 There is a development thread on the stardot forums:
-https://stardot.org.uk/forums/viewtopic.php?f=3&t=14430
+[Stardot Thread](https://stardot.org.uk/forums/viewtopic.php?f=3&t=14430])
 
 ## Software
 * [Releases](/hoglet67/RGBtoHDMI/releases)
@@ -44,11 +44,6 @@ https://stardot.org.uk/forums/viewtopic.php?f=3&t=14430
 ## Earlier Documentation
 * [[Preliminary User Guide (Dec 2018)]]
 * [[Preliminary User Guide (July 2018)]]
-
-
-## Support
-
-For support, please use the [Stardot Thread](https://stardot.org.uk/forums/viewtopic.php?f=3&t=14430])
 
 ## Technical Challenge
 
