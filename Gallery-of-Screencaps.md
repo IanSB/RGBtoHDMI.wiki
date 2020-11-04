@@ -35,7 +35,7 @@ Atom:
 
 IBM PC:
 
-[PC EGA 640x200:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/egakeen.png)
+[PC EGA 320x200:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/egakeen.png)
 [[images/gallery/egakeen.png]]
 
 [PC EGA 640x350 Text:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/egatext.png)
