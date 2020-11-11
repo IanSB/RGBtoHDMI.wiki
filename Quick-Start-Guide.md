@@ -238,6 +238,7 @@ To summarise, the 3 special resolutions act as follows:
 Default@EDID - Selects the recommended resolution from the EDID and enables 50Hz support if the monitor indicates it will work.  
 Default@60Hz - Selects the recommended resolution from the EDID and always outputs 60Hz.  
 Auto@50Hz-60Hz - Selects the recommended resolution from the EDID and always forces the output to 50Hz or 60Hz as appropriate.  
+Auto@Unlimited - Selects the recommended resolution from the EDID and always forces the output to the incoming frequency even if greater than 60Hz.  
 
 After changing resolution you may see a message at the top indicating a reboot is required and this will happen when you exit the menu.  
 
@@ -283,7 +284,7 @@ The Auto option will normally select "Integer / Sharp" unless there isn't a good
 After changing the Resolution and/or Scaling settings, you need to allow the system to reboot for these changes to take effect.
 
 This will happen automatically when you exit the Main Menu by selecting the Return option:
-[[images/quick_start/return.png]]
+[[images/quick_start/reboot.png]]
 
 If for some reason you end up with a blank screen (because the resolution you chose was not compatible with your monitor), you can restore the default Resolution by holding down the Menu button (SW1) as the Pi boots. Hold the button down until you see a text message indicating recovery mode, then release it.
 
