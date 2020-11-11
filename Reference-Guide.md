@@ -2,13 +2,6 @@
 
 :warning: Under Construction
 
-## Core Concepts
-
-Either here, or in the Adding a new Profile Tutorial, we need some diagrams that cover:
-- Capture areas (H/V Offset and Min/Max Width/Height)
-- Overscan (Min/Half-Way/Max/Auto)
-- Scaling (Integer/Fill 4:3/Fill All)
-
 ## Main Menu
 This is the initial menu displayed when the menu button is pressed and can be used to setup RGBtoHDMI for first use and to select all the other menu options
 
@@ -29,19 +22,19 @@ Displays technical information about the system including CPLD version and Pi cl
 [[images/reference/info_firmware_version.png]]
 
 ### Calibration Summary
-Displays current calibration summary
+Displays current calibration summary  
 [[images/reference/info_cal_summary.png]]
 
 ### Calibration Detail
-Displays current calibration detail if available
+Displays current calibration detail if available  
 [[images/reference/info_cal_details.png]]
 
 ### Calibration Raw
-Displays current calibration raw data if available
+Displays current calibration raw data if available  
 [[images/reference/info_cal_raw.png]]
 
 ### Credits
-Displays credits
+Displays credits  
 [[images/reference/info_credits.png]]
 
 ### Reboot
@@ -49,10 +42,14 @@ Selecting will reboot the Pi.
 Useful if the hat is plugged into a Pi which doesn't have the reset header fitted or available
 
 ## Palette Menu
-Sets palette preferences
+
+Sets palette preferences  
+
 [[images/reference/palette.png]]
 
 ### Palette
+
+Selects which palette is use to display the current computer e.g RGB RGBI RrGgBb etc.
 
 ### Output Colour
 
@@ -73,13 +70,35 @@ _Values: 0-255_
 Changes the border colour (the area of the screen not being written to by the capture code).  
 Values of 128-255 fill the whole screen and this is used for the colour test profile.
 
+### Brightness
+### Contrast
+### Gamma
+### Saturation
+### Tint
+
+All the above allow the output image to be adjusted
+
 ### Palette Control
 
-_Values: Off / In Band Commands / NTSC Artifacting_
+_Values: Off / In Band Commands / CGA NTSC Artifact / Mono NTSC Artifact / Auto NTSC Artifact / PAL Artifact / Atari GTIA_
 
 In Band Commands allows the computer to reprogram the palette by sending special pixel combinations.  
-NTSC Artifacting simulates the false colour effects used on NTSC systems to generate colour from a monochrome source.  
+NTSC Artifacting simulates the false colour effects used on NTSC systems to generate colour from a monochrome source. The Auto option detects the colour burst to turn artifacting on and off.
+PAL Artifact - not implemented yet
+Atari GTIA - decodes 256 Atari colours from c0pperdragons's YUV converter  
 The above options are still under development.
+
+### NTSC Artifact Colour
+
+_Values: On / Off_
+
+Manually turns NTSC artifacting on and off
+
+### Colour Phase
+
+_Values: 0-3_
+
+Selects which NTSC quadrant the artifact colours use. This should be adjusted until the artifact colours look correct.
 
 ## Preferences Menu
 
@@ -118,6 +137,12 @@ Simple Motion uses 25Hz motion detection and the level determines the tradeoff b
 (1 = most "weave", least "fizz", 4 = least weave, most "fizz").    
 Advanced Motion should be used for best results and has no weave at all with minimal "fizz". The other options are only required for earlier CPLD versions prior to v3.0.
 
+### Normal Deinterlace
+
+_Values: None (Weave) / Simple BoB_
+
+Selects the deinterlacing technique for non-teletext interlaced sources
+
 ### Teletext Scaling
 
 _Values: Even / Uneven (3:2>>4:3)_
@@ -127,7 +152,7 @@ When using integer scaling, the BBC's mode 0 will normally fit on the screen wit
 Enabling the "Uneven (3:2>>4:3)" will squash the horizontal resolution of teletext so that it has a 4:3 aspect ratio to match the other modes.  
 When using "Integer/sharp" scaling this can result in some unevenness in teletext characters.
 
-### Progressive Scaling
+### Normal Scaling
 
 _Values: Even / Uneven (3:2>>4:3)_
 
@@ -135,18 +160,23 @@ Converts a 3:2 progressive image to 4:3
 Same as Teletext Scaling but for non-teletext modes.  
 This option will only have an effect on 3:2 screens and is generally only useful for the Camputers lynx and Oric which have 6 Mhz pixel clocks.
 
-### Overscan
+### Swap Aspect 625<>525
 
-_Values: Auto / Max / Halfway / Min_
+_Values: Off / On_
 
-Controls the size of the capture area.
+When enabled, it makes some PAL sources output with an NTSC aspect ratio and vice-versa
 
-Min will use the minimum area from the geometry menu.  
-Max will use the maximum area from the geometry menu.  
-Halfway uses values halfway between the above two.  
-Auto selects the best capture area. 
-With "Integer" scaling, Auto picks a value between the Min and Max settings that is an integer multiple of the screen resolution.  
-With "Fill" scaling, Auto always uses the Max area. 
+### Crop Border
+
+_Values: 0% to 100%_
+
+Crops the size of the capture area.
+
+0% = no cropping
+100% = crop to the minimum size from the geometry menu
+
+With "Integer" scaling, this simply crops off the excessive border but leaves the scaling unchanged.  
+With "Interpolated" scaling, the border area is cropped off and the new cropped area is scaled to fill the screen so it acts like a zoom function. 
 
 ### ScreenCap Size
 
@@ -177,14 +207,13 @@ _Values: Off / On_
 
 Turns on a red bar which shows the phase relationship between the input video signal and the Pi's video output. If the bar is not moving it means the two are locked together.
 
-### V Lock Mode
+### Genlock Mode
 
-_Values: Genlocked (Exact) / 1000ppm Fast / 2000ppm Fast / Unlocked / 2000ppm Slow / 1000ppm Slow_
+_Values: On (Locked) / Off (Unlocked)_
 
-Genlocked (Exact) means the Pi's video output is locked to the source video. This is the normal mode of operation and is used to keep the video in sync and prevent tearing or glitching of the video signal. It also means the lag (delay between input and output) can be kept to around 3 milliseconds because once genlocked, the phase relationship is arranged so that the Pi reads the video out of the frame buffer almost immediately after it has been written by the capture code.
+On (Locked) means the Pi's video output is locked to the source video. This is the normal mode of operation and is used to keep the video in sync and prevent tearing or glitching of the video signal. It also means the lag (delay between input and output) can be kept to around 3 milliseconds because once genlocked, the phase relationship is arranged so that the Pi reads the video out of the frame buffer almost immediately after it has been written by the capture code.
  
-Unlocked means the Pi runs independantly of the video source. This will result in tearing unless the number of buffers is increased to 3 or more which will significanly increase lag.  
-The Fast/Slow settings run the Pi faster or slower by that number of parts per million and these are normally used for testing only.  
+Off (Unlocked) means the Pi runs independantly of the video source. This will result in tearing unless the number of buffers is increased to 3 or more which will significanly increase lag.   
 
 The led next to SW1 on the board indicates the genlock state:  
 Off = Unlocked  
@@ -222,10 +251,10 @@ Full Range allows the Pi to lock to any frequency so it would change the 50Hz to
 
 ### Num Buffers
 
-_Values: single / double / triple / quadruple_
+_Values: 1 to 4_
 
-Controls the number of frame buffers used to buffer the video signal. Settings above single add 1, 2 or 3 frames of lag respectively to the output.  
-The default is single and it is only useful to use other options to prevent tearing if genlock is disabled.
+Controls the number of frame buffers used to buffer the video signal. Settings 2 to 4 add 1 to 3 frames of lag respectively to the output.  
+The default is 1 and it is only useful to use other options to prevent tearing if genlock is disabled.
 
 ### Return Position
 
@@ -234,6 +263,19 @@ _Values: Start / End_
 Sets the position of the Return menu option to the start or end of each menu.
 
 TODO: We should drop this from the OSD, as it gets save per-profile wich is very confusing
+
+### Overclock CPU
+
+Overclocks the CPU in Mhz
+
+### Overclock Core
+
+Overclocks the Core in Mhz
+(This is the only setting that usually makes any difference as it speeds up GPIO reads)
+
+### Overclock SDRAM
+
+Overclocks the SDRAM in Mhz
 
 ### Debug
 
@@ -329,11 +371,12 @@ Also if you want to use scanlines then Double Height must always be enabled.
 
 ### FB Bits/Pixel
 
-_Values: 4 / 8_
+_Values: 4 / 8 / 16_
 
-Sets the frame buffer to use 4 or 8 bits per pixel.  
+Sets the frame buffer to use 4, 8 or 16 bits per pixel. 
+If you are capturing 12 bits per pixel this should be set to either 8 or 16 bits per pixel. 
 If you are capturing 6 bits per pixel this should always be set to 8 bits per pixel.
-If you are capturing 3 bits per pixel this can be set to either value.
+If you are capturing 3 bits per pixel this can be set to 4 or 8 bits per pixel.
 
 ### Clock Frequency
 
@@ -378,14 +421,16 @@ Sets the sync type and polarity of the incoming video source
 
 ### Vsync Type
 
-_Values: Auto / Interlaced / Interlaced 160uS Vsync / Non Interlaced_ 
+_Values: Auto / Interlaced / Interlaced 160uS Vsync / Non Interlaced / Flywheel_ 
 
 Sets the vertical sync type used by the source.  
 Auto will switch between the two interlaced types
+The Flywheel setting should be used when vertical sync pulses are generated by RC time constants.  
+e.g. UK101, Superboard, TRS80
 
 ### Video Type
 
-_Values: Progressive / Interlaced Teletext_ 
+_Values: Progressive / Interlaced / Interlaced Teletext_ 
 
 Sets the type of video used by the source. Most sources are progressive except for teletext which uses interlaced video.  
 
@@ -399,11 +444,12 @@ This option is not shown in the menu with latest CPLDs and is used by old CPLDs 
 
 This menu varies when used with a BBC micro depending on the video mode.  
 
-In mode 7 the following options are available:
+In mode 7 the following options are available:  
 [[images/reference/sampling_ttl_mode7.png]]
 
-In other BBC modes and with all other supported computers the following options are displayed:
+In other BBC modes and with all other supported computers the following options are displayed:  
 [[images/reference/sampling_ttl.png]]
+
 ### Setup Mode
 
 _Values: Normal / Set Delay_
@@ -413,7 +459,7 @@ Selecting "Set Delay" reduces the capture area to the minimum values and you can
 
 This setting is automatically returned to "Normal" when you leave the sampling menu.
 
-### All Offsets
+### Sampling Phase
 
 _Values: 0-5 or 0-7_
 
@@ -421,23 +467,28 @@ This adjusts the video sampling point and it can be changed to eliminate any noi
 This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
 The range (0-5 or 0-7) depends on the Divider setting below.
 
-### A-F Offsets
+### A-F Phase
 
 _Values 0-7_
 
 These offsets are available in BBC mode 7 teletext only and can be used to fine adjust the sampling when used with the non-symmetrical 12 Mhz pixel clock used in that mode.
 
-### Half
+### Half Pixel Shift
 
 _Values: Off / On_
 
 This setting adds an additional sampling delay of half a pixel. It is set as required during Mode 7 auto calibration if the optimal sampling point is at one extreme of the range. For example, if the sampling point is 0-1 or 6-7, then this setting will be enabled to shift the sampling point to 2-5 (i.e. in the middle of the range). This gives scope for incremental adjustment of the individial A-F sampling offsets, without any risk of them reaching the limits.
 
-### Divider
+### Clock Multiplier
 
-_Values: 6 or 8_
+With the BBC CPLD:  
+_Values: x6, x8, x12, x16_
 
-Sets whether the master sampling clock is divided by 6 or by 8 to give the pixel clock. This also changes the range of sampling offsets from 0-5 to 0-7.
+With the RGB CPLD:  
+_Values: x3, x4, x6, x8, x10, x12, x14, x16_
+
+The pixel clock is multipled by the above values to set the master sampling clock.  
+This also changes the range of sampling offsets which will be from 0 to one less than the multiplier value.
 
 ### Delay
 
@@ -448,20 +499,27 @@ When used with a BBC micro this value is set automatically as part of the "Auto 
 
 ### Sample Mode
 
-_Values: 3 Bits Per Pixel / 6 Bits Per Pixel / Half-Odd (3BPP) / Half Even (3BPP)_ 
+_Values: 3 Bits Per Pixel / 6 Bits Per Pixel / 9 Bits (V sync) / 9 Bits (Bits 0-2) / 9 Bits (Bits 1-3) / 12 Bits per pixel / 6x2 Mux (12BPP) / 6 Bits (4 Level) / 1 Bit Per Pixel_ 
  
 Changes the type of sampling:  
-3 Bits Per Pixel = 3 Bits per pixel sampling.  
-6 Bits Per Pixel = 6 Bits per pixel sampling (only works with the 6 BIT board).  
-Half-Odd (3BPP) = Sample every other pixel (Odd only) at double the pixel clock rate.  
-Half Even (3BPP) = Sample every other pixel (Even only) at double the pixel clock rate.  
-The last two options provide increased accuracy of sampling for use with BBC mode7 teletext.  
+3 Bits Per Pixel = 3 Bit sampling.  
+6 Bits Per Pixel = 6 Bit sampling.  
+9 Bits (V sync) = 9 Bit sampling but the ninth bit uses the Vsync input so only requires the standard 8 bit header  
+9 Bits (Bits 0-2) = 9 bit sampling using bits 0-2 with bit 3 unused for each of RGB  
+9 Bits (Bits 1-3) = 9 bit sampling using bits 1-3 with bit 0 unused for each of RGB  
+12 Bits per pixel = 12 bit sampling  
+6x2 Mux (12BPP) =  12 bit sampling by multiplexing the 12 bits at double rate on the 6 bit input  
+6 Bits (4 level) = use 3 line to 2 bit encoders on the analog card to increase the number of analog levels detected.  
+1 Bit per pixel = 1 bit sampling  
 
-### Input Mux
+
+### Input Mux 
 
 _Values: Off / On_
 
 In the 3 BIT board when set to on, a TTL buffer chip is switched into the RGB input path to change the logic thresholds from CMOS to TTL which improves logic level detection with some computers such as the Electron although it is not essential.
+
+### Sync on G/V
 
 In the 6 BIT board when set to on, sync is sourced from the Vsync input rather than the normal sync input. This is primarily to support sync on green with the analog board.
 
