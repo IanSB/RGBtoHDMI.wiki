@@ -498,7 +498,7 @@ The pixel clock is multipled by the above values to set the master sampling cloc
 This also changes the range of the sampling phase which will be from 0 to one less than the multiplier value.  
 Increasing the multiplier increases the sampling accuracy and reduces jitter but setting it to too high a value will overclock the CPLD and cause it to malfunction. Generally the the value of the pixel clock times the multiplier value should be kept below around 150Mhz.
 
-### Delay
+### Pixel H Offset
 
 _Values: 0 to 15_  
 
@@ -623,6 +623,12 @@ _Values: 0-15_
 This adjusts the video sampling point and it can be changed to eliminate any noise in the video signal.
 This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
 
+### Pixel H Offset
+
+_Values: 0 to 15_  
+
+Adjusts the fine horizontal position of the capture area that has been set in the Geometry menu. 
+ 
 ### Filter Y
 
 _Values: Off /On_
@@ -658,17 +664,19 @@ Sync Tip Clamping clamps the incoming Y signal to the bottom of the sync pulse
 Back Porch Clamping clamps the incoming Y signal to the back porch level.  
 The Auto option automatically selects the right length of back porch for the current sample clock.
 
-### Delay
-
-_Values: 0 to 15_  
-
-Adjusts the fine horizontal position of the capture area that has been set in the Geometry menu.  
-
 ### Sync on Y/V
 
 _Values: Off / On_
 
 Used to change the behaviour of the DAC-E: Y/V Sync setting (see below)
+
+### Sample Mode
+
+_Values: 6 Bits Per Pixel / 6 Bits (4 Level)_
+ 
+Changes the type of sampling:  
+6 Bits Per Pixel = 6 Bit sampling.  
+6 Bits (4 level) = use 3 line to 2 bit encoders on the analog card to increase the number of analog levels detected.  
 
 ### 75R Termination
 
