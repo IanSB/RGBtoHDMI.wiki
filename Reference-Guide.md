@@ -527,23 +527,27 @@ In the 3 BIT board when set to on, a TTL buffer chip is switched into the RGB in
 
 ### Sync on G/V
 
-In the 6 BIT board when set to on, sync is sourced from the Vsync input rather than the normal sync input. This is primarily to support sync on green with the analog board.
+In the 6-12 BIT board when set to on, sync is sourced from the Vsync input rather than the normal sync input. This is primarily to support sync on green with the analog board.
 
 ## Sampling Menu (6 BIT RGB analog inputs)
 
 When the analog addon board is fitted, the following additional "DAC" menu options are displayed:
 [[images/reference/sampling_analog_rgb.png]]
-The DACs are used to set the thresholds for comparators which allow 3 levels of RGB to be discriminated  
+The DACs are used to set the thresholds for comparators which allow 3 levels of RGB to be discriminated
+  
+### 75R Termination
 
-### Input Coupling:
+_Values: Off / On_
 
-_Values DC/High Impedance / AC/High Impedance / DC/75R Termination / AC/75R Termination_
+Switches 75 Ohm termination off or on
+
+### G Coupling:
+
+_Values DC / AC With Clamp_
 
 Changes the way the analog input is handled:  
-DC/High Impedance = the G signal is DC coupled and all RGB inputs are high impedance.  
-AC/High Impedance = the G signal is AC coupled via a capacitor and clamp circuit. All RGB inputs are high impedance.  
-DC/75R Termination = the G signal is DC coupled and all RGB inputs are 75 Ohm terminated.  
-AC/75R Termination = the G signal is AC coupled via a capacitor and clamp circuit. All RGB inputs are 75 Ohm terminated.  
+DC = the G signal is DC coupled.  
+AC With Clamp = the G signal is AC coupled via a capacitor and clamp circuit.  
 Note the R and B signals are always DC coupled. 
 
 Generally, only the DC modes should be used with RGB signals as the AC option is primarily for use with YUV sources.  
@@ -573,18 +577,18 @@ _Values: 0 to 255_
 
 Sets the voltage of the lowest red and blue levels above black
 
-### DAC-E: G/V Sync
-
-_Values: 0 to 255_  
-
-Sets the voltage of the Vsync input which is also connected to the green signal.    
-If Input Mux is set to "on" (see above) this can be used to detect sync on green.
-
-### DAC-F: Sync
+### DAC-E: Sync
 
 _Values: 0 to 255_  
 
 Sets the voltage threshold of the sync input
+
+### DAC-F: G/V Sync
+
+_Values: 0 to 255_  
+
+Sets the voltage of the Vsync input which is also connected to the green signal.    
+If Sync on G/V is set to "on" (see above) this can be used to detect sync on green.
 
 ### DAC-G: G Clamp
 
@@ -610,7 +614,7 @@ Selecting "Set Delay" reduces the capture area to the minimum values and you can
 
 This setting is automatically returned to "Normal" when you leave the sampling menu.
 
-### Offset
+### Sampling Phase
 
 _Values: 0-15_
 
@@ -622,12 +626,6 @@ This value is automatically set by using the "Auto Calibrate Video Sampling" opt
 _Values: Off /On_
 
 Enables noise filtering in the Y channel
-
-### Filter UV
-
-_Values: Off / On_
-
-Enables noise filtering in the U & V channels
 
 ### Subsample UV
 
@@ -664,22 +662,26 @@ _Values: 0 to 15_
 
 Adjusts the fine horizontal position of the capture area that has been set in the Geometry menu.  
 
-### Input Mux
+### Sync on Y/V
 
 _Values: Off / On_
 
 Used to change the behaviour of the DAC-E: Y/V Sync setting (see below)
 
-### Input Coupling:
+### 75R Termination
 
-_Values DC/High Impedance / AC/High Impedance / DC/75R Termination / AC/75R Termination_
+_Values: Off / On_
+
+Switches 75 Ohm termination off or on
+
+### Y Coupling:
+
+_Values DC / AC With Clamp_
 
 Changes the way the analog input is handled:  
-DC/High Impedance = the Y signal is DC coupled and all YUV inputs are high impedance.  
-AC/High Impedance = the Y signal is AC coupled via a capacitor and clamp circuit. All YUV inputs are high impedance.  
-DC/75R Termination = the Y signal is DC coupled and all YUV inputs are 75 Ohm terminated.  
-AC/75R Termination = the Y signal is AC coupled via a capacitor and clamp circuit. All YUV inputs are 75 Ohm terminated.  
-Note the U and V signals are always DC coupled.  
+DC = the Y signal is DC coupled.  
+AC With Clamp = the Y signal is AC coupled via a capacitor and clamp circuit.  
+Note the U and V signals are always DC coupled. 
 
 If AC coupling is selected, the Clamp type and DAC-G settings will have to be adjusted appropriately.  
 
@@ -707,19 +709,19 @@ _Values: 0 to 255_
 
 Sets the voltage of the lowest U and V levels
 
-### DAC-E: Y/V Sync
+### DAC-E: Sync
+
+_Values: 0 to 255_
+
+Sets the voltage threshold of the sync input
+
+### DAC-F: Y/V Sync
 
 _Values: 0 to 255_  
 
 Sets the voltage of the Vsync input which is also connected to the Y signal.  
-When Input Mux is set to off, this is used to discriminate the Vsync signal on 6847 sources.  
-When Input Mux is set to on, this switches the Y input from 3 levels to 4 levels and the value is used to set the threshold for the middle Y level.  
-
-### DAC-F: Sync
-
-_Values: 0 to 255_  
-
-Sets the voltage threshold of the sync input
+When Sync on Y/V is set to off, this is used to discriminate the Vsync signal on 6847 sources.  
+When Sync on Y/V is set to on, sync is detected from the Y input
 
 ### DAC-G: Y Clamp
 
