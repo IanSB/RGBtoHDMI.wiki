@@ -72,7 +72,7 @@ If this is the first time powering up a newly built board you will be presented 
   
 For more details see [[CPLD Programming]]
 
-Once the CPLD has been programmed, after a few seconds you should see the startup screen of your computer, however it may be jittery in the wrong colours or rolling as the profile will not have been setup yet:  
+Once the CPLD has been programmed, after a few seconds you should see the startup screen of your computer, however it may be jittery, have wrong colours or rolling as the profile will not have been setup yet:  
 
 [[images/quick_start/startup.png]]
 
