@@ -492,6 +492,8 @@ _Values: x6, x8, x12, x16_
 With the RGB CPLD:  
 _Values: x3, x4, x6, x8, x10, x12, x14, x16_
 
+With the YUV CPLD the multiplier is fixed at x8
+
 The pixel clock is multipled by the above values to set the master sampling clock.  
 This also changes the range of sampling offsets which will be from 0 to one less than the multiplier value.  
 Increasing the multiplier increases the sampling accuracy and reduces jitter but setting it to too high a value will overclock the CPLD and cause it to malfunction. Generally the the value of the pixel clock times the multiplier value should be kept below around 150Mhz.
