@@ -52,11 +52,11 @@ Long press = Calibrate sampling position
 
 When the menu is on screen:
 
-SW1: Select menu option or enter editing mode for the selected parameter
-SW2: Cursor Down or increase selected parameter
-SW3: Cursor Up of decrease selected parameter
+SW1: Select menu option or enter editing mode for the selected parameter  
+SW2: Cursor Down or increase selected parameter  
+SW3: Cursor Up of decrease selected parameter  
 
-Pressing SW2 and SW3 together will take a screencap with the menu on screem
+Pressing SW2 and SW3 together will take a screencap with the menu on screen  
 
 ### Powering On
 
@@ -96,8 +96,8 @@ Start by pressing SW1 to bring up the Main Menu:
 
 [[images/quick_start/capture1.png]]
 
-By default the BBC CPLD is installed and this has some additional features to capture the BBC's teletext mode 7. It will also work with a small number of additional RGB computers which overlap with the RGB CPLD so you can use either CPLD for those.  
-The RGB CPLD supports computers with an RGB output including the IBM PC and compatibles but excluding the BBC micro.  
+By default the BBC CPLD is installed and this has some additional features to capture the BBC's teletext mode 7. It will also work with a number of additional RGB computers which overlap with the RGB CPLD so you can use either CPLD for those.  
+The RGB CPLD supports additional computers with an RGB output including the IBM PC and compatibles but excluding the BBC micro.  
 The YUV CPLD supports computers with a YUV output or a monochrome composite output such as Tandy Color Computer or Apple II  
 
 Currently supported computers:
@@ -186,10 +186,18 @@ YUV mode also supports the following but they are experimental and also require 
 * SpectraVideo_328
 * TI994a (PAL version only with YUV output)
 
+To select a different CPLD, select the "Update CPLD Menu" and then select the appropriate CPLD.  
 
-To select a different CPLD, select the Info sub-menu, select the "Update CPLD Menu" and then select the appropriate CPLD.  
- 
-All of the remaining settings you need to change are located on the Main Menu.  
+### Selecting a Profile
+
+Once you have programmed the appropriate CPLD, you need to select the profile for your computer:
+
+Each "Profile" optimises the system for a particular source (e.g. a BBC Micro or a ZX81). When you select a Profile, many of the settings on the other menus (especially Geometry and Sampling) will change to reflect the video format of that source. This allows the user to quickly configure the system, without needing to understand the technical details of each system.
+
+Choose the profile that matches your system:
+[[images/quick_start/capture6.png]]
+
+
 
 ### Configuring the Resolution setting
 
@@ -270,34 +278,6 @@ The Auto option will normally select "Integer / Sharp" unless there isn't a good
 This can, however, make the BBC's MODE 7 look slightly jagged, so if you prefer a more authentic look, then change the scaling setting to Integer/Soft:
 [[images/quick_start/capture5.png]]
 
-### Selecting a Profile
-
-Each "Profile" optimises the system for a particular source (e.g. a BBC Micro or a ZX81). When you select a Profile, many of the settings on the other menus (especially Geometry and Sampling) will change to reflect the video format of that source. This allows the user to quickly configure the system, without needing to understand the technical details of each system.
-
-Currently we have profiles covering the following systems:
-
-BBC CPLD:
-* Amstrad CPC
-* Atom
-* BBC Micro
-* Camputers Lynx
-* Colour Genie
-* Dragon 32
-* Electron
-* IBM PC - MGA
-* IBM PC - CGA
-* IBM PC - EGA (Also EGA+ VGA style resolutions)
-* Ohio Superboard
-* Oric/Atmos
-* QL
-* Spectrum
-* Tandy Color Computer
-* UK101
-* ZX80
-* ZX81
-
-Choose the profile that matches your system:
-[[images/quick_start/capture6.png]]
 
 ### Rebooting
 
