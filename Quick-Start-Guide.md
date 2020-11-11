@@ -74,7 +74,7 @@ For more details see [[CPLD Programming]]
 
 Once the CPLD has been programmed, after a few seconds you should see the startup screen of your computer, however it may be jittery in the wrong colours or rolling as the profile will not have been setup yet:  
 
-[[images/quick_start/capture0.png]]
+[[images/quick_start/startup.png]]
 
 There is a slight possibility that you will get no output at all including no menus because the EDID erroneously indicates the monitor supports 50Hz and you have connected a 50Hz source. If that happens you should hold down SW1 during power up/reset to disable 50Hz support until you can set the resolution setting correctly (see below).
 
@@ -94,7 +94,7 @@ Note, depending on which way you hold your RGBtoHDMI, the default button assignm
 
 Start by pressing SW1 to bring up the Main Menu:
 
-[[images/quick_start/capture1.png]]
+[[images/quick_start/menu.png]]
 
 By default the BBC CPLD is installed and this has some additional features to capture the BBC's teletext mode 7. It will also work with a number of additional RGB computers which overlap with the RGB CPLD so you can use either CPLD for those.  
 The RGB CPLD supports additional computers with an RGB output including the IBM PC and compatibles but excluding the BBC micro.  
@@ -188,6 +188,10 @@ YUV mode also supports the following but they are experimental and also require 
 
 To select a different CPLD, select the "Update CPLD Menu" and then select the appropriate CPLD.  
 
+[[images/quick_start/cpld1.png]]
+[[images/quick_start/cpld2.png]]
+
+
 ### Selecting a Profile
 
 Once you have programmed the appropriate CPLD, you need to select the profile for your computer:
@@ -195,7 +199,7 @@ Once you have programmed the appropriate CPLD, you need to select the profile fo
 Each "Profile" optimises the system for a particular source (e.g. a BBC Micro or a ZX81). When you select a Profile, many of the settings on the other menus (especially Geometry and Sampling) will change to reflect the video format of that source. This allows the user to quickly configure the system, without needing to understand the technical details of each system.
 
 Choose the profile that matches your system:
-[[images/quick_start/capture6.png]]
+[[images/quick_start/profile.png]]
 
 
 
@@ -203,7 +207,7 @@ Choose the profile that matches your system:
 
 The "Resolution" setting controls the video format (resolution and refresh rate) the Pi outputs to your monitor.
 
-[[images/quick_start/capture2.png]]
+[[images/quick_start/resolution.png]]
 
 The resolution setting is set to "Default@EDID" on first power up and in many cases it can be left on that setting. 
  
@@ -215,7 +219,7 @@ If your monitor doesn't indicate 50Hz support then the output will remain at 60H
 
 However many monitors will actually support 50Hz even though their EDID indicates otherwise so if you are using a 50Hz source computer the first thing to do is select the "Test Monitor for 50Hz support" option:  
 
-[[images/quick_start/capture3.png]]
+[[images/quick_start/test.png]]
 
 This option will only work if you have a 50Hz source connected and you will get an error message if you have a 60Hz source connected.  
 
@@ -271,20 +275,16 @@ The actual re-scaling is performed by the GPU on the Pi, which supports several 
 
 The default scaling setting is "Auto" and the currently auto selected scaling option is displayed in brackets after the "Auto".  
 
-[[images/quick_start/capture4.png]]
+[[images/quick_start/scaling.png]]
 
 The Auto option will normally select "Integer / Sharp" unless there isn't a good integer relationship between the source resolution and the monitor resolution, in which case it will select "Interpolate 4:3 / Soft".  
-
-This can, however, make the BBC's MODE 7 look slightly jagged, so if you prefer a more authentic look, then change the scaling setting to Integer/Soft:
-[[images/quick_start/capture5.png]]
-
 
 ### Rebooting
 
 After changing the Resolution and/or Scaling settings, you need to allow the system to reboot for these changes to take effect.
 
 This will happen automatically when you exit the Main Menu by selecting the Return option:
-[[images/quick_start/capture7.png]]
+[[images/quick_start/return.png]]
 
 If for some reason you end up with a blank screen (because the resolution you chose was not compatible with your monitor), you can restore the default Resolution by holding down the Menu button (SW1) as the Pi boots. Hold the button down until you see a text message indicating recovery mode, then release it.
 
@@ -294,21 +294,21 @@ Once the system has rebooted, there is one final step you should perform: Auto C
 
 This is best performed in the highest resolution mode, with a reasonable about of text on the screen:
 
-[[images/quick_start/capture8.png]]
+[[images/quick_start/cal1.png]]
 
 Bring up the main menu again and select the Auto Calibration option:
 
-[[images/quick_start/capture9.png]]
+[[images/quick_start/cal2.png]]
 
 Note: On most systems you only need to perform Auto Calibration once. However, on the Beeb, you should perform Auto Calibration twice: once in MODE 0 (or 3), and again in MODE 7. This is because MODE 7 use different pixel clock to the other modes.
 
 ### Saving the Configuaration
 
 After performing Auto Calibration, or indeed after changing any other settings, you need to select the "Save Configuration" option to make the changes permenant:
-[[images/quick_start/capture10.png]]
+[[images/quick_start/save.png]]
 
 Finally, select Return to close the menu:
-[[images/quick_start/capture11.png]]
+[[images/quick_start/return.png]]
 
 ### Further Customizations
 
@@ -319,12 +319,6 @@ If you make additional changes, and you want these to be permenant, then you nee
 Note: The "Save Configuration" action applies only to the current profile. If you use several machines (with different profiles) and wanted to enable visible scan lines in all of them, you would need to make the change and repeat "Save Configuration" on each profile in turn. 
 
 If at any time you want to revert back to the original version of the current Profile (with all of your changes removed), then select the "Restore Default Configuration" action. Again, this affects only the current Profile.
-
-### Switching between RGB and YUV mode
-
-You will only be offered profiles that work with the default RGB CPLD. To select YUV profiles (e.g. Atom) you must first reprogram the CPLD to YUV mode as follows:  
-Select the "Info menu", then select the "Update CPLD Menu", finally select the YUV CPLD and click again to confirm programming. After reprogramming, the Pi will reboot and there will now be a different set of profiles that work with the YUV CPLD.  
-To revert back to RGB mode, repeat the above and select the RGB CPLD.
 
 ## Documentation
 
