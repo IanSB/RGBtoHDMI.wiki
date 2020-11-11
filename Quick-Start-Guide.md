@@ -226,7 +226,7 @@ This option will only work if you have a 50Hz source connected and you will get 
 If you get a message indicating 50Hz support is already enabled and the resolution is set to the correct value then you don't need to do anything else and can leave the setting on "Default@EDID"  
 
 If you don't get the above message, follow the on screen instructions to proceed with the test.  
-If you get a stable screen output after the test has run then it means your monitor supports 50Hz even though it's EDID idicates otherwise and you should change the resolution to "Auto@50Hz-60Hz" which will automatically switch the output as appropriate from 60Hz to 50Hz and ignore the EDID setting.  
+If you get a stable screen output after the test has run then it means your monitor supports 50Hz even though it's EDID indicates otherwise and you should change the resolution to "Auto@50Hz-60Hz" which will automatically switch the output as appropriate from 60Hz to 50Hz and ignore the EDID setting.  
 
 Use SW2/SW3 to move the >< cursor down to the Resolution setting:  
 Press SW1 again and use SW2/SW3 to cycle through the possible values to select "Auto@50Hz-60Hz".  
@@ -261,7 +261,7 @@ A number of options are available:
 
 "Integer" scaling will map each input pixel to an integer number of output pixels (e.g. 2x4) and this gives a very sharp image. It may, however, result in black borders around the source image. If there is no suitable integer relationship between the source resolution and the monitor resolution you may end up with a small or distorted image with very large black borders. 
 
-The best results for Integer scaling with BBC, Amstrad CPC or PC computers are obtained with monitors of 1920x1080, 1920x1200 or 1600x1200 resolution. If you are using a monitor with a lower resolution the "Fill 4:3" options are recommended (see below).
+The best results for Integer scaling with BBC, Amstrad CPC or PC computers are obtained with monitors of 1920x1080, 1920x1200 or 1600x1200 resolution. If you are using a monitor with a lower resolution the "Interpolate 4:3" options are recommended (see below).
 
 Integer scaling may be suitable at lower monitor resolutions if you are using a source with a lower resolution like the ZX80/81, Spectrum, Atom or Dragon.
 
