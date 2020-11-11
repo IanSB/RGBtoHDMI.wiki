@@ -105,6 +105,7 @@ Currently supported computers:
 BBC CPLD with digital interface:  
 * Acorn_Atom_TTL
 * Acorn_Electron
+* Acorn Teletext
 * Amiga
 * BBC_24Mhz_Mode_7
 * BBC_Master
@@ -117,7 +118,6 @@ BBC CPLD with digital interface:
 * Oric
 * RML_480Z
 * Sinclair_QL
-* Teletext
 * ZX80
 
 RGB CPLD with digital interface:
@@ -142,6 +142,7 @@ RGB CPLD with digital interface:
 
 BBC CPLD with analog interface:
 * Acorn_Electron
+* Acorn Teletext
 * Amstrad_CPC
 * BBC_24Mhz_Mode_7
 * BBC_Master
@@ -151,7 +152,6 @@ BBC CPLD with analog interface:
 * RML_480Z
 * Sinclair_QL
 * Spectrum_+2A+3
-* Teletext
 
 RGB CPLD with analog interface:
 * Acorn_Electron
@@ -161,7 +161,6 @@ RGB CPLD with analog interface:
 * RML_480Z
 * Sinclair_QL
 * Spectrum_+2A+3
-* Teletext
 
 YUV CPLD with analog interface: (Note the YUV CPLD doesn't work with the digital interface)
 * Acorn_Atom
