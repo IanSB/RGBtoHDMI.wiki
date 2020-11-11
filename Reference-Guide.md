@@ -599,6 +599,7 @@ _Values: 0 to 255_
 The G input is clamped using sync tip clamping in AC coupling mode and this sets the clamping voltage level.  
 For RGB inputs, this is normally set to 0
 
+Unused DAC levels should be set to 255
 
 ## Sampling Menu (6 BIT YUV analog inputs)
 
@@ -739,6 +740,7 @@ _Values: 0 to 255_
 
 The Y input is clamped using sync tip clamping or back porch clamping in AC coupling mode and this sets the clamping voltage level
 
+Unused DAC levels should be set to 255
 
 ## Sampling Menu (Atom)
 
