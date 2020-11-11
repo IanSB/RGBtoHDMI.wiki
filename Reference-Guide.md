@@ -48,13 +48,9 @@ Displays credits
 Selecting will reboot the Pi.  
 Useful if the hat is plugged into a Pi which doesn't have the reset header fitted or available
 
-### Update CPLD Menu
-Allows the CPLD to be reprogrammed
-[[images/reference/info_update_cpld.png]]
-
-## Preferences Menu
-Sets user preferences
-[[images/reference/preferences.png]]
+## Palette Menu
+Sets palette preferences
+[[images/reference/palette.png]]
 
 ### Palette
 
@@ -84,6 +80,12 @@ _Values: Off / In Band Commands / NTSC Artifacting_
 In Band Commands allows the computer to reprogram the palette by sending special pixel combinations.  
 NTSC Artifacting simulates the false colour effects used on NTSC systems to generate colour from a monochrome source.  
 The above options are still under development.
+
+## Preferences Menu
+
+Sets user preferences
+
+[[images/reference/preferences.png]]
 
 ### Scanlines
 
@@ -685,4 +687,8 @@ _Values: Off / On_
 
 Enables noise filtering in the U & V channels
 
+
+### Update CPLD Menu
+Allows the CPLD to be reprogrammed
+[[images/reference/info_update_cpld.png]]
 
