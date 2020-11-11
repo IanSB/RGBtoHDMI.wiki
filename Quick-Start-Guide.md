@@ -72,19 +72,18 @@ If this is the first time powering up a newly built board you will be presented 
   
 For more details see [[CPLD Programming]]
 
-Once the CPLD has been programmed, after about two seconds you should see the normal startup screen of your computer:  
+Once the CPLD has been programmed, after a few seconds you should see the startup screen of your computer, however it may be jittery in the wrong colours or rolling as the profile will not have been setup yet:  
 
 [[images/quick_start/capture0.png]]
 
-There is a slight possibility that you will get no output because the EDID erroneously indicates the monitor supports 50Hz and you have connected a 50Hz source. If that happens you should hold down SW1 during power up/reset to disable 50Hz support until you can set the resolution setting correctly (see below).
-
-Don't worry at this stage if the image is a bit fuzzy or jittery, we'll address that shortly.
+There is a slight possibility that you will get no output at all including no menus because the EDID erroneously indicates the monitor supports 50Hz and you have connected a 50Hz source. If that happens you should hold down SW1 during power up/reset to disable 50Hz support until you can set the resolution setting correctly (see below).
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings:
 - the CPLD type (BBC, RGB or YUV)
+- the Profile for the source system (the default is the BBC Micro profile)
+and optionally:
 - the output Resolution that best matches the monitor you are using
 - the Scaling option (this impacts image quality)
-- the Profile for the source system (the default is the BBC Micro profile)
 
 This is done through a series of on-screen menus operated by the three buttons on the "Hat":
 * a Menu/Select button (SW1)
@@ -97,9 +96,96 @@ Start by pressing SW1 to bring up the Main Menu:
 
 [[images/quick_start/capture1.png]]
 
-By default the BBC CPLD is installed and this has some additional features to capture the BBC's teletext mode 7. It will also work with a small number of additional RGB computers which will also work with the RGB CPLD.  
+By default the BBC CPLD is installed and this has some additional features to capture the BBC's teletext mode 7. It will also work with a small number of additional RGB computers which overlap with the RGB CPLD so you can use either CPLD for those.  
 The RGB CPLD supports computers with an RGB output including the IBM PC and compatibles but excluding the BBC micro.  
 The YUV CPLD supports computers with a YUV output or a monochrome composite output such as Tandy Color Computer or Apple II  
+
+Currently supported computers:
+
+BBC CPLD with digital interface:  
+* Acorn_Atom_TTL
+* Acorn_Electron
+* Amiga
+* BBC_24Mhz_Mode_7
+* BBC_Master
+* BBC_Micro
+* BBC_NuLA_3bpp_Mode7
+* BBC_NuLA_12bpp_Mode7
+* Camputers_Lynx
+* Communicator
+* Communicator_Mode7
+* Oric
+* RML_480Z
+* Sinclair_QL
+* Teletext
+* ZX80
+
+RGB CPLD with digital interface:
+* Acorn_Atom_TTL
+* Acorn_Electron
+* Amiga
+* Aquarius
+* Atari_ST
+* Camputers_Lynx
+* Colour_Genie
+* Commodore_128-80col
+* Oak_OTIVGA
+* Olivetti Prodest-PC1
+* Oric
+* RML_480Z
+* Sinclair_QL
+* Spectrum_128_+2
+* Standard_PC
+* Tandy_1000
+* Tseng_ET3000AX
+* ZX80
+
+BBC CPLD with analog interface:
+* Acorn_Electron
+* Amstrad_CPC
+* BBC_24Mhz_Mode_7
+* BBC_Master
+* BBC_Micro
+* Camputers_Lynx
+* Oric
+* RML_480Z
+* Sinclair_QL
+* Spectrum_+2A+3
+* Teletext
+
+RGB CPLD with analog interface:
+* Acorn_Electron
+* Amstrad_CPC
+* Camputers_Lynx
+* Oric
+* RML_480Z
+* Sinclair_QL
+* Spectrum_+2A+3
+* Teletext
+
+YUV CPLD with analog interface: (Note the YUV CPLD doesn't work with the digital interface)
+* Acorn_Atom
+* Acorn_System_5
+* Apple_II
+* Atari_800 (requires c0pperdragon's YUV interface)
+* Commodore_64 (requires c0pperdragon's YUV interface)
+* Dragon
+* Jupiter_ACE_Composite
+* Nascom_II
+* Spectrum_48K (No bright colours)
+* Superboard_II
+* Tandy_CoCo_1-2
+* TRS_80
+* UK_101
+* ZX80_Composite
+* ZX81_Composite
+
+YUV mode also supports the following but they are experimental and also require U7 fitted to the analog interface
+* Colecovision
+* Sega_SC3000
+* SpectraVideo_328
+* TI994a (PAL version only with YUV output)
+
 
 To select a different CPLD, select the Info sub-menu, select the "Update CPLD Menu" and then select the appropriate CPLD.  
  
