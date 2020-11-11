@@ -83,10 +83,15 @@ All the above allow the output image to be adjusted
 _Values: Off / In Band Commands / CGA NTSC Artifact / Mono NTSC Artifact / Auto NTSC Artifact / PAL Artifact / Atari GTIA_
 
 In Band Commands allows the computer to reprogram the palette by sending special pixel combinations.  
-NTSC Artifacting simulates the false colour effects used on NTSC systems to generate colour from a monochrome source. The Auto option detects the colour burst to turn artifacting on and off.
-PAL Artifact - not implemented yet
-Atari GTIA - decodes 256 Atari colours from c0pperdragons's YUV converter  
-The above options are still under development.
+
+NTSC Artifacting simulates the false colour effects used on NTSC systems to generate colour from a monochrome source.  
+The Auto option detects the colour burst to turn artifacting on and off.  
+
+PAL Artifact - not implemented yet  
+
+Atari GTIA - decodes 256 Atari colours from c0pperdragons's YUV converter 
+  
+The above options are still under development.  
 
 ### NTSC Artifact Colour
 
@@ -461,11 +466,11 @@ This setting is automatically returned to "Normal" when you leave the sampling m
 
 ### Sampling Phase
 
-_Values: 0-5 or 0-7_
+_Values: 0-X_
 
 This adjusts the video sampling point and it can be changed to eliminate any noise in the video signal.
 This value is automatically set by using the "Auto Calibrate Video Sampling" option in the main menu or using the shortcut calibration on the one of the buttons.
-The range (0-5 or 0-7) depends on the Divider setting below.
+The range depends on the Clock Multiplier setting below.
 
 ### A-F Phase
 
@@ -488,7 +493,8 @@ With the RGB CPLD:
 _Values: x3, x4, x6, x8, x10, x12, x14, x16_
 
 The pixel clock is multipled by the above values to set the master sampling clock.  
-This also changes the range of sampling offsets which will be from 0 to one less than the multiplier value.
+This also changes the range of sampling offsets which will be from 0 to one less than the multiplier value.  
+Increasing the multiplier increases the sampling accuracy and reduces jitter but setting it to too high a value will overclock the CPLD and cause it to malfunction. Generally the the value of the pixel clock times the multiplier value should be kept below around 150Mhz.
 
 ### Delay
 
