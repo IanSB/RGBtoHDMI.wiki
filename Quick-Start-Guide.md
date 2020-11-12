@@ -58,6 +58,24 @@ SW3: Cursor Up of decrease selected parameter
 
 Pressing SW2 and SW3 together will take a screencap with the menu on screen  
 
+### Single Button Mode
+
+The software can be switched into single button menu operation and this is primarily for use with c0pperdragon's internal Amiga upgrade so only the HDMI connector and a single button have to be routed ouside of the case.  
+This operates as follows:
+
+SW1:  
+Short press = Screen capture (File is written to SD card)   
+Long press = Call up menu
+
+When in the menu:
+ 
+Short press = Cursor Down or increase selected parameter  
+Long press = Select menu option or enter editing mode for the selected parameter  
+
+An additional menu option at the bottom of the main menu called "Button Reverse" is available and enabling that reverses the direction of the short press.
+
+This option is tedious to use for anything complicated but does allow adjustment of every parameter from a single button.
+
 ### Powering On
 
 :warning: When using RGBtoHDMI with a BBC or Atom, the Pi is powered by the RGBtoHDMI adapter (which is powered by the Beeb/Atom). Do not power the Pi from a separate power supply.
