@@ -9,7 +9,7 @@ This is the initial menu displayed when the menu button is pressed and can be us
 
 
 ## Info Menu
-This menu allows various information to be displayed and also allows rebooting and programming of the CPLD.
+This menu allows various information to be displayed and also allows rebooting.
 
 [[images/reference/info.png]]
 
