@@ -14,7 +14,7 @@ Construction (older designs)
 * [[Bill of Materials (Atom Board)]]
 * [[Assembly Notes (Atom Board)]]
 
-User Documenataion
+User Documentation
 * [[Quick Start Guide]]
 * [[Reference Guide]]
 * [[Hardware Guide]]
