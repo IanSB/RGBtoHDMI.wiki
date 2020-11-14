@@ -308,7 +308,7 @@ If for some reason you end up with a blank screen (because the resolution you ch
 
 ### Auto Calibration
 
-Once the system has rebooted, there is one final step you should perform: Auto Calibration. This optimizes the pixel sampling for the exact timing of your particular computer.
+Once the system has rebooted, there is one final step you should perform: Auto Calibration. This optimises the pixel sampling for the exact timing of your particular computer.
 
 This is best performed in the highest resolution mode, with a reasonable about of text on the screen:
 
