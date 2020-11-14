@@ -8,6 +8,8 @@ An addon analog interface is available for the 6 bit version of the converter to
 
 One unusual feature of the converter is optional integer scaling where one original pixel on the computer is scaled to an exact number of lcd pixels without using any interpolation filtering. This results in the low resolution output from real hardware looking as clean and sharp as sources output at the native resolution of the lcd (see the gallery for examples) although you can use filtering if you prefer.
 
+Due to the way the video is sampled and re-quantised, when everything is setup correctly the output is totally noise free even when passing through an analog stage and it effectively makes the output of real hardware look like it is coming from an emulator.
+
 RGBtoHDMI integer scaling output:
 [[images/integer.jpg]]
 
@@ -22,7 +24,8 @@ Typical output from other scalers that have interpolation filtering:
 
 ## Purchasing
 
-RGBtoHDMI is currently a DIY project although a small manufacturing run is being investigated.
+RGBtoHDMI is primarily a DIY project although small manufacturing runs have been made and are available from here:  
+https://stardot.org.uk/forums/viewtopic.php?f=8&t=20404
 
 ## Support
 
