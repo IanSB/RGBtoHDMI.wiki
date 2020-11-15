@@ -8,7 +8,7 @@ These boards are not essential as you can connect directly to the 12 way header 
 
 The latest gerbers are here:
 - [3 bit TTL](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_Extender_3_bit_buffer/V1/manufacturing/TTL_buffer-issue1.zip)
-- [PC EGA/CGA/MDA TTL](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_Extender_PC_buffer/V2/manufacturing/PC-buffer.zip)
+- [PC EGA/CGA/MDA TTL](https://github.com/hoglet67/RGBtoHDMI/blob/dev/kicad_Extender_PC_buffer\V2\manufacturing/PC-buffer.zip)
 - [6 bit TTL](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_Extender_6_bit_buffer/V1/manufacturing/buffer-6bit-issue1.zip)
 - [8 bit TTL](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_Extender_8_bit_buffer/V1/manufacturing/buffer-8bit-issue1.zip)
 
