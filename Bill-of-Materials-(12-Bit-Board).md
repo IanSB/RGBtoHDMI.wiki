@@ -15,7 +15,7 @@ The latest gerbers are here:
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| 1K 0805 Resistor | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 5 or 6 off | R1-5, R7| 50 | |
+| 1K 0805 Resistor | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 6 off | R1-5, R7| 50 | |
 |Bourns 4606X-101-472LF 4K7 x 5 Resistor Network | [Farnell 9356240](https://uk.farnell.com/bourns/4606x-101-472lf/resistor-network-4k7/dp/9356240) | 3 off | RN1-3 | 1 |  |
 ## Capacitors
 
