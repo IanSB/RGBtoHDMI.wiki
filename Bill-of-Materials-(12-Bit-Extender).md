@@ -17,7 +17,7 @@ The latest gerbers are here:
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| Schottky diode MBR130LSFT1G  |[Farnell 2463407](https://uk.farnell.com/on-semiconductor/mbr130lsft1g/rectifier-1a-30v-sod-123fl/dp/2463407) | 1 off | D1 | 5 | SOD-123FL package. Alternatively bypass using the solder bridge|
+| Schottky diode MBR130LSFT1G  |[Farnell 2463407](https://uk.farnell.com/on-semiconductor/mbr130lsft1g/rectifier-1a-30v-sod-123fl/dp/2463407) | 1 off | D1 | 5 | SOD-123FL package. Alternatively bypass using the solder bridge JP5|
 | Samtec SSW-106-02-T-D-RA 2x6 way 0.1" female right angle PCB Header | [Farnell 2779580](https://uk.farnell.com/samtec/ssw-106-02-t-d-ra/connector-rcpt-12pos-2row-2-54mm/dp/2779580) | 1 off | P1 | 1 | 
 | Samtec TLW-104-06-T-S 1x4 way male header |  [RS 198-2815](https://uk.rs-online.com/web/p/pcb-headers/1982815) | 1 off | P2 | 1 | Long side of pins goes in PCB |
 | Samtec TLW-101-06-T-S 1x1 way male header |  [RS 198-2806](https://uk.rs-online.com/web/p/pcb-headers/1982806) | 2 off | P6, P7  | 1 |P6 & P7 should be trimmed flush with the plastic to act as support/spacers (see photo)|
