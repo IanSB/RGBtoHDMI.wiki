@@ -3,7 +3,7 @@
 There are currently three different versions of RGBtoHDMI:
 - the 3-Bit board (designed by Hoglet, originally called the Beeb board)
 - the Atom board (designed by Hoglet)
-- the 6-bit board (designed by IanB)
+- the 6-12 bit boards (designed by IanB)
 
 All of these use a CPLD (a Xilinx XC9572XL) which needs programming before the system will function.
 
