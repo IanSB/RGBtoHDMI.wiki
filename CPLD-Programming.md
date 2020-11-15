@@ -7,7 +7,7 @@ There are currently three different versions of RGBtoHDMI:
 
 All of these use a CPLD (a Xilinx XC9572XL) which needs programming before the system will function.
 
-The latest version of the 6-Bit board allows the Pi to program the CPLD, so no additional programming hardware is required. This is the preferred route.
+The latest version of the 6-12 Bit boards allows the Pi to program the CPLD, so no additional programming hardware is required. This is the preferred route.
 
 The original Atom and 3-Bit boards required an external programmer to program the CPLD (after the board was assembled). But they can be modified (with the addition of 4 wires) to support Pi based programming.
 
