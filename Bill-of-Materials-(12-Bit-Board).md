@@ -1,6 +1,6 @@
 ## Introduction
 
-This page lists the parts needed for the Six Bit (Issue 2) or 6/8 Bit (Issue 3) version of RGBtoHDMI (by IanB)
+This page lists the parts needed for the 12 Bit (Issue 4) version of RGBtoHDMI (by IanB)
 
 The latest schematics are here:
 - [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/Kicad_6Bit/v4/rgb-to-hdmi.pdf)
@@ -9,7 +9,7 @@ The latest schematics are here:
 The latest gerbers are here:
 - [Issue 4 12bit gerber](https://github.com/hoglet67/RGBtoHDMI/blob/master/Kicad_6Bit/v4/manufacturing/rgb-to-hdmi-Issue4.zip)
 
-[[images/6bit.jpg]]
+[[images/12bit.jpg]]
 
 ## Resistors
 
