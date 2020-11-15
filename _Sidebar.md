@@ -4,6 +4,7 @@ Construction (current designs)
 
 * [[Bill of Materials (12-Bit Board)]]
 * [[Bill of Materials (Analog Board)]]
+* [[Bill of Materials (12-Bit Extender Board)]]
 * [[Bill of Materials (TTL Buffer Boards)]]
 * [[Bill of Materials (Pi Zero)]]
 * [[CPLD Programming]]
