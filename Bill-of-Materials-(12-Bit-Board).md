@@ -57,7 +57,8 @@ Notes:
 
 | Part Description | Supplier | Quantity |  Min Order | Notes |
 | ---------------- | -------- | -------- | ---------  | ----- |
-|OPTION A: 10 way cable mounting IDC socket with strain relief | [Farnell 2215247](https://uk.farnell.com/amphenol/t812110a101ceu/socket-idc-s-relief-2-54mm-10way/dp/2215247) | 1 off | 1 | Use if 6 bit header fitted|
-|OPTION B: 12 way cable mounting IDC socket with strain relief | [Farnell 2215248](https://uk.farnell.com/amphenol/t812112a101ceu/socket-idc-s-relief-2-54mm-12way/dp/2215248) | 1 off | 1 | Use if 8 bit header fitted|
-| 10 way IDC cable |  [Farnell 2628362](https://uk.farnell.com/pro-power/r2651dtsy10sc85/ribbon-cable-10-core-28awg-per/dp/2628362)| 1m | 1m | 50cm or less recommended, 1m max | 
-| 6 way DIN plug | [CPC CN00039](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=CN00039&storeId=10180) | 1 off | 1 |
+|12 way cable mounting IDC socket with strain relief | [Farnell 2215248](https://uk.farnell.com/amphenol/t812112a101ceu/socket-idc-s-relief-2-54mm-12way/dp/2215248) | 1 off | 1 | Use if 8 bit header fitted|
+| 16 way IDC cable |  [Farnell 2628364](https://uk.farnell.com/pro-power/r2651dtsy16sc85/ribbon-cable-16-core-28awg-per/dp/2628364)| 1m | 1m | 50cm or less recommended, 1m max | 
+| 6 way DIN plug | [CPC CN00039](https://cpc.farnell.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&langId=69&urlRequestType=Base&partNumber=CN00039&storeId=10180) | 1 off | 1 | For BBC Micro |
+| 9 Way D Type IDC plug |  [Farnell 1099298](https://uk.farnell.com/multicomp/8fsm09p-30n1-fec/plug-idc-d-unthreaded-9way/dp/1099298) | | 1 | For PC (plug) |
+| 9 Way D Type IDC socket |  [Farnell 1099302](https://uk.farnell.com/multicomp/8fsm09s-30n4-fec/connector-d-sub-receptacle-idc/dp/1099302)| | 1 | Alt For PC (socket)|
