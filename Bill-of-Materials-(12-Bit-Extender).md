@@ -10,7 +10,7 @@ The latest gerbers are here:
 
 
 
-[[images/12bitadapter.jpg]]
+[[images/12bitextender.jpg]]
 
 
 ## 12 bit extender parts
