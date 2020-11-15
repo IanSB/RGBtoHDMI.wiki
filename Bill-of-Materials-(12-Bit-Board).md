@@ -15,10 +15,8 @@ The latest gerbers are here:
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| 1K 0805 Resistor | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 5 or 6 off | R1-5, R7| 50 | R7 for 6/8 BIT ISSUE 3 BOARD ONLY (Should be installed to indicate full 8 bit header fitted)|
-| 10K 0805 Resistor | [RS 740&#8209;9072](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409072) | 1 off | R6 | 50 |
-| OPTION A: Bourns 4605X-101-472LF 4K7 x 4 Resistor Network | [Farnell 9356100](https://uk.farnell.com/bourns/4605x-101-472lf/resistor-network-4k7/dp/9356100) | 2 off | RN1-2 | 1 | SIX BIT ISSUE 2 BOARD ONLY|
-| OPTION B: Bourns 4606X-101-472LF 4K7 x 5 Resistor Network | [Farnell 9356240](https://uk.farnell.com/bourns/4606x-101-472lf/resistor-network-4k7/dp/9356240) | 2 off | RN1-2 | 1 | 6/8 BIT ISSUE 3 BOARD ONLY (Must be fitted even if fitting 6 bit header on 8 bit board)|
+| 1K 0805 Resistor | [RS 740&#8209;9063](https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/7409063) | 5 or 6 off | R1-5, R7| 50 | |
+|Bourns 4606X-101-472LF 4K7 x 5 Resistor Network | [Farnell 9356240](https://uk.farnell.com/bourns/4606x-101-472lf/resistor-network-4k7/dp/9356240) | 3 off | RN1-3 | 1 |  |
 ## Capacitors
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
@@ -38,14 +36,12 @@ The latest gerbers are here:
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
 | 2x20 way 0.1" female PCB header | [Farnell&nbsp;2827916](https://uk.farnell.com/wurth-elektronik/61304021821/connector-rcpt-40pos-2row-2-54mm/dp/2827916) | 1 off | P1 | 1 | 
-| OPTION A: Samtec TSW-105-08-L-D-RA 2x5 way 0.1" male right angle PCB Header| [RS 767-0915](https://uk.rs-online.com/web/p/pcb-headers/7670915)| 1 off | P2 | 1 | Fit on 6/8 Bit Issue 3 Board for 6 bit support. Always fit on Six Bit Issue 2 Board. |
-| OPTION B: Samtec TSW-106-08-L-D-RA 2x6 way 0.1" male right angle PCB Header| [RS 767-0934](https://uk.rs-online.com/web/p/pcb-headers/7670934)| 1 off | P2 | 1 | Fit on 6/8 Bit Issue 3 Board for 8 bit support|
-| 1x2 way 0.1" female PCB header | [Farnell 2827907](https://uk.farnell.com/wurth-elektronik/61302011821/connector-rcpt-20pos-1row-2-54mm/dp/2827907) | 1 off | P4 | 1 | cut as required |
-| Samtec SLW-104-01-T-S 1x4 way female header | [RS 180-0389](https://uk.rs-online.com/web/p/pcb-sockets/1800389) | 1 off | P5 | 10 | 
+| Samtec TSW-106-08-L-D-RA 2x6 way 0.1" male right angle PCB Header| [RS 767-0934](https://uk.rs-online.com/web/p/pcb-headers/7670934)| 1 off | P2 | 1 | |
+| 1x2 way 0.1" female PCB header | [Farnell 1593458](https://uk.farnell.com/multicomp/2212s-02sg-85/receptacle-tht-vertical-2-54mm/dp/1593458) | 1 off | P4 | 1 | |
+| Samtec SLW-105-01-T-D 2x5 way female header | [Farnell 2984560](https://uk.farnell.com/samtec/slw-105-01-t-d/connector-rcpt-10pos-2row-2-54mm/dp/2984560) | 1 off | P5 | 1 | |
 
 Notes:
-   * P3 should not be fitted (as the Pi can program the CPLD)
-   * P5 is only needed if any of the extension boards such as the analog board is to be used
+   * P5 is only needed if any of the extension boards such as the analog board or 12 bit extender board is to be used
 
 ## Miscellaneous
 
