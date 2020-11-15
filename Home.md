@@ -2,11 +2,13 @@
 
 ## Introduction
 
-The RGBtoHDMI interface converts the "digital" RGB video signal from vintage computers like the BBC Micro or PC MDA/CGA/EGA to HDMI or DVI compatible with most modern TV/Monitors. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample each of the supported video modes to give a pixel-perfect rendition and it also has low lag of around 3 milliseconds.
+The RGBtoHDMI interface converts the "digital" RGB video signal from vintage computers like the BBC Micro or PC MDA/CGA/EGA to HDMI or DVI compatible with most modern TV/Monitors. The interface comprises a Raspberry Pi Zero and a specially designed Hat containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to correctly sample each of the supported video modes to give a pixel-perfect rendition and it also has low lag of around 4 milliseconds.
 
 An addon analog interface is available for the 6 bit version of the converter to support a limited number of computers with a few levels of analog RGB / YUV output such as Amstrad CPC, Spectrum, Atom, Dragon or Tandy Color Computer, or monochrome composite output such as Apple II /IIe, UK101, Superboard II, ZX80 and ZX81. Note this interface can only distinguish a few analog levels and is not suitable for systems with many levels of RGB or YUV. 
 
 One unusual feature of the converter is optional integer scaling where one original pixel on the computer is scaled to an exact number of lcd pixels without using any interpolation filtering. This results in the low resolution output from real hardware looking as clean and sharp as sources output at the native resolution of the lcd (see the gallery for examples) although you can use filtering if you prefer.
+
+Due to the way the video is sampled and re-quantised, when everything is setup correctly the output is totally noise free even when passing through an analog stage and it effectively makes the output of real hardware look like it is coming from an emulator.
 
 RGBtoHDMI integer scaling output:
 [[images/integer.jpg]]
@@ -22,7 +24,13 @@ Typical output from other scalers that have interpolation filtering:
 
 ## Purchasing
 
-RGBtoHDMI is currently a DIY project although a small manufacturing run is being investigated.
+RGBtoHDMI is primarily a DIY project although small manufacturing runs have been made and are available from here:  
+https://stardot.org.uk/forums/viewtopic.php?f=8&t=20404
+
+## Support
+
+There is a development thread on the stardot forums:
+[Stardot Thread](https://stardot.org.uk/forums/viewtopic.php?f=3&t=14430])
 
 ## Software
 * [Releases](/hoglet67/RGBtoHDMI/releases)
@@ -39,11 +47,6 @@ RGBtoHDMI is currently a DIY project although a small manufacturing run is being
 ## Earlier Documentation
 * [[Preliminary User Guide (Dec 2018)]]
 * [[Preliminary User Guide (July 2018)]]
-
-
-## Support
-
-For support, please use the [Stardot Thread](https://stardot.org.uk/forums/viewtopic.php?f=3&t=14430])
 
 ## Technical Challenge
 

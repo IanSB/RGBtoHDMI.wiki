@@ -2,7 +2,8 @@
 
 Construction (current designs)
 
-* [[Bill of Materials (6-Bit Board)]]
+* [[Bill of Materials (12-Bit Board)]]
+* [[Bill of Materials (12-Bit Extender)]]
 * [[Bill of Materials (Analog Board)]]
 * [[Bill of Materials (TTL Buffer Boards)]]
 * [[Bill of Materials (Pi Zero)]]
@@ -10,13 +11,15 @@ Construction (current designs)
 * [[Cables]]
 
 Construction (older designs)
+* [[Bill of Materials (6-Bit Board)]]
 * [[Bill of Materials (3-Bit Board)]]
 * [[Bill of Materials (Atom Board)]]
 * [[Assembly Notes (Atom Board)]]
 
-User Documenataion
+User Documentation
 * [[Quick Start Guide]]
 * [[Reference Guide]]
 * [[Hardware Guide]]
 * [[Tutorial on Adding a New Profile]]
 * [[Gallery of Screencaps]]
+* [[Kit Assembly Notes]]
