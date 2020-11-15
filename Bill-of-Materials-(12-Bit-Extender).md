@@ -13,7 +13,7 @@ The latest gerbers are here:
 [[images/12bitadapter.jpg]]
 
 
-## 12 bit adapter parts
+## 12 bit extender parts
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
