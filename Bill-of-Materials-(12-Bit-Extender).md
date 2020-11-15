@@ -1,6 +1,6 @@
 ## Introduction
 
-This page lists the parts needed by the 12 bit Extender boards for use with the 12 bit RGBtoHDMI board (by IanB)
+This page lists the parts needed by the 12 bit Extender board for use with the 12 bit RGBtoHDMI (by IanB)
 
 This boards brings all 12 bits, sync and power outside the case on a single connector
 
