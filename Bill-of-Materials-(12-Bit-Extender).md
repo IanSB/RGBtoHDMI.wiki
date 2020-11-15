@@ -28,4 +28,4 @@ The latest gerbers are here:
 
 The cable assembly will vary with each board and will require a matching IDC connector and ribbon cable plus an appropriate connector for the computer.
 
-Note after trimming their pins as mentioned above, P6 and P7 act as feet and rest on top of the Pi zero's camera connector to stop P2 on the buffer boards from falling out of its socket if you push down on their external connectors which might result in the bottom of the buffer boards shorting against components on the Pi zero.
+Note after trimming their pins as mentioned above, P6 and P7 act as feet and rest on top of the Pi zero's camera connector to stop P2 on the board from falling out of its socket if you push down on their external connectors which might result in the bottom of the buffer boards shorting against components on the Pi zero.
