@@ -1,14 +1,14 @@
 ## Introduction
 
-This page lists the parts needed by the TTL buffer boards for use with the 6 or 8 bit RGBtoHDMI (by IanB)
+This page lists the parts needed by the TTL buffer boards for use with the 6-12 bit RGBtoHDMI (by IanB)
 
-These boards are not essential as you can connect directly to the 6 or 8 bit header on the main board. However they perform two functions:
+These boards are not essential as you can connect directly to the 12 way header on the main board. However they perform two functions:
 1. They buffer the signals and protect the CPLD from damage
 2. They bring their connectors to the outside of the recommended case so that leads for different computers can be easily swapped. 
 
 The latest gerbers are here:
 - [3 bit TTL](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_Extender_3_bit_buffer/V1/manufacturing/TTL_buffer-issue1.zip)
-- [PC EGA/CGA/MDA TTL](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_Extender_PC_buffer/V1/manufacturing/buffer-PC-issue1.zip)
+- [PC EGA/CGA/MDA TTL](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_Extender_PC_buffer/V2/manufacturing/buffer-PC-issue2.zip)
 - [6 bit TTL](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_Extender_6_bit_buffer/V1/manufacturing/buffer-6bit-issue1.zip)
 - [8 bit TTL](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_Extender_8_bit_buffer/V1/manufacturing/buffer-8bit-issue1.zip)
 
