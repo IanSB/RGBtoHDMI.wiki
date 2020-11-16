@@ -26,7 +26,7 @@ The latest gerbers are here:
 | Samtec SSW-106-02-T-D-RA 2x6 way 0.1" female right angle PCB Header | [Farnell 2779580](https://uk.farnell.com/samtec/ssw-106-02-t-d-ra/connector-rcpt-12pos-2row-2-54mm/dp/2779580) | 1 off | P1 | 1 | 
 | Samtec TLW-104-06-T-S 1x4 way male header |  [RS 198-2815](https://uk.rs-online.com/web/p/pcb-headers/1982815) | 1 off | P2 | 1 | Long side of pins goes in PCB |
 | Samtec TLW-101-06-T-S 1x1 way male header |  [RS 198-2806](https://uk.rs-online.com/web/p/pcb-headers/1982806) | 2 off | P6, P7  | 1 |P6 & P7 should be trimmed flush with the plastic to act as support/spacers (see photo)|
-| 16 Way IDC header (vertical)|  [Farnell 1540259](https://uk.farnell.com/amp-te-connectivity/5103308-3/header-strt-16way/dp/1540259) | 1 off | P4 | 1 |
+| 16 Way IDC header (vertical)|  [Farnell 1554029](https://uk.farnell.com/amp-te-connectivity/5103308-3/header-strt-16way/dp/1554029) | 1 off | P4 | 1 |
 
 
 ## Cable assembly
