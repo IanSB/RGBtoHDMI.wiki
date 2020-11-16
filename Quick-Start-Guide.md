@@ -46,7 +46,7 @@ SW2:
 Short press = Screen capture (File is written to SD card)  
 Long press = Toggle NTSC artifact colours on/off  
 
-SW3:
+SW3:  
 Short press = Enable (if disabled) or refresh genlock  
 Long press = Calibrate sampling position  
 
