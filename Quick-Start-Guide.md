@@ -262,7 +262,7 @@ Auto@Unlimited - Sets the resolution from the EDID and always forces the output 
 
 After changing resolution you may see a message at the top indicating a reboot is required and this will happen when you exit the menu.  
 
-NOTE: It is important to use the physical resolution of the lcd pixels on your monitor, not the claimed maximum resolution the monitor supports.  
+NOTE: It is important to use the physical resolution of the lcd pixels on your monitor, not the claimed maximum resolution the monitor supports otherwise you will get a double dose of scaling, once in the Pi and once in the monitor.  
 e.g. on ebay you can find many small monitors that default to displaying 1920x1080 in their EDID info but if you look at the specifications in detail, they will have a much lower physical resolution like 1024x600 or even 800x480 and it is this lower physical resolution you must select for the best quality results.
 
 ### Configuring the Scaling setting
