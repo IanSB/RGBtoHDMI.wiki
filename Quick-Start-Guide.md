@@ -13,8 +13,8 @@ There are currently three different hardware implementations of RGBtoHDMI:
 [[images/IMG_1390.JPG]]
 - The original 2018 4 bits per pixel "Atom" RGBtoHDMI (hoglet):  
 [[images/IMG_1644.JPG]]
-- The new 2019 6 bits per pixel "Generic" RGBtoHDMI with optional analog front end (IanB):
-[[images/6bit.jpg]]
+- The new 2020 12 bits per pixel "Generic" RGBtoHDMI with optional analog front end (IanB):
+[[images/12bit.jpg]]
 
 All of these are supported by a common software release for the Pi.
 
@@ -58,7 +58,7 @@ SW3: Cursor Up of decrease selected parameter
 
 Pressing SW2 and SW3 together will take a screencap with the menu on screen  
 
-A fourth button can be used to reset the Pi but only if an additional 2 pin header is fitted on the Pi zero.
+A fourth button SW4 can be used to reset the Pi but only if an additional 2 pin header is fitted on the Pi zero.
 
 ### Single Button Mode
 
