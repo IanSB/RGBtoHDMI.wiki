@@ -58,6 +58,8 @@ SW3: Cursor Up of decrease selected parameter
 
 Pressing SW2 and SW3 together will take a screencap with the menu on screen  
 
+A fourth button can be used to reset the Pi but only if an additional 2 pin header is fitted on the Pi zero.
+
 ### Single Button Mode
 
 The software can be switched into single button menu operation and this is primarily for use with c0pperdragon's internal Amiga upgrade so only the HDMI connector and a single button have to be routed ouside of the case.  
