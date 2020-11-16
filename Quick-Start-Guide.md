@@ -324,7 +324,7 @@ Note: On most systems you only need to perform Auto Calibration once. However, o
 
 ### Saving the Configuaration
 
-After performing Auto Calibration, or indeed after changing any other settings, you need to select the "Save Configuration" option to make the changes permenant:
+After performing Auto Calibration, or indeed after changing any other settings, you need to select the "Save Configuration" option to make the changes permanent:
 [[images/quick_start/save.png]]
 
 Finally, select Return to close the menu:
