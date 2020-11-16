@@ -255,7 +255,7 @@ If you get a blank screen after running the test, it means your monitor doesn't 
 If the EDID has selected the wrong resolution or if you want to manually try some 50Hz resolutions, you can manually select a resolution and refresh rate by cycling through the options and you should choose a resolution that matches your monitor's native physical resolution. For example, if you have a Full-HD monitor, pick 1920x1080. The refresh rate (@50Hz or @60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
 
 To summarise, the 4 special resolutions act as follows:  
-Default@EDID - Sets the resolution from the EDID and sets the output to 50Hz as appropriate if the monitor indicates it will work.  
+Default@EDID - Sets the resolution from the EDID and sets the output to 50Hz as appropriate if the EDID indicates it will work.  
 Default@60Hz - Sets the resolution from the EDID and always outputs 60Hz.  
 Auto@50Hz-60Hz - Sets the resolution from the EDID and always forces the output to 50Hz or 60Hz as appropriate.  
 Auto@Unlimited - Sets the resolution from the EDID and always forces the output to the incoming frequency even if greater than 60Hz.  
