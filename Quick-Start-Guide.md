@@ -267,7 +267,7 @@ e.g. on ebay you can find many small monitors that default to displaying 1920x10
 
 ### Configuring the Scaling setting
 
-The "Scaling" setting controls how the source image is up-scaled to the required output resolution.
+The "Scaling" setting controls how the source image is up-scaled to the required output resolution and you can usually leave this on the Auto setting.
 
 A number of options are available:
 * Auto
