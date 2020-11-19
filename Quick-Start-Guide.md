@@ -234,7 +234,7 @@ This setting will generate the screen output according to the Extended Display a
 
 If your monitor indicates it has 50Hz support then the output will automatically switch to 50Hz if you connect a 50Hz source (e.g. BBC micro).  
 
-If your monitor doesn't indicate 50Hz support then the output will remain at 60Hz even with 50Hz sources and a warning will be displayed.  
+If your monitor doesn't indicate 50Hz support then the output will remain at 60Hz even with 50Hz sources and a warning will be displayed because this will result in jerky motion and screen tears on any smooth scrolling.  
 
 However many monitors will actually support 50Hz even though their EDID indicates otherwise so if you are using a 50Hz source computer the first thing to do is select the "Test Monitor for 50Hz support" option:  
 
