@@ -14,9 +14,12 @@
 
 Additional assembly info:  
 P2 should be fitted slightly away from the pcb to allow clearance for an IDC header.  
-To avoid problems, I have pre-soldered the corners of P2 in the correct position. (Please solder the remaining pins)  
+If you have a 12 way IDC header, fit that onto P2 (flat side to pcb) before soldering to hold it at the correct position
+If you have an analog board you won't have the IDC header but you can use a micro SD card as a shim between the plastic part of P2 and the PCB as it is exactly the right thickness.
 Cut off the legs of the 4 switches flush with the PCB before soldering so there is no protusion which would make it difficult to plug an IDC header into P2  
 The cathode of the leds is marked with a "K" and is the shorter lead  
+Fit the 4 way socket P5 into holes marked DAT CLK STB P19 if using the analog board. 
+Fit P5 it in the holes maked grn1 red0 grn0 blu0 if using the 12 bit extender board.
 
 # Analog Board:
 
@@ -38,6 +41,8 @@ The long pin side of P2 must be soldered in the board. It is a low profile conne
 Tin the pads of P4 first, then push onto the pins before soldering as that will keep it centred. (Note the orientation and position of pin1)  
 Fit Long ends of P6 & P7 into pcb same as P2 above, then cut off the other ends of the pins at the plastic. They are intended to act as feet resting on the camera connector to stop the board making contact with the Pi zero.
 
+# 12 bit extender board:
+The through hole parts are fitted in exactly the same way as the analog board except a 16 way header is fitted instead of a 6 way one.
 
 # Cabling:
 
@@ -50,17 +55,17 @@ This should be connected as follows:
 ## BBC micro / Master 128 / Electron (3 bit RGB TTL)
 | RGBtoHDMI 12 way IDC | 6 way DIN | Notes |
 | ------------- | ----- | ----- |
-| Pin 1  X1 | | |
-| Pin 2  X2 | | |
+| Pin 1  red1 | | |
+| Pin 2  blue2 | | |
 | Pin 3  GND | Pin 5 | |
-| Pin 4  Bgreen | | |
-| Pin 5  Bred | | |
-| Pin 6  Bblue | | |
-| Pin 7  RED | Pin 1 | |
+| Pin 4  green2 | | |
+| Pin 5  red2 | | |
+| Pin 6  blue2 | | |
+| Pin 7  RED3 | Pin 1 | |
 | Pin 8  HSYNC | Pin 4 | |
-| Pin 9  GREEN | Pin 2 | |
+| Pin 9  GREEN3 | Pin 2 | |
 | Pin 10  VSYNC | | |
-| Pin 11  BLUE | Pin 3 | |
+| Pin 11  BLUE3 | Pin 3 | |
 | Pin 12  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
 
