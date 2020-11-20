@@ -33,7 +33,7 @@ Using a PC or MAC:
 * Safely remove the SD Card from the PC
 * Insert the SD Card into the Raspberry Pi
 
-If you want to ugrade to the latest software, wipe the SD card first, do not overwrite the existing install.
+If you want to ugrade to the latest software, wipe the SD card first, do not overwrite the existing install.  
 Do not use old saved profiles with the new install as they are not guaranteed to be compatible.
 
 ### Button controls
