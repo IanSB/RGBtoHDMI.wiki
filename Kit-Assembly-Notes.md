@@ -44,6 +44,9 @@ Fit Long ends of P6 & P7 into pcb same as P2 above, then cut off the other ends 
 # 12 bit extender board:
 The through hole parts are fitted in exactly the same way as the analog board except a 16 way header is fitted instead of a 6 way one.
 
+[[images/12bitextender.jpg]]
+
+
 # Cabling:
 
 If you have ordered just the main board you will be supplied with a 12 way IDC header and 12 way ribbon cable:
