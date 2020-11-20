@@ -5,33 +5,33 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 ## BBC micro / Master 128 / Electron (3 bit RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 6 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
-|   | Pin 1  X1 | | |
-|   | Pin 2  X2 | | |
+|   | Pin 1  red1 | | |
+|   | Pin 2  blue1 | | |
 | Pin 1  GND | Pin 3  GND | Pin 5 | |
-| Pin 2  Bgreen | Pin 4  Bgreen | | |
-| Pin 3  Bred | Pin 5  Bred | | |
-| Pin 4  Bblue | Pin 6  Bblue | | |
-| Pin 5  RED | Pin 7  RED | Pin 1 | |
+| Pin 2  green2 | Pin 4  green2 | | |
+| Pin 3  red2 | Pin 5  red2 | | |
+| Pin 4  blue2 | Pin 6  blue2 | | |
+| Pin 5  RED3 | Pin 7  RED3 | Pin 1 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 2 | |
+| Pin 7  GREEN3 | Pin 9  GREEN3 | Pin 2 | |
 | Pin 8  VSYNC | Pin 10  VSYNC | | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
+| Pin 9  BLUE3 | Pin 11  BLUE3 | Pin 3 | |
 | Pin 10  +5V | Pin 12  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
 ## Oric 1 / Atmos (3 bit RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 5 way 180° DIN | Notes |
 | --------- | ------------- | ----- | ----- |
-|   | Pin 1  X1 | | |
-|   | Pin 2  X2 | | |
+|   | Pin 1  red1 | | |
+|   | Pin 2  blue1 | | |
 | Pin 1  GND | Pin 3  GND | Pin 5 | |
-| Pin 2  Bgreen | Pin 4  Bgreen | | |
-| Pin 3  Bred | Pin 5  Bred | | |
-| Pin 4  Bblue | Pin 6  Bblue | | |
-| Pin 5  RED | Pin 7  RED | Pin 1 | |
+| Pin 2  green2 | Pin 4  green2 | | |
+| Pin 3  red2 | Pin 5  red2 | | |
+| Pin 4  blue2 | Pin 6  blue2 | | |
+| Pin 5  RED3 | Pin 7  RED3 | Pin 1 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 2 | |
+| Pin 7  GREEN3 | Pin 9  GREEN3 | Pin 2 | |
 | Pin 8  VSYNC | Pin 10  VSYNC | | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
+| Pin 9  BLUE3 | Pin 11  BLUE3 | Pin 3 | |
 | Pin 10  +5V | Pin 12  +5V | | |
 
 ## Camputers Lynx (3 bit RGB TTL)
