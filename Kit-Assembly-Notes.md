@@ -133,7 +133,7 @@ Even if you don't want to drill and cut the top half of case it's still worth ge
 # Software  
 Download the latest version from here:  
 https://github.com/hoglet67/RGBtoHDMI/releases  
-Zip of current version: https://github.com/hoglet67/RGBtoHDMI/releases/download/20200916_6310e8c/RGBtoHDMI_20200916_6310e8c.zip
+Zip of current version: https://github.com/hoglet67/RGBtoHDMI/releases/download/20201113_0471da6/RGBtoHDMI_20201113_0471da6.zip
 
 Unzip and write the files to a micro SD card.  
 Insert into the Pi zero and connect the above lead to a BBC micro. (No PSU is required as power comes from the Beeb)  
