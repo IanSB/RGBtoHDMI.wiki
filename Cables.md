@@ -101,7 +101,7 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 9  BLUE3 | Pin 11  BLUE3 | Pin 5 | |
 | Pin 10  +5V | Pin 12  +5V | N/C | |
   
-Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector  
+Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector connected to ribbon from GND to BLUE3 
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
