@@ -42,7 +42,8 @@ Tin the pads of P4 first, then push onto the pins before soldering as that will 
 Fit Long ends of P6 & P7 into pcb same as P2 above, then cut off the other ends of the pins at the plastic. They are intended to act as feet resting on the camera connector to stop the board making contact with the Pi zero.
 
 # 12 bit extender board:
-The through hole parts are fitted in exactly the same way as the analog board except a 16 way header is fitted instead of a 6 way one.
+The through hole parts are fitted in exactly the same way as the analog board except a 16 way header is fitted instead of a 6 way one.  
+The diode D1 is not fitted and JP5 should be bridged with solder.
 
 [[images/12bitextender.jpg]]
 
