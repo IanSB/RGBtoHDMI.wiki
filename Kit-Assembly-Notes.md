@@ -12,14 +12,16 @@
 
 [[images/kit/mainparts.jpg]]
 
-Additional assembly info:  
+Additional assembly info:
+With the new 12 bit kits everything is already fitted except P2 and P5  
 P2 should be fitted slightly away from the pcb to allow clearance for an IDC header.  
 If you have a 12 way IDC header, fit that onto P2 (flat side to pcb) before soldering to hold it at the correct position
 If you have an analog board you won't have the IDC header but you can use a micro SD card as a shim between the plastic part of P2 and the PCB as it is exactly the right thickness.
 Cut off the legs of the 4 switches flush with the PCB before soldering so there is no protusion which would make it difficult to plug an IDC header into P2  
 The cathode of the leds is marked with a "K" and is the shorter lead  
-Fit the 4 way socket P5 into holes marked DAT CLK STB P19 if using the analog board. 
-Fit P5 it in the holes maked grn1 red0 grn0 blu0 if using the 12 bit extender board.
+
+Fit the 4 way socket P5 into holes marked DAT CLK STB P19 if using the analog board.  
+Fit P5 it in the holes maked grn1 red0 grn0 blu0 if using the 12 bit extender board.  
 
 # Analog Board:
 
