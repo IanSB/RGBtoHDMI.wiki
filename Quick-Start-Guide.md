@@ -100,7 +100,7 @@ There is a slight possibility that you will get no output at all including no me
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings:
 - the CPLD type (BBC, RGB or YUV)
-- the Profile for the source system (the default is the BBC Micro profile)
+- the Profile for the source system (the default is the BBC Micro profile)  
 and optionally:
 - the output Resolution that best matches the monitor you are using
 - the Scaling option (this impacts image quality)
