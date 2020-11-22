@@ -19,7 +19,7 @@ Typical output from other scalers that have interpolation filtering:
 3 bit converter 'hat' fitted to Raspberry Pi zero:
 [[images/IMG_1390.JPG]]
 
-6 bit RGBtoHDMI fitted into recommended case with optional analog interface:
+6-12 bit RGBtoHDMI fitted into recommended case with optional analog interface:
 [[images/case.jpg]]
 
 ## Purchasing
