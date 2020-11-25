@@ -143,4 +143,29 @@ UK101:
 [[images/gallery/uk101.png]]
 
 [32 Line Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/uk101-32.png)
-[[images/gallery/uk101-32.png]]
+[[images/gallery/uk101-32.png]]  
+
+Commodore Amiga:  
+
+[Interlaced Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amiga1.png)
+[[images/gallery/amiga1.png]]
+
+[Game1:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amiga2.png)
+[[images/gallery/amiga2.png]]
+
+[Game2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amiga3.png)
+[[images/gallery/amiga3.png]]
+
+[Game3:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amiga5.png)
+[[images/gallery/amiga5.png]]
+
+Atari ST:  
+
+[320x200 Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/atari1.png)
+[[images/gallery/atari1.png]]
+
+[640x200 Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/atari2.png)
+[[images/gallery/atari2.png]]
+
+[Hi Res mono Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/atari3.png)
+[[images/gallery/atari3.png]]
