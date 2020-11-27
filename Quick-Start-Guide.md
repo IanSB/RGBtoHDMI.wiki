@@ -358,7 +358,7 @@ After performing Auto Calibration, or indeed after changing any other settings, 
 Finally, select Return to close the menu:
 [[images/quick_start/return.png]]
 
-### Further Customizations
+### Further Customisations
 
 Each Profile represents a reasonable starting point for that system type, but you may want to make further changes. For example, turning on visible scan lines, selecting a border colour, or changing the default palette.
 
