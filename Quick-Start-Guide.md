@@ -325,7 +325,7 @@ Note: On most systems you only need to perform Auto Calibration once. However, o
 
 ### Manual Calibration
 Sometimes auto calibration is unable to produce an optimum result e.g:  
-On the original IBM PC CGA card the text and graphics pixel clocks are out of phase which means that an auto calibration performed in text mode might result in an unsatisfactory result in graphics mode and vice-versa. In such a case you can manually adjust the Sampling Phase setting in the sampling menu to a compromise value that works with both.  
+On the original IBM PC CGA card the text and graphics pixel clocks are out of phase which means that an auto calibration performed in text mode might produce an unsatisfactory result in graphics mode and vice-versa. In such a case you can manually adjust the Sampling Phase setting in the sampling menu to a compromise value that works with both.  
 
 [[images/reference/sampling_ttl.png]]
 
