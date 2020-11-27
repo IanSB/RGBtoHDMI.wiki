@@ -352,7 +352,7 @@ Spectrum 48K
 Any 6847 based system like Atom, Tandy Color Computer or Dragon.  
 
 
-### Saving the Configuaration
+### Saving the Configuration
 
 After performing Auto Calibration, or indeed after changing any other settings, you need to select the "Save Configuration" option to make the changes permanent:
 [[images/quick_start/save.png]]
