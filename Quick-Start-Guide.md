@@ -130,7 +130,6 @@ BBC CPLD with digital interface:
 * Acorn_Electron
 * Acorn Teletext
 * Amiga
-* BBC_24Mhz_Mode_7
 * BBC_Master
 * BBC_Micro
 * BBC_NuLA_3bpp_Mode7
@@ -167,7 +166,6 @@ BBC CPLD with analog interface:
 * Acorn_Electron
 * Acorn Teletext
 * Amstrad_CPC
-* BBC_24Mhz_Mode_7
 * BBC_Master
 * BBC_Micro
 * Camputers_Lynx
