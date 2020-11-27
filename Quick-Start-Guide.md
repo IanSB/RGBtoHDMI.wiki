@@ -330,7 +330,7 @@ On the original IBM PC CGA card the text and graphics pixel clocks are out of ph
 [[images/reference/sampling_ttl.png]]
 
 In teletext mode 7 on the BBC micro there are additional adjustments A Phase to F Phase.  
-Manual adjustment should be performed as follows:  
+Teletext manual adjustment should be performed as follows:  
 Set the multiplier to x12  
 Adjust the sampling phase for the best overall result then adjust the individual A-F Phases to see what effect they have on any remaining noise.
 You can also change the half pixel shift setting and repeat the above if required.  
