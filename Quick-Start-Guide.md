@@ -325,6 +325,33 @@ Bring up the main menu again and select the Auto Calibration option:
 
 Note: On most systems you only need to perform Auto Calibration once. However, on the Beeb, you should perform Auto Calibration twice: once in MODE 0 (or 3), and again in MODE 7. This is because MODE 7 use different pixel clock to the other modes.
 
+### Manual Calibration
+Sometimes auto calibration is unable to produce an optimum result e.g:  
+On the original IBM PC CGA card the text and graphics pixel clocks are out of phase which means that an auto calibration performed in text mode might result in an unsatisfactory result in graphics mode and vice-versa. In such a case you can manually adjust the Sampling Phase setting in the sampling menu to a compromise value that works with both.  
+
+[[images/reference/sampling_ttl.png]]
+
+In teletext mode 7 on the BBC micro there are additional adjustments A Phase to F Phase.  
+Manual adjustment should be performed as follows:  
+Set the multiplier to x12  
+Adjust the sampling phase for the best overall result then adjust the individual A-F Phases to see what effect they have on any remaining noise.
+You can also change the half pixel shift setting and repeat the above if required.  
+Finally you can try again with the multiplier set to x16 but which is even more accurate but that might not work as it overclocks the cpld so you might get streaking, blank screens or much more noise.   
+
+[[images/reference/sampling_ttl_mode7.png]]
+
+### Analog interface adjustments
+When the analog addon board is fitted, the following additional "DAC" menu options are displayed:  
+[[images/reference/sampling_analog_rgb.png]]  
+The DACs are used to set the thresholds for comparators which allow several levels of RGB to be discriminated and generally can be left at their default values.   
+However if there is enough variation in the voltage levels of the computer's video output you may need to make minor adjustments for a noise free result. (Such adjustments will usually only need to be done once)  
+Adjust the DAC values by a small amount plus or minus to eliminate any noise   
+
+The computers most likely to require minor adjustment are:  
+Spectrum 48K   
+Any 6847 based system like Atom, Tandy Color Computer or Dragon.  
+
+
 ### Saving the Configuaration
 
 After performing Auto Calibration, or indeed after changing any other settings, you need to select the "Save Configuration" option to make the changes permanent:
