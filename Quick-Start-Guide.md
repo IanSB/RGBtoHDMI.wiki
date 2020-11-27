@@ -223,7 +223,7 @@ Each "Profile" optimises the system for a particular source (e.g. a BBC Micro or
 Choose the profile that matches your system:
 [[images/quick_start/profile.png]]
 
-
+If you are using a BBC Master 128 make sure the *TV setting in the CMOS (which controls the vertical position of the image) is set to *TV 0,0 otherwise you might get the top or bottom of the image cropped off
 
 ### Configuring the Resolution setting
 
