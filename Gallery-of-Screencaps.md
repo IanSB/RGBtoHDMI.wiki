@@ -169,3 +169,8 @@ Atari ST:
 
 [Hi Res mono Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/atari3.png)
 [[images/gallery/atari3.png]]
+
+Commodore 128:
+
+[640x200](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/c128-80col.png)
+[[images/gallery/c128-80col.png]]
