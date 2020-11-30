@@ -274,7 +274,7 @@ A number of options are available:
 * Auto
 * Integer / Sharp
 * Integer / Soft
-* Integer / Very Soft
+* Integer / Softer
 * Interpolate 4:3 / Soft
 * Interpolate 4:3 / Softer
 * Interpolate Full / Soft
