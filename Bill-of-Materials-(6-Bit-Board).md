@@ -1,6 +1,6 @@
 ## Introduction
 
-This page lists the parts needed for the Six Bit (Issue 2) or 6/8 Bit (Issue 3) version of RGBtoHDMI (by IanB)
+This page lists the parts needed for the Six Bit (Issue 2) or 6/8 Bit (Issue 3) version of RGBtoHD (by IanB)
 
 The latest schematics are here:
 - [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/Kicad_6Bit/v3_Standard/rgb-to-hdmi.pdf)
