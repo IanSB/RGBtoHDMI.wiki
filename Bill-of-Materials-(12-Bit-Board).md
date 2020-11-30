@@ -1,6 +1,6 @@
 ## Introduction
 
-This page lists the parts needed for the 12 Bit (Issue 4) version of RGBtoHDMI (by IanB)
+This page lists the parts needed for the 12 Bit (Issue 4) version of RGBtoHD (by IanB)
 
 The latest schematics are here:
 - [github](https://github.com/hoglet67/RGBtoHDMI/tree/dev/Kicad_6Bit/v4/rgb-to-hdmi.pdf)
