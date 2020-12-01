@@ -24,7 +24,7 @@ Typical output from other scalers that have interpolation filtering:
 
 ## Purchasing
 
-RGBtoHDMI is primarily a DIY project although a small number of boards are available from here:  
+RGBtoHDMI is primarily a DIY project although a small number of boards are sometimes available from here:  
 https://stardot.org.uk/forums/viewtopic.php?f=8&t=20404
 
 ## Support
