@@ -272,7 +272,7 @@ Use the "TRS_80" profile for an unmodified machine and "TRS_80_Modified" for one
 
 This modification can also be performed on the Video Genie with the HDRV signal being on pin 13 of IC1 in the Sync Gen (Untested)
 
-Photo of mod on TRS80 Model 1 Level II:  
+Photo of mod on a 50Hz (PAL) TRS80 Model 1 Level II:  
 [[images/cables/trs80.jpg]]
 
 ## Commodore 64 (with c0pperdragon's YUV interface)
