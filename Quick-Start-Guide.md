@@ -309,11 +309,13 @@ This will happen automatically when you exit the Main Menu by selecting the Retu
 
 If for some reason you end up with a blank screen (because the resolution you chose was not compatible with your monitor), you can restore the default Resolution by holding down the Menu button (SW1) as the Pi boots. Hold the button down until you see a text message indicating recovery mode, then release it.
 
-### Auto Calibration
+### Auto Calibration 
 
-Once the system has rebooted, there is one final step you should perform: Auto Calibration. This optimises the pixel sampling for the exact timing of your particular computer.
+Once the system has rebooted, there is one final step you should perform: Auto Calibration of the sampling phase. This optimises the pixel sampling for the exact timing of your particular computer by adjusting the sampling phase.
 
-This is best performed in the highest resolution mode, with a reasonable about of text on the screen:
+If the sampling phase is set incorrectly you will end up with noisy / flickering pixels.
+
+In many cases the default sampling phase will be satisfactory but to optimise this, it is best performed in the highest resolution mode, with a reasonable about of text on the screen:
 
 [[images/quick_start/cal1.png]]
 
@@ -321,11 +323,11 @@ Bring up the main menu again and select the Auto Calibration option:
 
 [[images/quick_start/cal2.png]]
 
-Note: On most systems you only need to perform Auto Calibration once. However, on the Beeb, you should perform Auto Calibration twice: once in MODE 0 (or 3), and again in MODE 7. This is because MODE 7 use different pixel clock to the other modes.
+Note: On most systems you only need to perform Auto Calibration once. However, on the BBC micro, you should perform Auto Calibration twice: once in MODE 0 (or 3), and again in MODE 7. This is because MODE 7 use different pixel clock to the other modes.
 
 ### Manual Calibration
 Sometimes auto calibration is unable to produce an optimum result e.g:  
-On the original IBM PC CGA card the text and graphics pixel clocks are out of phase which means that an auto calibration performed in text mode might produce an unsatisfactory result in graphics mode and vice-versa. In such a case you can manually adjust the Sampling Phase setting in the sampling menu to a compromise value that works with both.  
+On the original IBM PC CGA card the text and graphics pixel clocks are out of phase which means that an auto calibration performed in text mode might produce an unsatisfactory noisy result in graphics mode and vice-versa. In such a case you can manually adjust the Sampling Phase setting in the sampling menu to a compromise value that works with both.  
 
 [[images/reference/sampling_ttl.png]]
 
