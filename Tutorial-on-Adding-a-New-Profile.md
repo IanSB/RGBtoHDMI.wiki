@@ -167,3 +167,4 @@ If you want it to appear as a correctly named profile in the default profiles, r
 Rename your saved profile to an appropriate name and then move it to the identical sub-folder in the /Profiles folder instead.
 After rebooting the Pi, your named profile should appear in the profiles list.
 
+If you have multiple profiles for a particular computer you can use a sub-folder instead of individual files in the main folder and put the multiple profiles in that sub-folder. The software should automatically select the correct profile corresponding to the source timing. (see examples in the profiles folder on the SD card). This us used to switch between PC profiles and also to select 50Hz/60Hz profiles.
