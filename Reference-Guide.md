@@ -229,6 +229,8 @@ Periodically the Pi will need to re-lock to the source and this is indicated by 
 
 If the led continues flashing it means the Pi can't lock to the source which is usually due to the input frame rate not being the same as the Pi's output frame rate. 
 
+If you have to use a monitor that can't run at the source's frame rate then switching Genlock to off will stop the flashing
+
 ### Genlock Line
 
 _Values: 35-140_ 
