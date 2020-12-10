@@ -323,7 +323,8 @@ Bring up the main menu again and select the Auto Calibration option:
 
 [[images/quick_start/cal2.png]]
 
-Note: On most systems you only need to perform Auto Calibration once. However, on the BBC micro, you should perform Auto Calibration twice: once in MODE 0 (or 3), and again in MODE 7. This is because MODE 7 use different pixel clock to the other modes.
+Note: On most systems you only need to perform Auto Calibration once. However, on the BBC micro, you should perform Auto Calibration twice: once in MODE 0 (or 3), and again in MODE 7. This is because MODE 7 use different pixel clock to the other modes.  
+If you get problems in MODE 7 with certain combinations of foreground & background colours you should always run the Auto calibration with those being displayed.
 
 ### Manual Calibration
 Sometimes auto calibration is unable to produce an optimum result e.g:  
