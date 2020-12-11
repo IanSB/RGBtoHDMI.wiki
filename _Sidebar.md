@@ -24,3 +24,4 @@ User Documentation
 * [[Gallery of Screencaps]]
 * [[Kit Assembly Notes]]
 * [[Troubleshooting]]
+* [[Mode 7 Clock Modification]]
