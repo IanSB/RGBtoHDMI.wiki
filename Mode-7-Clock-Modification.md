@@ -1,3 +1,5 @@
+## Introduction
+
 Mode 7 is the most difficult source to sample as the 6 Mhz teletext pixel clock is generated in an unusual way from the 16 Mhz master crystal which involves resistors and capacitors and this results in the pixel clock being very asymmetric with the amount of asymmetry varying from machine to machine.
 
 [[images/6M_clock_beeb.png]]
@@ -16,9 +18,13 @@ The recommended way to fix this is to reduce the value of C48. This processes is
 
 What I've done on my own systems is to socket C48 so that it's easy to experiment with different values without risking damage to the PCB throught repeated desoldering.
 
+## Parts Required
+
 The parts required are:
 - some SIL socket strip [Farnell 2839818](https://uk.farnell.com/preci-dip/310-87-164-41-001101/connector-rcpt-64pos-1row-2-54mm/dp/2839818)
 - a selection of small value ceramic capacitors (47pF, 68pF, 100pF, 150pF, 220pF) with a 5mm (or 5.08mm) lead pitch [Farnell various](https://uk.farnell.com/w/c/passive-components/capacitors/ceramic-capacitors/leaded-ceramic-multilayer-mlcc-capacitors?capacitance=47pf|68pf|100pf|150pf|220pf|270pf&product-range=rde-series&range=inc-in-stock)
+
+## Modification on a Model B
 
 The steps involved are:
 - disconnect the keyboard and power jumpers
@@ -55,10 +61,13 @@ Here's a second scope photo after making this modification
 
 If you compare it to the earlier one, you can see how much even the pulses look, and how the mark-space ratio of the clock (the high period compared to the low period) is much closer to 1:1.
 
+## Modification on a Master 128
 
+The same modification may be possible on a Master 128, but this has not been tried by ourselves.
 
+The components numbers involved are C30 (100pF) and R59 (150R).
 
-
+The teletext clock on the Master 128 is typically better anyway, because the filter RC values factory installed involve a smaller C and a larger R. This combination present less of the load, hence the clock is more symmetric to start off with.
 
 
 
