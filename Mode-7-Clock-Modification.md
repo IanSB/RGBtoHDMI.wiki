@@ -8,15 +8,15 @@ If you only get problems with certain combinations of foreground & background co
 
 If you are unable to completely resolve any mode 7 noise issues by making the above adjustments then the only option is to adjust the values of the resistors/capacitors in the 6Mhz clock circuit to make the clock more symmetric.
 
-The most likely cause of the clock asymmetry is the final RC filter made up of C48 (270pF) and R119 (100R), which significantly loads the TTL gate driving the signal. Because of the way TTL drivers work, this load delays the rising edge far more than it delays the falling edge, which narrows positive going pulses. You can clearly see this effect in the below scope photo:
+The most likely cause of the clock asymmetry is the final RC filter made up of C48 (270pF) and R119 (100R), which significantly loads the TTL gate driving the filter. Because of the way TTL drivers work, this load delays the rising edge more than it delays the falling edge, which narrows positive going pulses. You can clearly see this effect in the below scope photo:
 
 [[images/IMG_1404.JPG]]
 
-The upper trace is the pixel data (from the green channel in this case), and the lower trace is the 6MHz clock. Note how uneven the spacing of the clock edges are (both edges are used). In effect, the pixels in a character are different sizes.
+The upper trace is the pixel data (from the green channel) and the lower trace is the 6MHz clock. Note the uneven spacing of the clock edges are (both edges are used). In effect, the pixels in a character are end up different widths, making them harder to sample.
 
-The recommended way to fix this is to reduce the value of C48. This process is somewhat trial-an-error. On some Model B's you can remove C48 completely. On others you can safely reduce it to 100pF, but going below that results in a black screen in Mode 7.
+The recommended way to fix this is to reduce the value of C48. This process is somewhat trial and error. On some Model B's you can remove C48 completely. On others you can safely reduce it to 100pF, but going below that results in a black screen in Mode 7.
 
-What I've done on my own systems is to socket C48 so that it's easy to experiment with different values without risking damage to the PCB throught repeated desoldering.
+What I've done on my own systems is to socket C48 so that it's easy to experiment with different capacitor values without risking damage to the PCB through repeated desoldering.
 
 ## Parts Required
 
@@ -27,14 +27,14 @@ The parts required are:
 ## Modification on a Model B
 
 The steps involved are:
-- disconnect the keyboard and power jumpers
+- disconnect the keyboard and power cables
 - unscrew and remove the main PCB from the case
 - carefully desolder C48 (located 7cm to the right of the 6502)
-- clean the holes out with solder braid (and clean the legs of C48)
-- solder in a couple of single sockets from the piece of SIL socket strip
+- clean out the holes with solder braid (and clean the legs of C48)
+- solder in a couple of single sockets cut from the piece of SIL socket strip
 - place C48 back in the socket
 - replace the main PCB back in the case
-- replace the keyboard and power jumpers
+- replace the keyboard and power cables
 - power on and check everything is working as before
 
 Here's a photo of the result:
@@ -46,8 +46,7 @@ The most challenging characters to display accurately are the ones with single p
 ```
 $ * 4 K M N ^ k m r ¼ ¾
 ```
-
-Here's a test program to use as a calibration screen:
+Here's a test program to generate a challenging calibration screen:
 ```
 10 MODE 7
 20 FOR A=1 TO 80
@@ -59,15 +58,16 @@ Here's a test program to use as a calibration screen:
 Here's a second scope photo after making this modification
 [[images/IMG_1405.JPG]]
 
-If you compare it to the earlier one, you can see how much even the pulses look, and how the mark-space ratio of the clock (the high period compared to the low period) is much closer to 1:1.
+Compared to before the change, the clock edges are much more unformly spaced, making the pixels easier to sample.
 
 ## Modification on a Master 128
 
-The same modification may be possible on a Master 128, but this has not been tried by ourselves.
+The same modification should be possible on a Master 128, but this has not been verified by ourselves.
 
 The components numbers involved are C30 (100pF) and R59 (150R).
 
-The teletext clock on the Master 128 is typically better anyway, because the filter RC values factory installed involve a smaller C and a larger R. This combination present less of the load, hence the clock is more symmetric to start off with.
+The teletext clock on the Master 128 is typically better anyway, because the Master uses a smaller C and a larger R than the Model B. This presents less of the load, hence the clock suffers less asymmetry.
+
 
 
 
