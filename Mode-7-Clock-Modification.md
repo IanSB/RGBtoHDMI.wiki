@@ -48,6 +48,7 @@ Here's a test program to use as a calibration screen:
 30 PRINT "$*4KMN^kmr¼¾";
 40 NEXT
 ```
+[[killer_mode7_test.png]]
 
 Here's a second scope photo after making this modification
 [[images/IMG_1405.JPG]]
