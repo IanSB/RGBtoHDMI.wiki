@@ -12,9 +12,9 @@ The most likely cause of the clock asymmetry is the final RC filter made up of C
 
 [[images/IMG_1404.JPG]]
 
-The upper trace is the pixel data (from the green channel in this case), and the lower trace is the 6MHz clock. Note how uneven the spacing of the pixel edges are. If effect. the pixels in a character are different sizes.
+The upper trace is the pixel data (from the green channel in this case), and the lower trace is the 6MHz clock. Note how uneven the spacing of the pixel edges are (both edges are used). In effect, the pixels in a character are different sizes.
 
-The recommended way to fix this is to reduce the value of C48. This processes is somewhat trial-an-error. On some Model B's you can remove C48 completely. On others you can safely reduce it to 100pF, but going below that results in a black screen in Mode 7.
+The recommended way to fix this is to reduce the value of C48. This process is somewhat trial-an-error. On some Model B's you can remove C48 completely. On others you can safely reduce it to 100pF, but going below that results in a black screen in Mode 7.
 
 What I've done on my own systems is to socket C48 so that it's easy to experiment with different values without risking damage to the PCB throught repeated desoldering.
 
