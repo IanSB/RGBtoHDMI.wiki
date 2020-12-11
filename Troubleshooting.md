@@ -18,7 +18,7 @@ If you only get problems with certain combinations of foreground & background co
 
 If you are unable to completely resolve any mode 7 noise issues by making the above adjustments then the only option is to adjust the values of the resistors/capacitors in the 6Mhz clock circuit to make the clock more symmetric.
 
-For more details of thuis, see [[Mode-7-Clock-Modification]]
+For further details of this modification, see this page: [[Mode-7-Clock-Modification]].
 
 # Screen flashing on and off
 This indicates that the source input timing doesn't match the profile which can happen with some machines that have a programmable CRTC controller which some software (e.g. demos) has reprogrammed to output a non standard signal. You will need to create a new profile to display such a source (see page on creating a new profile).
