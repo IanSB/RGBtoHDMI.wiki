@@ -1,4 +1,4 @@
-# Noisy pixels
+# Noisy / flickering pixels
 
 When setup correctly, the output of RGBtoHDMI should be completely noise free and any flickering pixels usually means that an adjustment in the sampling menu is required.
 
