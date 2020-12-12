@@ -1,6 +1,6 @@
 # Noisy / flickering pixels
 
-When setup correctly, the output of RGBtoHDMI should be completely noise free and any flickering pixels usually means that an adjustment in the sampling menu is required and this will generally only need to be done once for any particular machine. If you are regularly switching between machines that share the sample profile but require different settings then it would be better to create a separate profile for each machine by making renamed copies of the existing profile .txt file or folder in the Profiles folder on the SD card.
+When setup correctly, the output of RGBtoHDMI should be completely noise free and any flickering pixels usually means that an adjustment in the sampling menu is required which will generally only need to be done once for any particular machine. If you are regularly switching between machines that share the sample profile but require different settings then it would be better to create a separate profile for each machine by making renamed copies of the existing profile .txt file or folder in the Profiles folder on the SD card.
 
 For both digital (TTL) and analog sources, the first thing to try is an Auto calibration of the sampling phase.   
 This can be done using the option on the main menu or holding SW3 (hold until it starts).
