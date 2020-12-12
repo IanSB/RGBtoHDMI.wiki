@@ -27,7 +27,7 @@ For further details of this modification, see this page: [[Mode-7-Clock-Modifica
 
 # Screen flashing on and off
 This indicates that the source input timing doesn't match the profile and you will often get this when the wrong profile is selected but it can also happen with some machines that have a programmable CRT controller which some software (e.g. demos) has reprogrammed to output a non standard signal. You will need to create a new profile to display such a source (see page on creating a new profile).
-If you end up with multiple profiles for a computer you can replace the original single profile with a folder instead and put the multiple profiles in that folder. The software should automatically select the correct profile corresponding to the source timing.
+If you end up with multiple profiles for a computer you can replace the original single profile with a folder instead and put the multiple profiles in that folder. The software should automatically select the correct profile corresponding to the source timing as long as there is sufficent difference in the hsync frequency, number of lines or sync polarity.
 (see examples in the profiles folder on the SD card)
  
 
