@@ -1,6 +1,6 @@
 ## Introduction
 
-Mode 7 is the most difficult source to sample as the 6 Mhz teletext pixel clock is generated in an unusual way from the 16 Mhz master crystal which involves resistors and capacitors and this results in the pixel clock being very asymmetric with the amount of asymmetry varying from machine to machine.
+Mode 7 is the most difficult source to sample as the 6 Mhz teletext pixel clock is generated in an unusual way from the 16 Mhz master crystal which involves resistor/capacitor filters and this results in the pixel clock being very asymmetric with the amount of asymmetry varying from machine to machine.
 
 [[images/6M_clock_beeb.png]]
   
