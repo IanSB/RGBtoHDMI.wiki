@@ -315,7 +315,7 @@ Once the system has rebooted, there is one final step you can perform: Auto Cali
 
 If the sampling phase is set incorrectly you will end up with noisy / flickering pixels.
 
-In many cases the default sampling phase will be satisfactory so first try it with the default and examine the output for any glitches. If and flickering pixels are present and you want to optimise the phase, it is best performed in the highest resolution mode, with a reasonable about of text and/or multi colour graphics on the screen. The image must be static while the calibration is performed and if you have a flashing cursor that should be disabled if possible (Running 10 GOTO 10 on some computers will do that).
+In many cases the default sampling phase will be satisfactory so first try it with the default and examine the output for any glitches. If any flickering pixels are present and you want to optimise the phase, it is best performed in the highest resolution mode, with a reasonable about of text and/or multi colour graphics on the screen. The image must be static while the calibration is performed and if you have a flashing cursor that should be disabled if possible (Running 10 GOTO 10 on some computers will do that).
 
 You should always run the calibration on the BBC micro.
 
