@@ -6,15 +6,15 @@
 
 
 
-The RGBtoHDMI interface is a high quality HDMI video convertor for retro computers. The interface comprises a Raspberry Pi Zero and a specially designed "Hat" containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to precisely sample a wide range of non-standard video formats to give a pixel-perfect rendition. It was originally designed for the BBC Micro, but has now been extended to support a wide range of systems through the use of Profiles.
+The RGBtoHDMI interface is a high quality HDMI video converter for retro computers. The interface comprises a Raspberry Pi Zero and a specially designed "Hat" containing a small CPLD. Custom firmware on the Raspberry Pi, in conjunction with the CPLD, is able to precisely sample a wide range of non-standard video formats to give a pixel-perfect rendition. It was originally designed for the BBC Micro, but has now been extended to support a wide range of systems through the use of Profiles.
 
 There are currently three different hardware implementations of RGBtoHDMI:
 - The original 2018 3 bits per pixel "Beeb" RGBtoHDMI (hoglet):
 [[images/IMG_1390.JPG]]
-- The original 2018 4 bits per pixel "Atom" RGBtoHDMI (hoglet):  
+- The original 2019 4 bits per pixel "Atom" RGBtoHDMI (hoglet):  
 [[images/IMG_1644.JPG]]
-- The new 2019 6 bits per pixel "Generic" RGBtoHDMI with optional analog front end (IanB):
-[[images/6bit.jpg]]
+- The new 2020 12 bits per pixel "Generic" RGBtoHDMI with optional analog front end (IanB):
+[[images/12bit.jpg]]
 
 All of these are supported by a common software release for the Pi.
 
@@ -33,6 +33,9 @@ Using a PC or MAC:
 * Safely remove the SD Card from the PC
 * Insert the SD Card into the Raspberry Pi
 
+If you want to ugrade to the latest software, wipe the SD card first, do not overwrite the existing install.  
+Do not use old saved profiles with the new install as they are not guaranteed to be compatible.
+
 ### Button controls
 
 There are 3 buttons on the interface, SW1, SW2 and SW3.
@@ -46,7 +49,7 @@ SW2:
 Short press = Screen capture (File is written to SD card)  
 Long press = Toggle NTSC artifact colours on/off  
 
-SW3:
+SW3:  
 Short press = Enable (if disabled) or refresh genlock  
 Long press = Calibrate sampling position  
 
@@ -57,6 +60,8 @@ SW2: Cursor Down or increase selected parameter
 SW3: Cursor Up of decrease selected parameter  
 
 Pressing SW2 and SW3 together will take a screencap with the menu on screen  
+
+A fourth button SW4 can be used to reset the Pi but only if an additional 2 pin header is fitted on the Pi zero.
 
 ### Single Button Mode
 
@@ -98,7 +103,7 @@ There is a slight possibility that you will get no output at all including no me
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings:
 - the CPLD type (BBC, RGB or YUV)
-- the Profile for the source system (the default is the BBC Micro profile)
+- the Profile for the source system (the default is the BBC Micro profile)  
 and optionally:
 - the output Resolution that best matches the monitor you are using
 - the Scaling option (this impacts image quality)
@@ -125,7 +130,6 @@ BBC CPLD with digital interface:
 * Acorn_Electron
 * Acorn Teletext
 * Amiga
-* BBC_24Mhz_Mode_7
 * BBC_Master
 * BBC_Micro
 * BBC_NuLA_3bpp_Mode7
@@ -162,7 +166,6 @@ BBC CPLD with analog interface:
 * Acorn_Electron
 * Acorn Teletext
 * Amstrad_CPC
-* BBC_24Mhz_Mode_7
 * BBC_Master
 * BBC_Micro
 * Camputers_Lynx
@@ -218,7 +221,7 @@ Each "Profile" optimises the system for a particular source (e.g. a BBC Micro or
 Choose the profile that matches your system:
 [[images/quick_start/profile.png]]
 
-
+If you are using a BBC Master 128 make sure the *TV setting in the CMOS (which controls the vertical position of the image) is set to 0 (using *CONFIGURE TV 0,0 ) otherwise you might get the top or bottom of the image cropped off
 
 ### Configuring the Resolution setting
 
@@ -232,7 +235,7 @@ This setting will generate the screen output according to the Extended Display a
 
 If your monitor indicates it has 50Hz support then the output will automatically switch to 50Hz if you connect a 50Hz source (e.g. BBC micro).  
 
-If your monitor doesn't indicate 50Hz support then the output will remain at 60Hz even with 50Hz sources and a warning will be displayed.  
+If your monitor doesn't indicate 50Hz support then the output will remain at 60Hz even with 50Hz sources and a warning will be displayed because this will result in jerky motion and screen tears on any smooth scrolling.  
 
 However many monitors will actually support 50Hz even though their EDID indicates otherwise so if you are using a 50Hz source computer the first thing to do is select the "Test Monitor for 50Hz support" option:  
 
@@ -248,30 +251,30 @@ If you get a stable screen output after the test has run then it means your moni
 Use SW2/SW3 to move the >< cursor down to the Resolution setting:  
 Press SW1 again and use SW2/SW3 to cycle through the possible values to select "Auto@50Hz-60Hz".  
 
-If you get a blank screen after running the test, it means your monitor doesn't support 50Hz and you should press reset to recover the image.
+If you get a blank screen after running the test, it means your monitor doesn't support 50Hz and you should press reset to recover the image. This means the genlock led will be flashing continuously as it will never be able to lock and you can stop that by going into the settings menu and changing the "Genlock Mode" to Off.
 
 If the EDID has selected the wrong resolution or if you want to manually try some 50Hz resolutions, you can manually select a resolution and refresh rate by cycling through the options and you should choose a resolution that matches your monitor's native physical resolution. For example, if you have a Full-HD monitor, pick 1920x1080. The refresh rate (@50Hz or @60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
 
 To summarise, the 4 special resolutions act as follows:  
-Default@EDID - Sets the resolution from the EDID and sets the output to 50Hz as appropriate if the monitor indicates it will work.  
+Default@EDID - Sets the resolution from the EDID and sets the output to 50Hz as appropriate if the EDID indicates it will work.  
 Default@60Hz - Sets the resolution from the EDID and always outputs 60Hz.  
 Auto@50Hz-60Hz - Sets the resolution from the EDID and always forces the output to 50Hz or 60Hz as appropriate.  
 Auto@Unlimited - Sets the resolution from the EDID and always forces the output to the incoming frequency even if greater than 60Hz.  
 
 After changing resolution you may see a message at the top indicating a reboot is required and this will happen when you exit the menu.  
 
-NOTE: It is important to use the physical resolution of the lcd pixels on your monitor, not the claimed maximum resolution the monitor supports.  
-e.g. on ebay you can find many small monitors that claim to display 1920x1080 but if you look at the specifications in detail, they will have a much lower physical resolution like 1024x600 or even 800x480 and it is this lower physical resolution you must select for the best quality results.
+NOTE: It is important to use the physical resolution of the lcd pixels on your monitor, not the claimed maximum resolution the monitor supports otherwise you will get a double dose of scaling, once in the Pi and once in the monitor.  
+e.g. on ebay you can find many small monitors that default to displaying 1920x1080 in their EDID info but if you look at the specifications in detail, they will have a much lower physical resolution like 1024x600 or even 800x480 and it is this lower physical resolution you must select for the best quality results.
 
 ### Configuring the Scaling setting
 
-The "Scaling" setting controls how the source image is up-scaled to the required output resolution.
+The "Scaling" setting controls how the source image is up-scaled to the required output resolution and you can usually leave this on the Auto setting.
 
 A number of options are available:
 * Auto
 * Integer / Sharp
 * Integer / Soft
-* Integer / Very Soft
+* Integer / Softer
 * Interpolate 4:3 / Soft
 * Interpolate 4:3 / Softer
 * Interpolate Full / Soft
@@ -279,9 +282,9 @@ A number of options are available:
 
 "Integer" scaling will map each input pixel to an integer number of output pixels (e.g. 2x4) and this gives a very sharp image. It may, however, result in black borders around the source image. If there is no suitable integer relationship between the source resolution and the monitor resolution you may end up with a small or distorted image with very large black borders. 
 
-The best results for Integer scaling with BBC, Amstrad CPC or PC computers are obtained with monitors of 1920x1080, 1920x1200 or 1600x1200 resolution. If you are using a monitor with a lower resolution the "Interpolate 4:3" options are recommended (see below).
+The best results for Integer scaling with higher resolution computers like BBC, Amstrad CPC or IBM PC are obtained with monitors of 1920x1080, 1920x1200, 1680x1050 or 1600x1200 resolution. If you are using a monitor with a lower resolution the "Interpolate 4:3" options (see below) are recommended and will be automatically selected by "Auto" mode.
 
-Integer scaling may be suitable at lower monitor resolutions if you are using a source with a lower resolution like the ZX80/81, Spectrum, Atom or Dragon.
+Integer scaling may be suitable at lower monitor resolutions if you are using a source with a lower resolution like the ZX80/81, Spectrum, Atom or Dragon/Tandy.
 
 "Interpolate 4:3" scaling reduces or eliminates any black borders by allowing scaling by a non-integer number of pixels using interpolation, while still preserving the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertical black bars on either side of the source image.
 
@@ -312,11 +315,15 @@ Note most older monitors do not support 50Hz refresh rates but newer ones usuall
 If for some reason you end up with a blank screen (because the resolution you chose was not compatible with your monitor), you can restore the default Resolution by holding down the Menu button (SW1) as the Pi boots. Hold the button down until you see a text message indicating recovery mode, then release it.
 >>>>>>> upstream/master
 
-### Auto Calibration
+### Auto Calibration 
 
-Once the system has rebooted, there is one final step you should perform: Auto Calibration. This optimises the pixel sampling for the exact timing of your particular computer.
+Once the system has rebooted, there is one final step you can perform: Auto Calibration of the sampling phase. This optimises the pixel sampling for the exact timing of your particular computer by adjusting the sampling phase.
 
-This is best performed in the highest resolution mode, with a reasonable about of text on the screen:
+If the sampling phase is set incorrectly you will end up with noisy / flickering pixels.
+
+In many cases the default sampling phase will be satisfactory so first try it with the default and examine the output for any glitches. If any flickering pixels are present and you want to optimise the phase, it is best performed in the highest resolution mode, with a reasonable about of text and/or multi colour graphics on the screen. The image must be static while the calibration is performed and if you have a flashing cursor that should be disabled if possible (Running 10 GOTO 10 on some computers will do that).
+
+You should always run the calibration on the BBC micro.
 
 [[images/quick_start/cal1.png]]
 
@@ -324,17 +331,45 @@ Bring up the main menu again and select the Auto Calibration option:
 
 [[images/quick_start/cal2.png]]
 
-Note: On most systems you only need to perform Auto Calibration once. However, on the Beeb, you should perform Auto Calibration twice: once in MODE 0 (or 3), and again in MODE 7. This is because MODE 7 use different pixel clock to the other modes.
+Note: On most systems you only need to perform Auto Calibration once. However, on the BBC micro, you should perform Auto Calibration twice: once in MODE 0 (or 3), and again in MODE 7. This is because MODE 7 use different pixel clock to the other modes.  
+If you get problems in MODE 7 with certain combinations of foreground & background colours you should always run the Auto calibration with those being displayed.
 
-### Saving the Configuaration
+### Manual Calibration
+Sometimes auto calibration is unable to produce an optimum result e.g:  
+On the original IBM PC CGA card the text and graphics pixel clocks are out of phase which means that an auto calibration performed in text mode might produce an unsatisfactory noisy result in graphics mode and vice-versa. In such a case you can manually adjust the Sampling Phase setting in the sampling menu to a compromise value that works with both.  
 
-After performing Auto Calibration, or indeed after changing any other settings, you need to select the "Save Configuration" option to make the changes permenant:
+[[images/reference/sampling_ttl.png]]
+
+In teletext mode 7 on the BBC micro there are additional adjustments A Phase to F Phase.  
+Teletext manual adjustment should be performed as follows:  
+Set the multiplier to x12  
+Adjust the sampling phase for the best overall result then adjust the individual A-F Phases to see what effect they have on any remaining noise.
+You can also change the half pixel shift setting and repeat the above if required.  
+Finally you can try again with the multiplier set to x16 but which is even more accurate but that might not work as it overclocks the cpld so you might get streaking, blank screens or much more noise.   
+
+[[images/reference/sampling_ttl_mode7.png]]
+
+### Analog interface adjustments
+When the analog addon board is fitted, the following additional "DAC" menu options are displayed:  
+[[images/reference/sampling_analog_rgb.png]]  
+The DACs are used to set the thresholds for comparators which allow several levels of RGB to be discriminated and generally can be left at their default values.   
+However if there is enough variation in the voltage levels of the computer's video output you may need to make minor adjustments for a noise free result. (Such adjustments will usually only need to be done once)  
+Adjust the DAC values by a small amount plus or minus to eliminate any noise   
+
+The computers most likely to require minor adjustment are:  
+Spectrum 48K   
+Any 6847 based system like Atom, Tandy Color Computer or Dragon.  
+
+
+### Saving the Configuration
+
+After performing Auto Calibration, or indeed after changing any other settings, you need to select the "Save Configuration" option to make the changes permanent:
 [[images/quick_start/save.png]]
 
 Finally, select Return to close the menu:
 [[images/quick_start/return.png]]
 
-### Further Customizations
+### Further Customisations
 
 Each Profile represents a reasonable starting point for that system type, but you may want to make further changes. For example, turning on visible scan lines, selecting a border colour, or changing the default palette.
 

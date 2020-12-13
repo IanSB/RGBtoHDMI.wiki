@@ -5,49 +5,49 @@ Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Ly
 ## BBC micro / Master 128 / Electron (3 bit RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 6 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
-|   | Pin 1  X1 | | |
-|   | Pin 2  X2 | | |
+|   | Pin 1  red1 | | |
+|   | Pin 2  blue1 | | |
 | Pin 1  GND | Pin 3  GND | Pin 5 | |
-| Pin 2  Bgreen | Pin 4  Bgreen | | |
-| Pin 3  Bred | Pin 5  Bred | | |
-| Pin 4  Bblue | Pin 6  Bblue | | |
-| Pin 5  RED | Pin 7  RED | Pin 1 | |
+| Pin 2  green2 | Pin 4  green2 | | |
+| Pin 3  red2 | Pin 5  red2 | | |
+| Pin 4  blue2 | Pin 6  blue2 | | |
+| Pin 5  RED3 | Pin 7  RED3 | Pin 1 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 2 | |
+| Pin 7  GREEN3 | Pin 9  GREEN3 | Pin 2 | |
 | Pin 8  VSYNC | Pin 10  VSYNC | | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
+| Pin 9  BLUE3 | Pin 11  BLUE3 | Pin 3 | |
 | Pin 10  +5V | Pin 12  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
 ## Oric 1 / Atmos (3 bit RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 5 way 180° DIN | Notes |
 | --------- | ------------- | ----- | ----- |
-|   | Pin 1  X1 | | |
-|   | Pin 2  X2 | | |
+|   | Pin 1  red1 | | |
+|   | Pin 2  blue1 | | |
 | Pin 1  GND | Pin 3  GND | Pin 5 | |
-| Pin 2  Bgreen | Pin 4  Bgreen | | |
-| Pin 3  Bred | Pin 5  Bred | | |
-| Pin 4  Bblue | Pin 6  Bblue | | |
-| Pin 5  RED | Pin 7  RED | Pin 1 | |
+| Pin 2  green2 | Pin 4  green2 | | |
+| Pin 3  red2 | Pin 5  red2 | | |
+| Pin 4  blue2 | Pin 6  blue2 | | |
+| Pin 5  RED3 | Pin 7  RED3 | Pin 1 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 2 | |
+| Pin 7  GREEN3 | Pin 9  GREEN3 | Pin 2 | |
 | Pin 8  VSYNC | Pin 10  VSYNC | | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 3 | |
+| Pin 9  BLUE3 | Pin 11  BLUE3 | Pin 3 | |
 | Pin 10  +5V | Pin 12  +5V | | |
 
 ## Camputers Lynx (3 bit RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 5 way 240° DIN | Notes |
 | --------- | ------------- | ----- | ----- |
-|   | Pin 1  X1 | | |
-|   | Pin 2  X2 | | |
+|   | Pin 1  red1 | | |
+|   | Pin 2  blue1 | | |
 | Pin 1  GND | Pin 3  GND | Shield | Must be connected to both shield halves |
-| Pin 2  Bgreen | Pin 4  Bgreen | | |
-| Pin 3  Bred | Pin 5  Bred | | |
-| Pin 4  Bblue | Pin 6  Bblue | | |
-| Pin 5  RED | Pin 7  RED | Pin 5 | |
+| Pin 2  green2 | Pin 4  green2 | | |
+| Pin 3  red2 | Pin 5  red2 | | |
+| Pin 4  blue2 | Pin 6  blue2 | | |
+| Pin 5  RED3 | Pin 7  RED3 | Pin 5 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 1 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 4 | |
+| Pin 7  GREEN3 | Pin 9  GREEN3 | Pin 4 | |
 | Pin 8  VSYNC | Pin 10  VSYNC | | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 2 | |
+| Pin 9  BLUE3 | Pin 11  BLUE3 | Pin 2 | |
 | Pin 10  +5V | Pin 12  +5V | | |
 
 Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
@@ -55,53 +55,53 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 ## Sinclair QL (3 bit RGB TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
-|   | Pin 1  X1 | | |
-|   | Pin 2  X2 | | |
+|   | Pin 1  red1 | | |
+|   | Pin 2  blue1 | | |
 | Pin 1  GND | Pin 3  GND | Pin 2 | |
-| Pin 2  Bgreen | Pin 4  Bgreen | | |
-| Pin 3  Bred | Pin 5  Bred | | |
-| Pin 4  Bblue | Pin 6  Bblue | | |
-| Pin 5  RED | Pin 7  RED | Pin 7 | |
+| Pin 2  green2 | Pin 4  green2 | | |
+| Pin 3  red2 | Pin 5  red2 | | |
+| Pin 4  blue2 | Pin 6  blue2 | | |
+| Pin 5  RED3 | Pin 7  RED3 | Pin 7 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 6 | |
+| Pin 7  GREEN3 | Pin 9  GREEN3 | Pin 6 | |
 | Pin 8  VSYNC | Pin 10  VSYNC | | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 8 | |
+| Pin 9  BLUE3 | Pin 11  BLUE3 | Pin 8 | |
 | Pin 10  +5V | Pin 12  +5V | | |
 
 ## Spectrum 128 or +2 (4 bit RGBI TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
-|   | Pin 1  X1 | | |
-|   | Pin 2  X2 | | |
+|   | Pin 1  red1 | | |
+|   | Pin 2  blue1 | | |
 | Pin 1  GND | Pin 3  GND | Pin 2 | |
-| Pin 2  Bgreen | Pin 4  Bgreen | Pin 3 | Intensity |
-| Pin 3  Bred | Pin 5  Bred | | |
-| Pin 4  Bblue | Pin 6  Bblue | | |
-| Pin 5  RED | Pin 7  RED | Pin 7 | |
+| Pin 2  green2 | Pin 4  green2 | Pin 3 | Intensity |
+| Pin 3  red2 | Pin 5  red2 | | |
+| Pin 4  blue2 | Pin 6  blue2 | | |
+| Pin 5  RED3 | Pin 7  RED3 | Pin 7 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 4 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 6 | |
+| Pin 7  GREEN3 | Pin 9  GREEN3 | Pin 6 | |
 | Pin 8  VSYNC | Pin 10  VSYNC | | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 8 | |
+| Pin 9  BLUE3 | Pin 11  BLUE3 | Pin 8 | |
 | Pin 10  +5V | Pin 12  +5V | | |
 
 
 ## IBM PC MDA, CGA, EGA (2, 4 or 6 bit TTL) / Olivetti Prodest PC1 (4 bit RGBI TTL) / Commodore 128 80 column (4 bit RGBI TTL)
 | RGBtoHDMI 10 way IDC | RGBtoHDMI 12 way IDC | 9 way D-Type | Notes |
 | --------- | ------------- | ----- | ----- |
-|   | Pin 1  X1 | | |
-|   | Pin 2  X2 | | |
+|   | Pin 1  red1 | | |
+|   | Pin 2  blue1 | | |
 | Pin 1  GND | Pin 3  GND | Pin 1 | |
-| Pin 2  Bgreen | Pin 4  Bgreen | Pin 6| Intensity in CGA |
-| Pin 3  Bred | Pin 5  Bred | Pin 2| |
-| Pin 4  Bblue | Pin 6  Bblue | Pin 7| |
-| Pin 5  RED | Pin 7  RED | Pin 3 | |
+| Pin 2  green2 | Pin 4  green2 | Pin 6| Intensity in CGA |
+| Pin 3  red2 | Pin 5  red2 | Pin 2| |
+| Pin 4  blue2 | Pin 6  blue2 | Pin 7| |
+| Pin 5  RED3 | Pin 7  RED3 | Pin 3 | |
 | Pin 6  HSYNC | Pin 8  HSYNC | Pin 8 | |
-| Pin 7  GREEN | Pin 9  GREEN | Pin 4 | |
+| Pin 7  GREEN3 | Pin 9  GREEN3 | Pin 4 | |
 | Pin 8  VSYNC | Pin 10  VSYNC | Pin 9 | |
-| Pin 9  BLUE | Pin 11  BLUE | Pin 5 | |
+| Pin 9  BLUE3 | Pin 11  BLUE3 | Pin 5 | |
 | Pin 10  +5V | Pin 12  +5V | N/C | |
   
-Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector  
+Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector connected to ribbon from GND to BLUE3 
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
@@ -207,11 +207,15 @@ You can now make up the following lead:
 | Pin 3  U | Pin 6 | 6847 PIN 10 (PB) |
 | Pin 4  Y | Pin 3 | Y |
 | Pin 5  V | Pin 7 | 6847 PIN 11 (PA) |
-| Pin 6  +5V| Pin 8 | Leave unconnected if powering Pi externally |
+| Pin 6  +5V| Pin 8 | Leave unconnected if powering Pi externally but it is preferable to power the Pi from the Dragon |
 
 Pick up the sound from DIN pin 1 to feed to an external amplifier.  
-You might also have to adjust RV2 to set the DC level of the video output so that sync tips are at 0V.  
-(It won't lock if they are below 0V)
+You might also have to adjust RV2 to set the DC level of the video output so that sync tips are at 0V.   
+(It won't lock if they are below 0V)  
+
+Photo of modified Dragon 32:
+
+[[images/cables/dragon.jpg]]
 
 ## PAL Tandy color computer 1/2/MC10 (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
@@ -248,6 +252,28 @@ You will also have to pick up the sound internally to connect to an external amp
 | Pin 6  +5V| N/C | |
 
 Note: the ZX80/81 require a composite video mod
+
+
+## TRS80 Model 1 (Mono) / Video Genie
+| RGBtoHDMI 6 way IDC | 5 way DIN | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | Pin 5 | |
+| Pin 2  SYNC | Pin 3 | Picks up mod sync signal |
+| Pin 3  U | Pin 5 | GND |
+| Pin 4  Y | Pin 4 | Video |
+| Pin 5  V | Pin 5 | GND |
+| Pin 6  +5V | Pin 1 | Leave unconnected if powering Pi externally |
+
+An unmodified TRS80 will work but you will have to use the auto calibrate occasionally because the composite sync signal is generated by resistor capacitor monostables which drift with temperature.  
+If you make the following modification, an alternative sync signal which is timed by the crystal can be output on an unused pin of the video connector and then the auto calibration should only need to be done once during initial setup.  
+Connect pin 1 (HDRV) of Z6 (74C04) to Pin 3 of the 5 way video DIN socket.
+
+Use the "TRS_80" profile for an unmodified machine and "TRS_80_Modified" for one with the modification.
+
+This modification can also be performed on the Video Genie with the HDRV signal being on pin 13 of IC1 in the Sync Gen (Untested)
+
+Photo of mod on a 50Hz (PAL) TRS80 Model 1 Level II:  
+[[images/cables/trs80.jpg]]
 
 ## Commodore 64 (with c0pperdragon's YUV interface)
 | RGBtoHDMI 6 way IDC | 4 pole 3.5mm jack plug | Notes |
