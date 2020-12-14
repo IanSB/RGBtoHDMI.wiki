@@ -20,7 +20,7 @@ If you have an analog board you won't have the IDC header but you can use a micr
 Cut off the legs of the 4 switches flush with the PCB before soldering so there is no protusion which would make it difficult to plug an IDC header into P2  
 The cathode of the leds is marked with a "K" and is the shorter lead  
 
-NOTE P5 will only be supplied / fitted if you have an analog or extender board
+NOTE P5 will only be supplied / fitted if you have an analog or extender board  
 Fit the 4 way socket P5 into holes marked DAT CLK STB P19 if using the analog board.  
 Fit the 4 way socket P5 in the holes maked grn1 red0 grn0 blu0 if using the 12 bit extender board.  
 
