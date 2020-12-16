@@ -1,0 +1,48 @@
+## ABUG
+
+A talk by one of the project developers:
+[The RGBtoHDMI project](http://abug.org.uk/index.php/2020/07/04/the-rgb-to-hdmi-project-ian-bradbury/)
+
+## Retro Hack Shack
+
+An in depth series of videos by Aaron Newcomb, including building his own boards:
+
+[Add HDMI To Your Vintage Computers! Part 1](https://www.youtube.com/watch?v=8lnaI7TY0qQ)
+
+[Add HDMI To Your Vintage Computers! Part 2](https://www.youtube.com/watch?v=xGO3N1ThHFA)
+
+[Add HDMI To Your Vintage Computers! Part 3](https://www.youtube.com/watch?v=Wm2eo4BEna4)
+
+Part (1) covers building the digital board.
+
+Part (2) covers CGA and EGA to the Tandy 1000.
+
+Part (3) covers a deep dive into analog board, and getting this to work with the TRS 80 Color Computer.
+
+## Mr Lurche's Things
+
+[Tandy 1000HX: Upgrades and Games!](https://www.youtube.com/watch?v=UBbkzDF0aWU)
+
+## Derek Osborn
+
+[RBGi to HDMI Video Processor on Tandy 1000 Personal Computers - Part 1](https://www.youtube.com/watch?v=px6AXFZPiSE)
+
+[RBGi to HDMI Video Processor on Tandy 1000 Personal Computers - Part 2](https://www.youtube.com/watch?v=PJpoerUSVFM)
+
+## brostenen
+
+A series of videos on c0pperdragon's Custom Amiga adapter for RGBtoHDMI:
+
+[Internal Amiga500 RGB to HDMI adaptor - Part 1 of 4](https://www.youtube.com/watch?v=MC5SgemPVco)
+
+[Internal Amiga500 RGB to HDMI adaptor - Part 2 of 4](https://www.youtube.com/watch?v=njBRhLNQJFA)
+
+[Internal Amiga500 RGB to HDMI adaptor - Part 3 of 4](https://www.youtube.com/watch?v=ce9_zrPjY8U)
+
+[Internal Amiga500 RGB to HDMI adaptor - Part 4 of 4](https://www.youtube.com/watch?v=AXXOjtuOfrI)
+
+[RGBtoHDMI Update](https://www.youtube.com/watch?v=dfqqnw3MeTc)
+
+For further details, see:
+https://github.com/c0pperdragon/Amiga-Digital-Video
+
