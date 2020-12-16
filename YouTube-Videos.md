@@ -1,6 +1,7 @@
 ## ABUG
 
-A talk by one of the project developers:
+A talk by Ian Bradbury, one of the project's main developers:
+
 [The RGBtoHDMI project](http://abug.org.uk/index.php/2020/07/04/the-rgb-to-hdmi-project-ian-bradbury/)
 
 ## Retro Hack Shack
