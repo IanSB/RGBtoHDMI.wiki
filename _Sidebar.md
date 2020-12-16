@@ -1,7 +1,6 @@
 [[Home]]
 
 Construction (current designs)
-
 * [[Bill of Materials (12-Bit Board)]]
 * [[Bill of Materials (12-Bit Extender)]]
 * [[Bill of Materials (Analog Board)]]
@@ -25,3 +24,4 @@ User Documentation
 * [[Kit Assembly Notes]]
 * [[Troubleshooting]]
 * [[Mode 7 Clock Modification]]
+* [[YouTube Videos]]
