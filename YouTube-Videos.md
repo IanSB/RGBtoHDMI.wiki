@@ -30,6 +30,9 @@ Part (3) covers a deep dive into analog board, and getting this to work with the
 
 [RBGi to HDMI Video Processor on Tandy 1000 Personal Computers - Part 2](https://www.youtube.com/watch?v=PJpoerUSVFM)
 
+Derek sells an adapter for the Tandy 1000 on his tindie store:
+https://www.tindie.com/products/cyberneticsys/tandy-1000-cga-ega-to-hdmi-dvi-or-vga-converter/
+
 ## brostenen
 
 A series of videos on c0pperdragon's Custom Amiga adapter for RGBtoHDMI:
