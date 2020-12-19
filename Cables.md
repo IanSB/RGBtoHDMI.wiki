@@ -199,7 +199,9 @@ Connect the following signals to the top of the DIN connector:
 6847 Pin 10 (PB) to DIN pin 6  
 6847 Pin 11 (PA) to DIN pin 7  
 6847 Pin 17 (+5v) to DIN pin 8  
-Disconnect one end of R65 to disable the colour subcarrier and give mono video on the video output.
+Disconnect one end of R65 to disable the colour subcarrier and give mono video on the video output.  
+
+Your original composite cable can still be plugged in after this mod but you have to reconnect R65 to get composite colour  
 
 You can now make up the following lead:
 | RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
