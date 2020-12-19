@@ -213,7 +213,7 @@ Pick up the sound from DIN pin 1 to feed to an external amplifier.
 You might also have to adjust RV2 to set the DC level of the video output so that sync tips are at 0V.   
 (It won't lock if they are below 0V)  
 
-Photo of modified Dragon 32:
+Photo of modified Dragon 32: (This picked up up +5v from the modulator chip)
 
 [[images/cables/dragon.jpg]]
 
