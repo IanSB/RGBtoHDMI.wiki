@@ -194,7 +194,7 @@ Remove the existing 3 pin (5 way) sound and video DIN socket from the power supp
 Take a 270° 8 way pcb mounting DIN socket and cut off all the solder pins except those equivalent to the ones on the original DIN connector. I used this one:   
 https://uk.farnell.com/deltron-components/671-0801/din-audio-video-conn-jack-8pos/dp/2989969  
  
-Solder this in place of the 3 pin connector on the power supply board.  
+Solder this in place of the original DIN on the power supply board.  
 Connect the following signals to the top of the DIN connector:  
 6847 Pin 10 (PB) to DIN pin 6  
 6847 Pin 11 (PA) to DIN pin 7  
