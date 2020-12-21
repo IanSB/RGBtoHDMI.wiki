@@ -214,8 +214,8 @@ You can now make up the following lead:
 | Pin 6  +5V| Pin 8 | Leave unconnected if powering Pi externally but it is preferable to power the Pi from the Dragon |
 
 Pick up the sound from DIN pin 1 to feed to an external amplifier.  
-You might also have to adjust RV2 to set the DC level of the video output so that sync tips are at 0V.   
-(It won't lock if they are below 0V)  
+You will probably also have to adjust RV2 to set the DC level of the video output so that sync tips are at 0V (It won't lock if they are below 0V)
+After connecting the the converter, adjust RV2 until you get a locked stable image.  
 
 Photo of modified Dragon 32: (This picked up +5v from another chip)
 
