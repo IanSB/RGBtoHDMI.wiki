@@ -18,7 +18,9 @@ There are currently three different hardware implementations of RGBtoHDMI:
 
 All of these are supported by a common software release for the Pi.
 
-For more details on the available hardware, see the [[Hardware Guide]].
+For more details on the available hardware, see the [[Hardware Guide]].  
+
+See the [[Cables]] section for details on wiring up supported computers.
 
 ## Getting Started
 
