@@ -1,3 +1,7 @@
+## Jan Beta Review (6th Jan 2021)
+
+[Amiga HDMI with a Raspberry Pi! (RGBtoHDMI)](https://www.youtube.com/watch?v=e8brkYFoO9I)
+
 ## ABUG
 
 An ABUG talk by Ian Bradbury, one of the project's main developers:
