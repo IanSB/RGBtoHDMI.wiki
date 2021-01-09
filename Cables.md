@@ -1,4 +1,4 @@
-# 16 way (12 bit extender) or 12 way (8 bit main board) IDC header to TTL computer connections
+# 16 way (12 bit extender) or 12 way (RGBtoHDMI main board) IDC header to TTL computer connections
 
 Note: 3 bit RGB TTL computers like the BBC micro, Oric/Atmos, QL or Camputers Lynx can also be connected via the 6 way IDC on the analog board or 3 bit TTL buffer board. (See below)  
 For connections using the 10 way header on the old 6 bit design visit here: [[old 6 bit connections]]
