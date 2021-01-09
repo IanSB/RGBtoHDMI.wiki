@@ -16,6 +16,7 @@ Construction (older designs)
 * [[Assembly Notes (Atom Board)]]
 
 User Documentation
+* [[Supported Computers]]
 * [[Quick Start Guide]]
 * [[Reference Guide]]
 * [[Hardware Guide]]
