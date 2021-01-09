@@ -1,3 +1,5 @@
+Note: you can change the CPLD from the menus so you can easily switch between BBC/RGB/YUV so the limiting factor is which interface (analog/digital) you are using
+
 BBC CPLD with digital interface:
 
     Acorn_Atom_TTL
