@@ -159,7 +159,7 @@ RGB CPLD with digital interface:
 * RML_480Z
 * Sinclair_QL
 * Spectrum_128_+2
-* Standard_PC
+* Standard_PC (Auto detects MDA / CGA / EGA)
 * Tandy_1000
 * Tseng_ET3000AX
 * ZX80
