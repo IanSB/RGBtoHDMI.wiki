@@ -1,6 +1,8 @@
-## Jan Beta Review (6th Jan 2021)
+## Jan Beta Review
 
-[Amiga HDMI with a Raspberry Pi! (RGBtoHDMI)](https://www.youtube.com/watch?v=e8brkYFoO9I)
+[Amiga HDMI with a Raspberry Pi! (RGBtoHDMI)](https://www.youtube.com/watch?v=e8brkYFoO9I) (6th Jan 2021)
+
+[Amiga RGBtoHDMI (with a Pi) Updates (RGBtoHDMI)](https://www.youtube.com/watch?v=9baCd5O2nG4) (15th Jan 2021)
 
 ## ABUG
 
