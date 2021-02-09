@@ -26,9 +26,9 @@ Part (1) covers building the digital board.
 
 Part (2) covers CGA and EGA to the Tandy 1000.
 
-Part (3) covers a deep dive into analog board, and getting this to work with the TRS 80 Color Computer.
+Part (3) covers a deep dive into analog board, and getting this to work with the Tandy Color Computer 1.
 
-Part (4) covers various upgrades to an NSTC Co Co 3.
+Part (4) covers various upgrades to an NSTC Tandy Color Computer 3.
 
 ## Mr Lurche's Things
 
