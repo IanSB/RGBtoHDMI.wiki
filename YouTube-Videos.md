@@ -20,11 +20,15 @@ An in depth series of videos by Aaron Newcomb, including building his own boards
 
 [Add HDMI To Your Vintage Computers! Part 3](https://www.youtube.com/watch?v=Wm2eo4BEna4)
 
+[Add HDMI To Your Vintage Computers! Part 4](https://www.youtube.com/watch?v=pJgq_Wc5DgI)
+
 Part (1) covers building the digital board.
 
 Part (2) covers CGA and EGA to the Tandy 1000.
 
 Part (3) covers a deep dive into analog board, and getting this to work with the TRS 80 Color Computer.
+
+Part (4) covers various upgrades to an NSTC Co Co 3.
 
 ## Mr Lurche's Things
 
