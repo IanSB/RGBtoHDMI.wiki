@@ -2,7 +2,7 @@
 
 [Replacing a Laptop LCD With a Raspberry Pi Zero](https://www.youtube.com/watch?v=ywWMhFoXHXo) (29th April 2021)
 
-Building an RGBtoHDMI, debugging it, fitting in internally into an Amstrad PPC.
+Building an RGBtoHDMI, debugging it and fitting it internally into an Amstrad PPC.
 
 ## Jan Beta Review
 
