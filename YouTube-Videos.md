@@ -1,8 +1,16 @@
+## Noel's Retro Lab
+
+[Replacing a Laptop LCD With a Raspberry Pi Zero](https://www.youtube.com/watch?v=ywWMhFoXHXo) (29th April 2021)
+
+Building an RGBtoHDMI, debugging it, fitting in internally into an Amstrad PPC.
+
 ## Jan Beta Review
 
-[Amiga HDMI with a Raspberry Pi! (RGBtoHDMI)](https://www.youtube.com/watch?v=e8brkYFoO9I) (6th Jan 2021)
+[Amiga 2000 RGBtoHDMI Installation](https://www.youtube.com/watch?v=tY9rlulb_0A)(16th April 2021)
 
 [Amiga RGBtoHDMI (with a Pi) Updates (RGBtoHDMI)](https://www.youtube.com/watch?v=9baCd5O2nG4) (15th Jan 2021)
+
+[Amiga HDMI with a Raspberry Pi! (RGBtoHDMI)](https://www.youtube.com/watch?v=e8brkYFoO9I) (6th Jan 2021)
 
 ## ABUG
 
