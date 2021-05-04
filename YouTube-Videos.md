@@ -14,7 +14,7 @@ Building an RGBtoHDMI, debugging it and fitting it internally into an Amstrad PP
 
 ## 10 Minute Amiga Retro Cast
 
-[RGB to HDMI Review for the Amiga 500 - 10MARC Episode 91](https://www.youtube.com/watch?v=3RyqW_wMVHM)
+[RGB to HDMI Review for the Amiga 500 - 10MARC Episode 91](https://www.youtube.com/watch?v=3RyqW_wMVHM) (29th March 2021)
 
 ## ABUG
 
