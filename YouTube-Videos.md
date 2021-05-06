@@ -4,6 +4,10 @@
 
 Building an RGBtoHDMI, debugging it and fitting it internally into an Amstrad PPC.
 
+## Casual Retro Gamer (CRG)
+
+[Lets build an RGBtoHDMI adaptor for the Amiga 500](https://www.youtube.com/watch?v=5JaUkeGv4JE) (25th April 2021)
+
 ## Jan Beta Review
 
 [Amiga 2000 RGBtoHDMI Installation](https://www.youtube.com/watch?v=tY9rlulb_0A)(16th April 2021)
