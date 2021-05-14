@@ -18,5 +18,3 @@ Only the following Pi Models are officially supported:
 - Raspberry Pi Zero WH ( [PiHut](https://thepihut.com/products/raspberry-pi-zero-wh-with-pre-soldered-header) / [Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-zero-wh-with-pre-soldered-header) ) [ with headers ]
 
 40 Way headers are also available from the above sellers
-
-Other suppliers can be located using: http://www.thepilocator.com/
