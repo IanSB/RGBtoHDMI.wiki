@@ -1,10 +1,12 @@
+## Noel's Retro Lab
+
+[Best CGA to HDMI Conversion with a Raspberry Pi?](https://www.youtube.com/watch?v=p7ceH8Ol2qE) (27th May 2021)
+
+[Replacing a Laptop LCD With a Raspberry Pi Zero](https://www.youtube.com/watch?v=ywWMhFoXHXo) (29th April 2021)
+
 ## Adrian's Digital Basement
 
 [The TTL RGB2HDMI Raspberry Pi solution, some CHIP SBCs, SIMM sockets and formatting 720k floppies](https://www.youtube.com/watch?v=iGLE0J0sZOQ) (19th May 2021)
-
-## Noel's Retro Lab
-
-[Replacing a Laptop LCD With a Raspberry Pi Zero](https://www.youtube.com/watch?v=ywWMhFoXHXo) (29th April 2021)
 
 Building an RGBtoHDMI, debugging it and fitting it internally into an Amstrad PPC.
 
