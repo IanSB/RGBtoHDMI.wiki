@@ -6,6 +6,10 @@
 
 ## Adrian's Digital Basement
 
+[Adding HDMI to a stock Macintosh Classic](https://www.youtube.com/watch?v=pvjsXbz1xlk) (5th June 2021)
+
+Adding a RGBtoHDMI to a MAC Classic to get pixel perfect HDMI video.
+
 [The TTL RGB2HDMI Raspberry Pi solution, some CHIP SBCs, SIMM sockets and formatting 720k floppies](https://www.youtube.com/watch?v=iGLE0J0sZOQ) (19th May 2021)
 
 Building an RGBtoHDMI, debugging it and fitting it internally into an Amstrad PPC.
