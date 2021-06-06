@@ -9,7 +9,7 @@ The BBC micro input and the VGA output were then connected to two inputs of an o
 [[images/lag1.png]]
 
 Yellow is the BBC source and Cyan is the VGA output  
-The width of one "burst" is one frame of video and the output is lagging the input by a small amount.
+The width of one "burst" is one frame of video and the output is lagging the input by much less than a frame.
 
 Zooming in on this shows the output lagging the input by 3.6 milliseconds:
 [[images/lag2.png]]
