@@ -2,7 +2,7 @@ See the [[Cables]] section for documentation on wiring up supported computers
 
 Note: There are three different versions of the CPLD firmware which you can program into the RGBtoHDMI board.  
 
-Each CPLD version contains features that allow it to work with different types of source but it was not possible to fit all the required features into the CPLD at the same time so they have been split as follows: 
+Each CPLD firmware version contains features that allow it to work with different types of source but it was not possible to fit all the required features into the CPLD at the same time so they have been split as follows: 
  
 The BBC CPLD supports capturing the BBC micro's mode 7 Teletext output  
 The RGB CPLD supports separate syncs and additional bit depths and multipliers etc.  
