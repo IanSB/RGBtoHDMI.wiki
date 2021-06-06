@@ -21,6 +21,7 @@ User Documentation
 * [[Quick Start Guide]]
 * [[Reference Guide]]
 * [[Hardware Guide]]
+* [[Lag Measurement]]
 * [[Tutorial on Adding a New Profile]]
 * [[Gallery of Screencaps]]
 * [[Kit Assembly Notes]]
