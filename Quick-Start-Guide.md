@@ -228,7 +228,13 @@ After changing the Resolution and/or Scaling settings, you need to allow the sys
 This will happen automatically when you exit the Main Menu by selecting the Return option:
 [[images/quick_start/reboot.png]]
 
+<<<<<<< HEAD
+If for some reason you end up with a blank screen (because the resolution or refresh rate you chose was not compatible with your monitor), you can restore the default Resolution by holding down the Menu button (SW1) as the Pi boots. Hold the button down until the Pi's "Rainbow" screen appears, wait a couple more seconds, then release it.
+
+Note most older monitors do not support 50Hz refresh rates but newer ones usually do. At least some older 4:3 1600x1200 monitors made by HP support 50Hz.
+=======
 If for some reason you end up with a blank screen (because the resolution you chose was not compatible with your monitor), you can restore the default Resolution by holding down the Menu button (SW1) as the Pi boots. Hold the button down until you see a text message indicating recovery mode, then release it.
+>>>>>>> upstream/master
 
 ### Auto Calibration 
 
