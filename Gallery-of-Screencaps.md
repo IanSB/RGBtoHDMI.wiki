@@ -105,10 +105,11 @@ Apple II:
 
 [NTSC Artifact Colours (Composite):](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigraphics.png)
 [[images/gallery/appleiigraphics.png]]
-Note the 4 lines of text in mixed modes will have artifacts in composite mode
+The 4 lines of text in mixed modes will have artifacts when using composite video
 
 [NTSC Artifact Colours (Apple IIc TTL):](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigraphicsttl.png)
 [[images/gallery/appleiigraphicsttl.png]]
+The 4 lines of text in mixed modes will be clean when using the Apple IIc TTL interface (Same signals available internally on Apple IIe)
 
 [Game1:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame1.png)
 [[images/gallery/appleiigame1.png]]
