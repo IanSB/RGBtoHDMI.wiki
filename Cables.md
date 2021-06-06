@@ -301,8 +301,9 @@ You will also have to pick up the sound internally to connect to an external amp
 | Pin 5  V | GND | |
 | Pin 6  +5V| N/C | |
 
-Note: the ZX80/81 require a composite video mod
-
+Notes: 
+The ZX80/81 require a composite video mod.
+The PAL encoder on the PAL Apple IIe must be disabled (switch on motherboard) and artifact colour will only work with the manual SW2 switch. (NTSC Apples and PAL Apple II+ will auto detect colour modes)
 
 ## TRS80 Model 1 (Mono) / Video Genie
 | RGBtoHDMI 6 way IDC | 5 way DIN | Notes |
