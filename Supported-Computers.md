@@ -1,4 +1,15 @@
-Note: you can change the CPLD from the menus so you can easily switch between BBC/RGB/YUV so the limiting factor is which interface (analog/digital) you are using
+Note: There are three different versions of the CPLD firmware which you can program into the RGBtoHDMI board.  
+
+Each CPLD version (BBC, RGB or YUV) contains features that allow it to work with different types of source:  
+The BBC CPLD supports capturing the BBC micro's mode 7 Teletext output  
+The RGB CPLD supports separate syncs and additional bit depths and multipliers etc.  
+The YUV CPLD supports YUV sub-sampling, leading sync edge triggering, PAL switch etc.  
+
+All three CPLDs support a common subset of features so some profiles will work with any version as long as they only use that subset but any profile that uses one of the special features will only work with that version of the CPLD firmware. 
+( 
+
+You can reprogram the CPLD firmware from the menus at any time so you can easily switch between BBC/RGB/YUV.  
+The limiting factor restricting which computers will work with your RGBtoHDMi is which hardware interface you are using. 
 
 BBC CPLD with digital interface:
 
@@ -6,6 +17,7 @@ BBC CPLD with digital interface:
     Acorn_Electron
     Acorn Teletext
     Amiga
+    Apple IIc TTL
     BBC_Master
     BBC_Micro
     BBC_NuLA_3bpp_Mode7
@@ -15,29 +27,44 @@ BBC CPLD with digital interface:
     Communicator_Mode7
     Oric
     RML_480Z
+    Sam Coupe
     Sinclair_QL
-    ZX80
+    ZX80_TTL
 
 RGB CPLD with digital interface:
 
     Acorn_Atom_TTL
     Acorn_Electron
     Amiga
+    Amiga 2000
+    Apple IIc TTL
     Aquarius
     Atari_ST
+    Atari STE
     Camputers_Lynx
     Colour_Genie
     Commodore_128-80col
-    Oak_OTIVGA
+    Laser 128
+    Mac Classic
     Olivetti Prodest-PC1
     Oric
+    PC CGA MDA
+    PC EGA
+    PC ET3000AX
+    PC OTIVGA
     RML_480Z
+    Sam Coupe
     Sinclair_QL
     Spectrum_128_+2
-    Standard_PC (Auto detects MDA / CGA / EGA)
-    Tandy_1000
-    Tseng_ET3000AX
-    ZX80
+    Tandy_1000 200 Lines
+    Tandy 1000 225 Lines
+    ZX80_TTL
+
+YUV CPLD with digital interface:
+
+    Apple IIc TTL
+    Tandy TRS80 Model 3
+    ZX80 TTL
 
 BBC CPLD with analog interface:
 
@@ -61,12 +88,13 @@ RGB CPLD with analog interface:
     RML_480Z
     Sinclair_QL
     Spectrum_+2A+3
+    Tandy Color Computer 3 (requires U7 fitted on rear of analog interface)
 
-YUV CPLD with analog interface: (Note the YUV CPLD doesn't work with the digital interface)
+YUV CPLD with analog interface:
 
     Acorn_Atom
     Acorn_System_5
-    Apple_II
+    Apple_II / IIe / IIc (composite)
     Atari_800 (requires c0pperdragon's YUV interface)
     Commodore_64 (requires c0pperdragon's YUV interface)
     Dragon
