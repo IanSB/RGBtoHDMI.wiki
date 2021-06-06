@@ -4,6 +4,11 @@
 
 Adding a RGBtoHDMI to a MAC Classic to get pixel perfect HDMI video.
 
+[Laser 128EX: A ROM upgrade, glorious RGB output, 1meg of RAM and a teardown](https://www.youtube.com/watch?v=DHooJIb4xeE&t=931s
+) (29th May 2021)
+
+Using RGBtoHDMI with the Laser 128 + custom palette:
+
 [The TTL RGB2HDMI Raspberry Pi solution, some CHIP SBCs, SIMM sockets and formatting 720k floppies](https://www.youtube.com/watch?v=iGLE0J0sZOQ) (19th May 2021)
 
 Building an RGBtoHDMI, debugging it and fitting it internally into an Amstrad PPC.
@@ -13,6 +18,12 @@ Building an RGBtoHDMI, debugging it and fitting it internally into an Amstrad PP
 [Best CGA to HDMI Conversion with a Raspberry Pi?](https://www.youtube.com/watch?v=p7ceH8Ol2qE) (27th May 2021)
 
 [Replacing a Laptop LCD With a Raspberry Pi Zero](https://www.youtube.com/watch?v=ywWMhFoXHXo) (29th April 2021)
+
+## Retro Recipes
+
+[FULL Amiga HDMI on 1 cable: The FASTEST hi-res A500! Vampire + RGB2HDMI](https://www.youtube.com/watch?v=Xz1_W0oKH14) (8th May 2021)
+
+Retro Recipies installing a c0pperdragon Amiga board with Vampire board.
 
 ## Casual Retro Gamer (CRG)
 
