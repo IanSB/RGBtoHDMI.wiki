@@ -1,7 +1,7 @@
 Lag was measured as follows:
 
 A bbc micro was programmed to flash it's screen from black to white once every 8 frames.  
-This is to ensure that any measurement shows up lags of multiple frames. 
+The 8 frame delay is to ensure that any measurement shows up lags of multiple frames. 
  
 It's output was connected to an RGBtoHDMI and the HDMI output was connected to a HDMI to VGA converter to produce an analog VGA output.  
 The BBC micro input and the VGA output were then connected to two inputs of an oscilloscope and displayed:  
