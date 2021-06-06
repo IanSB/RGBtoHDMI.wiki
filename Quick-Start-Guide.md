@@ -110,6 +110,7 @@ The first time RGBtoHDMI is used, it's necessary to configure a few settings:
 - the Profile for the source system  
 and optionally:
 - the output Resolution that best matches the monitor you are using
+- the output Refresh rate that best matches the computer you are using
 - the Scaling option (this impacts image quality)
 
 This is done through a series of on-screen menus operated by the three buttons on the "Hat":
@@ -151,7 +152,9 @@ The "Resolution" setting controls the video resolution the Pi outputs to your mo
 
 The resolution setting is set to "Auto" on first power up and in many cases it can be left on that setting. 
  
-This setting will generate the screen output according to the Extended Display and Identification Data present in your monitor which should specify the default resolution of your monitor.    
+This setting will generate the screen output according to the Extended Display and Identification Data present in your monitor which should specify the default resolution of your monitor. 
+   
+### Configuring the Refresh setting
 
 The "Refresh" setting controls the refresh rate of the video signal the Pi outputs to your monitor.
 
