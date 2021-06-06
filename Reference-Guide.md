@@ -93,17 +93,23 @@ Atari GTIA - decodes 256 Atari colours from c0pperdragons's YUV converter
   
 The above options are still under development.  
 
-### NTSC Artifact Colour
+### Artifact Colour
 
 _Values: On / Off_
 
 Manually turns NTSC artifacting on and off
 
-### Colour Phase
+### Artifact Phase
 
-_Values: 0-3_
+_Values: 0 / 90 / 180 / 270_
 
 Selects which NTSC quadrant the artifact colours use. This should be adjusted until the artifact colours look correct.
+
+### Artifact Quality
+
+_Values: Soft / Normal / Sharp_
+
+Selects the artifact quality: Adjust for personal preference.
 
 ## Preferences Menu
 
@@ -124,6 +130,25 @@ Sets the intensity of the scanlines.
 0 = black, 15 = very slightly dimmed compared to the non-scanlines.
 
 _Values: 0-15_
+
+### Swap Aspect 625<>525
+
+_Values: Off / On_
+
+When enabled changes the output aspect ratio of 625 to look like 525 and vice versa (depending on the source)
+This will only work with some profiles such as Apple II, Amiga, Atari and Commodore 64
+
+### Crop Border (Zoom)
+
+_Values: 0% to 100%_
+
+Crops the border size of the capture area.
+
+0% = no cropping
+100% = crop to the minimum size from the geometry menu
+
+With "Integer" scaling, this simply crops off the excessive border but leaves the scaling unchanged.  
+With "Interpolated" scaling, the border area is cropped off and the new cropped area is scaled to fill the screen so it acts like a zoom function. 
 
 ### Teletext Deinterlace
 
@@ -165,24 +190,6 @@ Converts a 3:2 progressive image to 4:3
 Same as Teletext Scaling but for non-teletext modes.  
 This option will only have an effect on 3:2 screens and is generally only useful for the Camputers lynx and Oric which have 6 Mhz pixel clocks.
 
-### Swap Aspect 625<>525
-
-_Values: Off / On_
-
-When enabled, it makes some PAL sources output with an NTSC aspect ratio and vice-versa
-
-### Crop Border
-
-_Values: 0% to 100%_
-
-Crops the size of the capture area.
-
-0% = no cropping
-100% = crop to the minimum size from the geometry menu
-
-With "Integer" scaling, this simply crops off the excessive border but leaves the scaling unchanged.  
-With "Interpolated" scaling, the border area is cropped off and the new cropped area is scaled to fill the screen so it acts like a zoom function. 
-
 ### ScreenCap Size
 
 _Values: Normal / Full Screen / 4:3 Crop / Full 4:3 Crop_
@@ -192,6 +199,12 @@ Normal - captures with screen aspect ratio usually at half size
 Full Screen - captures with screen aspect ratio at full screen size  
 4:3 Crop - captures with 4:3 aspect ratio usually at half size  
 Full 4:3 Crop - captures with 4:3 aspect ratio at full screen size  
+
+### Powerup Message
+
+_Values: Off / On_
+
+Enables or disables the power up message that shows the current resolution, refresh, interface, scaling and profile
 
 ## Settings Menu
 Adjusts setting that are generally left unchanged
@@ -262,6 +275,13 @@ _Values: 1 to 4_
 
 Controls the number of frame buffers used to buffer the video signal. Settings 2 to 4 add 1 to 3 frames of lag respectively to the output.  
 The default is 1 and it is only useful to use other options to prevent tearing if genlock is disabled.
+
+### HDMI Grey Standby
+
+_Values: Off / On_ 
+
+Turns off the HDMI output if the computer is displaying a grey screen with RGB values 0xAAA
+This can be used with the vampire and a priority HDMI switcher to automaticall switch between the two HDMI sources.
 
 ### Return Position
 
@@ -559,49 +579,49 @@ If AC coupling is selected, the DAC-G setting will have to be adjusted appropria
 
 ### DAC-A: G Hi
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the highest green level above black
 
 ### DAC-B: G Lo
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the lowest green level above black
 
 ### DAC-C: RB Hi
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the highest red and blue levels above black
 
 ### DAC-D: RB Lo
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the lowest red and blue levels above black
 
 ### DAC-E: Sync
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage threshold of the sync input
 
 ### DAC-F: G/V Sync
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the Vsync input which is also connected to the green signal.    
 If Sync on G/V is set to "on" (see above) this can be used to detect sync on green.
 
 ### DAC-G: G Clamp
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 The G input is clamped using sync tip clamping in AC coupling mode and this sets the clamping voltage level.  
 For RGB inputs, this is normally set to 0
 
-Unused DAC levels should be set to 255
+Unused DAC levels should be set to Disabled
 
 ## Sampling Menu (6 BIT YUV analog inputs)
 
@@ -700,37 +720,37 @@ If AC coupling is selected, the Clamp type and DAC-G settings will have to be ad
 
 ### DAC-A: Y Hi
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the highest Y level above black
 
 ### DAC-B: Y Lo
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the lowest Y level above black
 
 ### DAC-C: UV Hi
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the highest U and V levels
 
 ### DAC-D: UV Lo
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the lowest U and V levels
 
 ### DAC-E: Sync
 
-_Values: 0 to 255_
+_Values: 0 to 255 / Disabled_
 
 Sets the voltage threshold of the sync input
 
 ### DAC-F: Y/V Sync
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the Vsync input which is also connected to the Y signal.  
 When Sync on Y/V is set to off, this is used to discriminate the Vsync signal on 6847 sources.  
@@ -738,11 +758,11 @@ When Sync on Y/V is set to on, sync is detected from the Y input
 
 ### DAC-G: Y Clamp
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 The Y input is clamped using sync tip clamping or back porch clamping in AC coupling mode and this sets the clamping voltage level
 
-Unused DAC levels should be set to 255
+Unused DAC levels should be set to Disabled
 
 ## Sampling Menu (Atom)
 
