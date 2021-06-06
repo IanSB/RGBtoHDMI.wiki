@@ -16,4 +16,4 @@ Zooming in on this shows the output lagging the input by 3.6 milliseconds:
 
 This measurement does include the lag of the HDMI to VGA converter so the actuall lag may be less than the above but the lag of a hdmi to vga converter is generally minimal. 
 
-NOTE: When the menus are displayed, the lag will increase by several frames as the text has to be drawn over the video before sending it out and there isn't enough time to do that without delaying the video. This doesn't affect normal operation as you won't be using it with the menus on screen.
+NOTE: When the menus are displayed, the lag will increase by several frames as the text has to be drawn over the video before sending it out and there isn't enough time to do that without delaying the video. This doesn't affect normal operation as you won't be using it with the menus on screen once everything is configured
