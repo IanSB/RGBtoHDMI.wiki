@@ -105,6 +105,7 @@ Apple II:
 
 [NTSC Artifact Colours:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigraphics.png)
 [[images/gallery/appleiigraphics.png]]
+Note the above is from a composite source. When using the TTL interface on the Apple IIc the 4 lines of text do not have artifacts
 
 [Game1:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame1.png)
 [[images/gallery/appleiigame1.png]]
