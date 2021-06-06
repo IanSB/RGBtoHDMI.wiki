@@ -188,11 +188,11 @@ If you get a blank screen after running the test, it means your monitor doesn't 
 If the EDID has selected the wrong resolution or if you want to manually try some 50Hz resolutions, you can manually select a resolution and refresh rate by cycling through the options and you should choose a resolution that matches your monitor's native physical resolution. For example, if you have a Full-HD monitor, pick 1920x1080. The refresh rate (50Hz or 60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
 
 The refresh rates act as follows:  
-EDID 50Hz-60Hz - Sets the refresh to 50Hz as appropriate if the source is 50Hz and the EDID indicates it will work otherwise output 60Hz.  
+EDID 50Hz-60Hz - Sets the refresh to 50Hz if the source is 50Hz and the EDID indicates it will work otherwise output 60Hz.  
 Force 50Hz-60Hz - Always forces the refresh output to 50Hz or 60Hz as appropriate depending on the source.  
-Force 50Hz-Any - Always forces the refresh output to 50Hz, 60Hz or greater as appropriate depending on the source. 
+Force 50Hz-Any - Always forces the refresh output to 50Hz, 60Hz or greater as appropriate depending on the source.  
 60Hz - Sets the refresh always to 60Hz  
-50Hz - Sets the refresh always to 50Hz
+50Hz - Sets the refresh always to 50Hz  
 
 After changing resolution or refresh you may see a message at the top indicating a reboot is required and this will happen when you exit the menu.  
 
@@ -309,6 +309,11 @@ If you make additional changes, and you want these to be permenant, then you nee
 Note: The "Save Configuration" action applies only to the current profile. If you use several machines (with different profiles) and wanted to enable visible scan lines in all of them, you would need to make the change and repeat "Save Configuration" on each profile in turn. 
 
 If at any time you want to revert back to the original version of the current Profile (with all of your changes removed), then select the "Restore Default Configuration" action. Again, this affects only the current Profile.
+
+You can save up to five different configurations for each profile by altering the "Saved Config" option before using "Save Configuration"
+The "Saved Config" options are "Primary", "Alt1", "Alt2", "Alt3", "Alt4".
+e.g.if you changed "Saved Config" to "Alt1", then enabled scanlines and green screen output and used the "Save Configuration" option then everytime you selected Alt1 in that profile those options would be enabled and selecting the Primary would revert back to the original configuration.
+
 
 ## Documentation
 
