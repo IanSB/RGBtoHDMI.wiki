@@ -17,37 +17,37 @@ Note as mentioned above, some profiles will work with multiple combinations of C
 
 BBC CPLD with digital interface:
 
-    Acorn_Atom_TTL
-    Acorn_Electron
+    Acorn Atom TTL
+    Acorn Electron
     Acorn Teletext
     Amiga
     Apple IIc TTL
-    BBC_Master
-    BBC_Micro
-    BBC_NuLA_3bpp_Mode7
-    BBC_NuLA_12bpp_Mode7
-    Camputers_Lynx
+    BBC Master
+    BBC Micro
+    BBC NuLA 3bpp Mode7
+    BBC NuLA 12bpp Mode7
+    Camputers Lynx
     Communicator
-    Communicator_Mode7
+    Communicator Mode7
     Oric
-    RML_480Z
+    RML 480Z
     Sam Coupe
-    Sinclair_QL
-    ZX80_TTL
+    Sinclair QL
+    ZX80 TTL
 
 RGB CPLD with digital interface:
 
-    Acorn_Atom_TTL
-    Acorn_Electron
+    Acorn Atom TTL
+    Acorn Electron
     Amiga
     Amiga 2000
     Apple IIc TTL
     Aquarius
-    Atari_ST
+    Atari ST
     Atari STE
-    Camputers_Lynx
-    Colour_Genie
-    Commodore_128-80col
+    Camputers Lynx
+    Colour Genie
+    Commodore 128-80col
     Laser 128
     Mac Classic
     Olivetti Prodest-PC1
@@ -56,13 +56,13 @@ RGB CPLD with digital interface:
     PC EGA
     PC ET3000AX
     PC OTIVGA
-    RML_480Z
+    RML 480Z
     Sam Coupe
-    Sinclair_QL
-    Spectrum_128_+2
-    Tandy_1000 200 Lines
+    Sinclair QL
+    Spectrum 128 +2
+    Tandy 1000 200 Lines
     Tandy 1000 225 Lines
-    ZX80_TTL
+    ZX80 TTL
 
 YUV CPLD with digital interface:
 
@@ -72,49 +72,49 @@ YUV CPLD with digital interface:
 
 BBC CPLD with analog interface:
 
-    Acorn_Electron
+    Acorn Electron
     Acorn Teletext
-    Amstrad_CPC
-    BBC_Master
-    BBC_Micro
-    Camputers_Lynx
+    Amstrad CPC
+    BBC Master
+    BBC Micro
+    Camputers Lynx
     Oric
-    RML_480Z
-    Sinclair_QL
-    Spectrum_+2A+3
+    RML 480Z
+    Sinclair QL
+    Spectrum +2A+3
 
 RGB CPLD with analog interface:
 
-    Acorn_Electron
-    Amstrad_CPC
-    Camputers_Lynx
+    Acorn Electron
+    Amstrad CPC
+    Camputers Lynx
     Oric
-    RML_480Z
-    Sinclair_QL
-    Spectrum_+2A+3
+    RML 480Z
+    Sinclair QL
+    Spectrum +2A+3
     Tandy Color Computer 3 (requires U7 fitted on rear of analog interface)
 
 YUV CPLD with analog interface:
 
-    Acorn_Atom
-    Acorn_System_5
-    Apple_II / IIe / IIc (composite)
-    Atari_800 (requires c0pperdragon's YUV interface)
-    Commodore_64 (requires c0pperdragon's YUV interface)
+    Acorn Atom
+    Acorn System 5
+    Apple II / IIe / IIc (composite)
+    Atari 800 (requires c0pperdragon's YUV interface)
+    Commodore 64 (requires c0pperdragon's YUV interface)
     Dragon
-    Jupiter_ACE_Composite
-    Nascom_II
-    Spectrum_48K (No bright colours)
-    Superboard_II
-    Tandy_CoCo_1-2
-    TRS_80
-    UK_101
-    ZX80_Composite
-    ZX81_Composite
+    Jupiter ACE Composite
+    Nascom II
+    Spectrum 48K (No bright colours)
+    Superboard II
+    Tandy CoCo 1-2
+    TRS 80
+    UK 101
+    ZX80 Composite
+    ZX81 Composite
 
 YUV mode also supports the following but they are experimental and also require U7 fitted to the analog interface
 
     Colecovision
-    Sega_SC3000
-    SpectraVideo_328
+    Sega SC3000
+    SpectraVideo 328
     TI994a (PAL version only with YUV output)
