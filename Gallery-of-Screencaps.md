@@ -106,8 +106,17 @@ Apple II:
 [NTSC Artifact Colours:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigraphics.png)
 [[images/gallery/appleiigraphics.png]]
 
-[Game:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame.png)
-[[images/gallery/appleiigame.png]]
+[Game1:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame1.png)
+[[images/gallery/appleiigame1.png]]
+
+[Game2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame2.png)
+[[images/gallery/appleiigame2.png]]
+
+[Game3:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame3.png)
+[[images/gallery/appleiigame3.png]]
+
+[Game4:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame4.png)
+[[images/gallery/appleiigame4.png]]
 
 TI 99/4a: (Requires 4 level analog board with U7 fitted)
 
