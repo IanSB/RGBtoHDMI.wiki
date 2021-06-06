@@ -183,3 +183,11 @@ Commodore 128:
 
 [640x200](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/c128-80col.png)
 [[images/gallery/c128-80col.png]]
+
+Sam Coupe:
+
+[Game1](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/samcoupegame1.png)
+[[images/gallery/samcoupegame1.png]]
+
+[Game2](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/samcoupegame2.png)
+[[images/gallery/samcoupegame2.png]]
