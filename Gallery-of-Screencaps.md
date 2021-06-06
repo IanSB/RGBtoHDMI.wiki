@@ -103,11 +103,26 @@ Apple II:
 [Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiiboot.png)
 [[images/gallery/appleiiboot.png]]
 
-[NTSC Artifact Colours:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigraphics.png)
+[NTSC Artifact Colours (Composite):](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigraphics.png)
 [[images/gallery/appleiigraphics.png]]
+The 4 lines of text in mixed modes will have artifacts when using composite video
 
-[Game:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame.png)
-[[images/gallery/appleiigame.png]]
+[NTSC Artifact Colours (Apple IIc TTL):](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigraphicsttl.png)
+[[images/gallery/appleiigraphicsttl.png]]
+The 4 lines of text in mixed modes will be clean when using the Apple IIc TTL interface  
+(The same signals are available internally on the Apple IIe)
+
+[Game1:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame1.png)
+[[images/gallery/appleiigame1.png]]
+
+[Game2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame2.png)
+[[images/gallery/appleiigame2.png]]
+
+[Game3:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame3.png)
+[[images/gallery/appleiigame3.png]]
+
+[Game4 (Artifact quality set to sharp):](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame4.png)
+[[images/gallery/appleiigame4.png]]
 
 TI 99/4a: (Requires 4 level analog board with U7 fitted)
 
@@ -174,3 +189,11 @@ Commodore 128:
 
 [640x200](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/c128-80col.png)
 [[images/gallery/c128-80col.png]]
+
+Sam Coupe:
+
+[Game1](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/samcoupegame1.png)
+[[images/gallery/samcoupegame1.png]]
+
+[Game2](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/samcoupegame2.png)
+[[images/gallery/samcoupegame2.png]]

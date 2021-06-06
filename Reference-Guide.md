@@ -93,17 +93,23 @@ Atari GTIA - decodes 256 Atari colours from c0pperdragons's YUV converter
   
 The above options are still under development.  
 
-### NTSC Artifact Colour
+### Artifact Colour
 
 _Values: On / Off_
 
 Manually turns NTSC artifacting on and off
 
-### Colour Phase
+### Artifact Phase
 
-_Values: 0-3_
+_Values: 0 / 90 / 180 / 270_
 
 Selects which NTSC quadrant the artifact colours use. This should be adjusted until the artifact colours look correct.
+
+### Artifact Quality
+
+_Values: Soft / Normal / Sharp_
+
+Selects the artifact quality: Adjust for personal preference.
 
 ## Preferences Menu
 
@@ -124,6 +130,25 @@ Sets the intensity of the scanlines.
 0 = black, 15 = very slightly dimmed compared to the non-scanlines.
 
 _Values: 0-15_
+
+### Swap Aspect 625<>525
+
+_Values: Off / On_
+
+When enabled changes the output aspect ratio of 625 to look like 525 and vice versa (depending on the source)
+This will only work with some profiles such as Apple II, Amiga, Atari and Commodore 64
+
+### Crop Border (Zoom)
+
+_Values: 0% to 100%_
+
+Crops the border size of the capture area.
+
+0% = no cropping
+100% = crop to the minimum size from the geometry menu
+
+With "Integer" scaling, this simply crops off the excessive border but leaves the scaling unchanged.  
+With "Interpolated" scaling, the border area is cropped off and the new cropped area is scaled to fill the screen so it acts like a zoom function. 
 
 ### Teletext Deinterlace
 
@@ -165,24 +190,6 @@ Converts a 3:2 progressive image to 4:3
 Same as Teletext Scaling but for non-teletext modes.  
 This option will only have an effect on 3:2 screens and is generally only useful for the Camputers lynx and Oric which have 6 Mhz pixel clocks.
 
-### Swap Aspect 625<>525
-
-_Values: Off / On_
-
-When enabled, it makes some PAL sources output with an NTSC aspect ratio and vice-versa
-
-### Crop Border
-
-_Values: 0% to 100%_
-
-Crops the size of the capture area.
-
-0% = no cropping
-100% = crop to the minimum size from the geometry menu
-
-With "Integer" scaling, this simply crops off the excessive border but leaves the scaling unchanged.  
-With "Interpolated" scaling, the border area is cropped off and the new cropped area is scaled to fill the screen so it acts like a zoom function. 
-
 ### ScreenCap Size
 
 _Values: Normal / Full Screen / 4:3 Crop / Full 4:3 Crop_
@@ -192,6 +199,12 @@ Normal - captures with screen aspect ratio usually at half size
 Full Screen - captures with screen aspect ratio at full screen size  
 4:3 Crop - captures with 4:3 aspect ratio usually at half size  
 Full 4:3 Crop - captures with 4:3 aspect ratio at full screen size  
+
+### Powerup Message
+
+_Values: Off / On_
+
+Enables or disables the power up message that shows the current resolution, refresh, interface, scaling and profile
 
 ## Settings Menu
 Adjusts setting that are generally left unchanged
@@ -262,6 +275,13 @@ _Values: 1 to 4_
 
 Controls the number of frame buffers used to buffer the video signal. Settings 2 to 4 add 1 to 3 frames of lag respectively to the output.  
 The default is 1 and it is only useful to use other options to prevent tearing if genlock is disabled.
+
+### HDMI Grey Standby
+
+_Values: Off / On_ 
+
+Turns off the HDMI output if the computer is displaying a grey screen with RGB values 0xAAA
+This can be used with the vampire and a priority HDMI switcher to automaticall switch between the two HDMI sources.
 
 ### Return Position
 
@@ -559,49 +579,49 @@ If AC coupling is selected, the DAC-G setting will have to be adjusted appropria
 
 ### DAC-A: G Hi
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the highest green level above black
 
 ### DAC-B: G Lo
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the lowest green level above black
 
 ### DAC-C: RB Hi
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the highest red and blue levels above black
 
 ### DAC-D: RB Lo
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the lowest red and blue levels above black
 
 ### DAC-E: Sync
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage threshold of the sync input
 
 ### DAC-F: G/V Sync
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the Vsync input which is also connected to the green signal.    
 If Sync on G/V is set to "on" (see above) this can be used to detect sync on green.
 
 ### DAC-G: G Clamp
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 The G input is clamped using sync tip clamping in AC coupling mode and this sets the clamping voltage level.  
 For RGB inputs, this is normally set to 0
 
-Unused DAC levels should be set to 255
+Unused DAC levels should be set to Disabled
 
 ## Sampling Menu (6 BIT YUV analog inputs)
 
@@ -700,37 +720,37 @@ If AC coupling is selected, the Clamp type and DAC-G settings will have to be ad
 
 ### DAC-A: Y Hi
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the highest Y level above black
 
 ### DAC-B: Y Lo
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the lowest Y level above black
 
 ### DAC-C: UV Hi
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the highest U and V levels
 
 ### DAC-D: UV Lo
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the lowest U and V levels
 
 ### DAC-E: Sync
 
-_Values: 0 to 255_
+_Values: 0 to 255 / Disabled_
 
 Sets the voltage threshold of the sync input
 
 ### DAC-F: Y/V Sync
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 Sets the voltage of the Vsync input which is also connected to the Y signal.  
 When Sync on Y/V is set to off, this is used to discriminate the Vsync signal on 6847 sources.  
@@ -738,11 +758,11 @@ When Sync on Y/V is set to on, sync is detected from the Y input
 
 ### DAC-G: Y Clamp
 
-_Values: 0 to 255_  
+_Values: 0 to 255 / Disabled_  
 
 The Y input is clamped using sync tip clamping or back porch clamping in AC coupling mode and this sets the clamping voltage level
 
-Unused DAC levels should be set to 255
+Unused DAC levels should be set to Disabled
 
 ## Sampling Menu (Atom)
 
@@ -781,11 +801,11 @@ A normal A to D would take an analog input and output a stream of numbers repres
 
 If you consider the simplest source which is monochrome composite video such as the Ohio Superboard, TRS80 Model I or Apple II the video output on those only has 3 levels: sync level, black level and white level. To extract this information, you set the voltage references on two comparators, one to detect the difference between sync and video and one to detect the difference between black and white and these are then output at TTL levels to feed into the TTL input of RGBtoHDMI in the same way as CGA or EGA signals.
 
-In a normal 1v peak to peak mono video signal the sync is between approx 0v and 0.3v and the video is between 0.3v and 1v so you would set the sync DAC voltage to approx 0.15v and the video (Y) DAC voltage to 0.65v. For the DAC settings, 0 = 0v and 254 = 3.3v (255 means disabled) and you could calculate the initial values from that although in practice it is easier to vary the values up & down until the input breaks and then set the level half way between those extremes. Unused DACs are set to 255.
+In a normal 1v peak to peak mono video signal the sync is between approx 0v and 0.3v and the video is between 0.3v and 1v so you would set the sync DAC voltage to approx 0.15v and the video (Y) DAC voltage to 0.65v. For the DAC settings, 0 = 0v and 255 = 3.3v and you could calculate the initial values from that although in practice it is easier to vary the values up & down until the input breaks and then set the level half way between those extremes. Unused DACs should be set to Disabled.
 
 For YUV, there are extra comparators for the U & V channels and RGBS mode is also implemented similarly but there is an additional DAC & comparator for the separate sync. In fact there are two comparators for each of the YUV / RGB channels (Lo & Hi) so that they can detect up to 3 levels each and that is enough to discriminate the three video levels on each of the RGB signals on the Spectrum +2A & +3, the Amstrad CPC 464, 664 & 6128 (not 6128 plus) and any system that uses the Motorola 6847 video chip which has 3 levels each of YUV such as Tandy Color Computer, Dragon & Atom. It effectively turns the analog outputs of those sources into a TTL EGA style signal although the TTL levels represent different colours to the EGA standard so you have to select a different palette in the palette menu. (The video is stored in an 8 bit per pixel frame buffer which uses a colour look up table to set the final RGB output colours and those tables are set from the palette menu)
 
-This approach results in a completely noise free output as the signal has effectively been re-quantised to just a few levels and it works extremely well when there is enough difference between the voltage levels of the video source but it won't work at all if the voltage levels are too close together so they can't be reliably separated due to noise.
+This approach results in a completely noise free output as the signal has effectively been re-quantised to just a few levels and it works extremely well when there is enough difference between the voltage levels of the video source but it won't work at all if the voltage levels are too close together so they can't be reliably separated due to noise or variation between machines.
 
 There is also an optional clamp circuit for any sources that are AC coupled via a capacitor and an additional comparator chip (U7) can be fitted on the back of the analog board which increases the number of detectable levels from 3 to 4 and this can be used to get it working with the TI99/4a and other systems based on the same TI video chip like MSX1 & Colecovision but performance is marginal with those due to the video levels being a bit too close together. Note I think this only works with the PAL version of the TI99/4a which has YUV out as the NTSC version has composite colour video directly out of the video chip.
 
