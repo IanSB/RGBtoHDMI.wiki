@@ -119,7 +119,7 @@ Note the 4 lines of text in mixed modes will have artifacts in composite mode
 [Game3:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame3.png)
 [[images/gallery/appleiigame3.png]]
 
-[Game4:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame4.png)
+[Game4 (Artifact quality set to sharp):](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame4.png)
 [[images/gallery/appleiigame4.png]]
 
 TI 99/4a: (Requires 4 level analog board with U7 fitted)
