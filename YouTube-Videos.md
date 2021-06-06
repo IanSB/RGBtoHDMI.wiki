@@ -7,7 +7,7 @@ Adding a RGBtoHDMI to a MAC Classic to get pixel perfect HDMI video.
 [Laser 128EX: A ROM upgrade, glorious RGB output, 1meg of RAM and a teardown](https://www.youtube.com/watch?v=DHooJIb4xeE&t=931s
 ) (29th May 2021)
 
-Using RGBtoHDMI with the Laser 128 + custom palette:
+Using RGBtoHDMI with the Laser 128 + custom palette.
 
 [The TTL RGB2HDMI Raspberry Pi solution, some CHIP SBCs, SIMM sockets and formatting 720k floppies](https://www.youtube.com/watch?v=iGLE0J0sZOQ) (19th May 2021)
 
