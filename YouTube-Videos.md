@@ -1,42 +1,32 @@
 ## Adrian's Digital Basement
-
-[Adding HDMI to a stock Macintosh Classic](https://www.youtube.com/watch?v=pvjsXbz1xlk) (5th June 2021)
-
-Adding a RGBtoHDMI to a MAC Classic to get pixel perfect HDMI video.
+[The TTL RGB2HDMI Raspberry Pi solution, some CHIP SBCs, SIMM sockets and formatting 720k floppies](https://www.youtube.com/watch?v=iGLE0J0sZOQ) (19th May 2021): Testing RGBtoHDMI
 
 [Laser 128EX: A ROM upgrade, glorious RGB output, 1meg of RAM and a teardown](https://www.youtube.com/watch?v=DHooJIb4xeE&t=931s
-) (29th May 2021)
+) (29th May 2021): Using RGBtoHDMI with the Laser 128 + custom palette.
 
-Using RGBtoHDMI with the Laser 128 + custom palette.
-
-[The TTL RGB2HDMI Raspberry Pi solution, some CHIP SBCs, SIMM sockets and formatting 720k floppies](https://www.youtube.com/watch?v=iGLE0J0sZOQ) (19th May 2021)
-
-Building an RGBtoHDMI, debugging it and fitting it internally into an Amstrad PPC.
+[Adding HDMI to a stock Macintosh Classic](https://www.youtube.com/watch?v=pvjsXbz1xlk) (5th June 2021): Adding a RGBtoHDMI to a MAC Classic to get pixel perfect HDMI video.
 
 ## Noel's Retro Lab
 
-[Best CGA to HDMI Conversion with a Raspberry Pi?](https://www.youtube.com/watch?v=p7ceH8Ol2qE) (27th May 2021)
+[Replacing a Laptop LCD With a Raspberry Pi Zero](https://www.youtube.com/watch?v=ywWMhFoXHXo) (29th April 2021):
+Building an RGBtoHDMI, debugging it and fitting it internally into an Amstrad PPC.
 
-[Replacing a Laptop LCD With a Raspberry Pi Zero](https://www.youtube.com/watch?v=ywWMhFoXHXo) (29th April 2021)
+[Best CGA to HDMI Conversion with a Raspberry Pi?](https://www.youtube.com/watch?v=p7ceH8Ol2qE) (27th May 2021): RGBtoHDMI questions and answers
 
 ## Retro Recipes
 
-[FULL Amiga HDMI on 1 cable: The FASTEST hi-res A500! Vampire + RGB2HDMI](https://www.youtube.com/watch?v=Xz1_W0oKH14) (8th May 2021)
-
-Retro Recipies installing a c0pperdragon Amiga board with Vampire board.
+[FULL Amiga HDMI on 1 cable: The FASTEST hi-res A500! Vampire + RGB2HDMI](https://www.youtube.com/watch?v=Xz1_W0oKH14) (8th May 2021): Installing a c0pperdragon Amiga board with Vampire board.
 
 ## Casual Retro Gamer (CRG)
 
 [Lets build an RGBtoHDMI adaptor for the Amiga 500](https://www.youtube.com/watch?v=5JaUkeGv4JE) (25th April 2021)
 
 ## Jan Beta Review
-
-[Amiga 2000 RGBtoHDMI Installation](https://www.youtube.com/watch?v=tY9rlulb_0A)(16th April 2021)
+[Amiga HDMI with a Raspberry Pi! (RGBtoHDMI)](https://www.youtube.com/watch?v=e8brkYFoO9I) (6th Jan 2021)
 
 [Amiga RGBtoHDMI (with a Pi) Updates (RGBtoHDMI)](https://www.youtube.com/watch?v=9baCd5O2nG4) (15th Jan 2021)
 
-[Amiga HDMI with a Raspberry Pi! (RGBtoHDMI)](https://www.youtube.com/watch?v=e8brkYFoO9I) (6th Jan 2021)
-
+[Amiga 2000 RGBtoHDMI Installation](https://www.youtube.com/watch?v=tY9rlulb_0A)(16th April 2021)
 ## 10 Minute Amiga Retro Cast
 
 [RGB to HDMI Review for the Amiga 500 - 10MARC Episode 91](https://www.youtube.com/watch?v=3RyqW_wMVHM) (29th March 2021)
@@ -51,21 +41,17 @@ An ABUG talk by Ian Bradbury, one of the project's main developers:
 
 An in depth series of videos by Aaron Newcomb, including building his own boards:
 
-[Add HDMI To Your Vintage Computers! Part 1](https://www.youtube.com/watch?v=8lnaI7TY0qQ)
+[Add HDMI To Your Vintage Computers! Part 1](https://www.youtube.com/watch?v=8lnaI7TY0qQ): Covers building the digital board.
 
-[Add HDMI To Your Vintage Computers! Part 2](https://www.youtube.com/watch?v=xGO3N1ThHFA)
+[Add HDMI To Your Vintage Computers! Part 2](https://www.youtube.com/watch?v=xGO3N1ThHFA): Covers CGA and EGA to the Tandy 1000.
 
-[Add HDMI To Your Vintage Computers! Part 3](https://www.youtube.com/watch?v=Wm2eo4BEna4)
+[Add HDMI To Your Vintage Computers! Part 3](https://www.youtube.com/watch?v=Wm2eo4BEna4): Covers a deep dive into analog board, and getting this to work with the Tandy Color Computer 1.
 
-[Add HDMI To Your Vintage Computers! Part 4](https://www.youtube.com/watch?v=pJgq_Wc5DgI)
+[Add HDMI To Your Vintage Computers! Part 4](https://www.youtube.com/watch?v=pJgq_Wc5DgI): Covers various upgrades to an NSTC Tandy Color Computer 3.
 
-Part (1) covers building the digital board.
+[Add HDMI To Your Vintage Computers! Part 5](https://www.youtube.com/watch?v=1vX6TcwniQ4): Covers use with an apple IIc.
 
-Part (2) covers CGA and EGA to the Tandy 1000.
-
-Part (3) covers a deep dive into analog board, and getting this to work with the Tandy Color Computer 1.
-
-Part (4) covers various upgrades to an NSTC Tandy Color Computer 3.
+[Add HDMI To Your Vintage Computers! Part 6](https://www.youtube.com/watch?v=oo_gWjK-gGw): Covers use with c0pperdragon's YUV interface on the Commodore 64.
 
 ## Mr Lurche's Things
 
