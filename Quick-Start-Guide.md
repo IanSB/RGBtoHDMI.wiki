@@ -125,7 +125,7 @@ By default the BBC CPLD is installed and this has some additional features to ca
 The RGB CPLD supports additional computers with an RGB output including the IBM PC and compatibles but excluding the BBC micro.  
 The YUV CPLD supports computers with a YUV output or a monochrome composite output such as Tandy Color Computer or Apple II  
 
-See the [[Supported Computers]] section for a list of supported computers
+See the [[Supported Computers]] section for a list of supported computers and which CPLD firmware and inteface they require
 
 To select a different CPLD, select the "Update CPLD Menu" and then select the appropriate CPLD.  
 
