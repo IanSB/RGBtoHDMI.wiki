@@ -281,7 +281,7 @@ The default is 1 and it is only useful to use other options to prevent tearing i
 _Values: Off / On_ 
 
 Turns off the HDMI output if the computer is displaying a grey screen with RGB values 0xAAA
-This can be used with the vampire and a priority HDMI switcher to automaticall switch between the two HDMI sources.
+This only works in 12 bit per pixel modes and can be used with the Amiga Vampire and a priority HDMI switcher to automatically switch between the two HDMI sources.
 
 ### Return Position
 
