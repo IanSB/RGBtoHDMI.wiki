@@ -14,6 +14,6 @@ The width of one "burst" is one frame of video and the output is lagging the inp
 Zooming in on this shows the output lagging the input by 3.6 milliseconds:
 [[images/lag2.png]]
 
-This measurement does include the lag of the HDMI to VGA converter so the actuall lag may be less than the above but the lag of a hdmi to vga converter is generally minimal. 
+This measurement does include the lag of the HDMI to VGA converter so the actuall lag of RGBtoHDMI may be less than the above but the lag of a hdmi to vga converter is generally minimal as it is effectively a D to A converter with little or no storage.
 
 NOTE: When the menus are displayed, the lag will increase by several frames as the text has to be drawn over the video before sending it out and there isn't enough time to do that without delaying the video. This doesn't affect normal operation as you won't be using it with the menus on screen once everything is configured
