@@ -123,8 +123,9 @@ Start by pressing SW1 to bring up the Main Menu:
 [[images/quick_start/menu.png]]
 
 If you haven't already selected an appropriate CPLD firmware version as described above or you want to program a different CPLD, select the "Update CPLD Menu" and then select the appropriate CPLD. It was not possible to fit all the required features into the CPLD at the same time so they have been split as follows:  
-The BBC CPLD is primarily used by the BBC micro but will also work with some other RGB computers which overlap with the RGB CPLD so you can use either CPLD for those.  
-The RGB CPLD supports additional computers with an RGB output including the IBM PC and compatibles but excluding the BBC micro.  
+
+The BBC CPLD is primarily used by the BBC micro but will also work with some other RGB computers.  
+The RGB CPLD supports computers with an RGB output including the IBM PC and compatibles but excluding the BBC micro.  
 The YUV CPLD supports computers with a YUV output or a monochrome composite output such as Tandy Color Computer or Apple II  
 
 See the [[Supported Computers]] section for a list of supported computers and which CPLD firmware and interface they require
