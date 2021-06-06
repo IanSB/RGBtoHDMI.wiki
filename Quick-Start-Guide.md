@@ -91,10 +91,12 @@ Switch on the Monitor first and select the HDMI input
 
 Switch on the Source Computer
 
-If this is the first time powering up a newly built board you will be presented with the CPLD recovery menu and you should select the correct CPLD for your board, clicking a second time to confirm programming:
+If this is the first time powering up a newly built board you will be presented with the CPLD recovery menu and you should select an appropriate CPLD for your board, clicking a second time to confirm programming:  
 
 [[images/reference/recovery.png]]
-  
+
+See the [[Supported Computers]] section for a list of supported computers and which CPLD firmware and interface they require
+
 For more details see [[CPLD Programming]]
 
 Once the CPLD has been programmed, after a few seconds you should see the startup screen of your computer, however it may be jittery, have wrong colours or rolling as the profile will not have been setup yet:  
@@ -104,8 +106,8 @@ Once the CPLD has been programmed, after a few seconds you should see the startu
 There is a slight possibility that you will get no output at all including no menus because the EDID erroneously indicates the monitor supports 50Hz and you have connected a 50Hz source. If that happens you should hold down SW1 during power up/reset to disable 50Hz support until you can set the resolution setting correctly (see below).
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings:
-- the CPLD type (BBC, RGB or YUV)
-- the Profile for the source system (the default is the BBC Micro profile)  
+- the CPLD type (BBC, RGB or YUV) - You may have already done this above
+- the Profile for the source system  
 and optionally:
 - the output Resolution that best matches the monitor you are using
 - the Scaling option (this impacts image quality)
@@ -115,19 +117,16 @@ This is done through a series of on-screen menus operated by the three buttons o
 * an Up button (SW2)
 * a Down button (SW3)
 
-Note, depending on which way you hold your RGBtoHDMI, the default button assignments may feel awkward. The [[Reference Guide]] explains how to change these assignments.
-
 Start by pressing SW1 to bring up the Main Menu:
 
 [[images/quick_start/menu.png]]
 
-By default the BBC CPLD is installed and this has some additional features to capture the BBC's teletext mode 7. It will also work with a number of additional RGB computers which overlap with the RGB CPLD so you can use either CPLD for those.  
+If you haven't already selected an appropriate CPLD firmware version as described above or you want to program a different CPLD, select the "Update CPLD Menu" and then select the appropriate CPLD.  
+The BBC CPLD is primarily used by the BBC micro but will also work with some other RGB computers which overlap with the RGB CPLD so you can use either CPLD for those.  
 The RGB CPLD supports additional computers with an RGB output including the IBM PC and compatibles but excluding the BBC micro.  
 The YUV CPLD supports computers with a YUV output or a monochrome composite output such as Tandy Color Computer or Apple II  
 
-See the [[Supported Computers]] section for a list of supported computers and which CPLD firmware and inteface they require
-
-To select a different CPLD, select the "Update CPLD Menu" and then select the appropriate CPLD.  
+See the [[Supported Computers]] section for a list of supported computers and which CPLD firmware and interface they require
 
 [[images/quick_start/cpld1.png]]
 [[images/quick_start/cpld2.png]]
@@ -146,13 +145,21 @@ If you are using a BBC Master 128 make sure the *TV setting in the CMOS (which c
 
 ### Configuring the Resolution setting
 
-The "Resolution" setting controls the video format (resolution and refresh rate) the Pi outputs to your monitor.
+The "Resolution" setting controls the video resolution the Pi outputs to your monitor.
 
 [[images/quick_start/resolution.png]]
 
-The resolution setting is set to "Default@EDID" on first power up and in many cases it can be left on that setting. 
+The resolution setting is set to "Auto" on first power up and in many cases it can be left on that setting. 
  
-This setting will generate the screen output according to the Extended Display and Identification Data present in your monitor which should specify the default resolution and refresh rates.    
+This setting will generate the screen output according to the Extended Display and Identification Data present in your monitor which should specify the default resolution of your monitor.    
+
+The "Refresh" setting controls the refresh rate of the video signal the Pi outputs to your monitor.
+
+[[images/quick_start/refresh.png]]
+
+The refresh setting is set to "EDID 50Hz-60Hz" on first power up and in many cases it can be left on that setting. 
+ 
+This setting will generate the screen refresh rate according to the Extended Display and Identification Data present in your monitor.
 
 If your monitor indicates it has 50Hz support then the output will automatically switch to 50Hz if you connect a 50Hz source (e.g. BBC micro).  
 
@@ -164,25 +171,26 @@ However many monitors will actually support 50Hz even though their EDID indicate
 
 This option will only work if you have a 50Hz source connected and you will get an error message if you have a 60Hz source connected.  
 
-If you get a message indicating 50Hz support is already enabled and the resolution is set to the correct value then you don't need to do anything else and can leave the setting on "Default@EDID"  
+If you get a message indicating 50Hz support is already enabled and the resolution is set to the correct value then you don't need to do anything else and can leave the setting on "EDID 50Hz-60Hz"  
 
 If you don't get the above message, follow the on screen instructions to proceed with the test.  
-If you get a stable screen output after the test has run then it means your monitor supports 50Hz even though it's EDID indicates otherwise and you should change the resolution to "Auto@50Hz-60Hz" which will automatically switch the output as appropriate from 60Hz to 50Hz and ignore the EDID setting.  
+If you get a stable screen output after the test has run then it means your monitor supports 50Hz even though it's EDID indicates otherwise and you should change the refresh to "Force 50Hz-60Hz" which will automatically switch the output as appropriate from 60Hz to 50Hz and ignore the EDID setting.  
 
-Use SW2/SW3 to move the >< cursor down to the Resolution setting:  
-Press SW1 again and use SW2/SW3 to cycle through the possible values to select "Auto@50Hz-60Hz".  
+Use SW2/SW3 to move the >< cursor down to the Refresh setting:  
+Press SW1 again and use SW2/SW3 to cycle through the possible values to select "Force 50Hz-60Hz".  
 
 If you get a blank screen after running the test, it means your monitor doesn't support 50Hz and you should press reset to recover the image. This means the genlock led will be flashing continuously as it will never be able to lock and you can stop that by going into the settings menu and changing the "Genlock Mode" to Off.
 
-If the EDID has selected the wrong resolution or if you want to manually try some 50Hz resolutions, you can manually select a resolution and refresh rate by cycling through the options and you should choose a resolution that matches your monitor's native physical resolution. For example, if you have a Full-HD monitor, pick 1920x1080. The refresh rate (@50Hz or @60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
+If the EDID has selected the wrong resolution or if you want to manually try some 50Hz resolutions, you can manually select a resolution and refresh rate by cycling through the options and you should choose a resolution that matches your monitor's native physical resolution. For example, if you have a Full-HD monitor, pick 1920x1080. The refresh rate (50Hz or 60Hz) should ideally match your source machine, so for a BBC Micro pick 50Hz. Then press SW1 to confirm the selection:
 
-To summarise, the 4 special resolutions act as follows:  
-Default@EDID - Sets the resolution from the EDID and sets the output to 50Hz as appropriate if the EDID indicates it will work.  
-Default@60Hz - Sets the resolution from the EDID and always outputs 60Hz.  
-Auto@50Hz-60Hz - Sets the resolution from the EDID and always forces the output to 50Hz or 60Hz as appropriate.  
-Auto@Unlimited - Sets the resolution from the EDID and always forces the output to the incoming frequency even if greater than 60Hz.  
+The refresh rates act as follows:  
+EDID 50Hz-60Hz - Sets the refresh to 50Hz as appropriate if the source is 50Hz and the EDID indicates it will work otherwise output 60Hz.  
+Force 50Hz-60Hz - Always forces the refresh output to 50Hz or 60Hz as appropriate depending on the source.  
+Force 50Hz-Any - Always forces the refresh output to 50Hz, 60Hz or greater as appropriate depending on the source. 
+60Hz - Sets the refresh always to 60Hz  
+50Hz - Sets the refresh always to 50Hz
 
-After changing resolution you may see a message at the top indicating a reboot is required and this will happen when you exit the menu.  
+After changing resolution or refresh you may see a message at the top indicating a reboot is required and this will happen when you exit the menu.  
 
 NOTE: It is important to use the physical resolution of the lcd pixels on your monitor, not the claimed maximum resolution the monitor supports otherwise you will get a double dose of scaling, once in the Pi and once in the monitor.  
 e.g. on ebay you can find many small monitors that default to displaying 1920x1080 in their EDID info but if you look at the specifications in detail, they will have a much lower physical resolution like 1024x600 or even 800x480 and it is this lower physical resolution you must select for the best quality results.
