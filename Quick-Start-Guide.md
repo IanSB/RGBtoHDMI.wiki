@@ -314,6 +314,7 @@ You can save up to five different configurations for each profile by altering th
 The "Saved Config" options are "Primary", "Alt1", "Alt2", "Alt3", "Alt4".
 e.g.if you changed "Saved Config" to "Alt1", then enabled scanlines and green screen output and used the "Save Configuration" option then everytime you selected Alt1 in that profile those options would be enabled and selecting the Primary would revert back to the original configuration.
 
+The HDMI mode setting can be used to change the output from DVI Compatible to full HDMI which can be required by some capture cards
 
 ## Documentation
 
