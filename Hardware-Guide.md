@@ -9,8 +9,8 @@ There are currently three different hardware implementations of RGBtoHDMI:
 [[images/IMG_1390.JPG]]
 - The original 2018 4 bits per pixel "Atom" RGBtoHDMI (hoglet):  
 [[images/IMG_1644.JPG]]
-- The new 2019 6 bits per pixel "Generic" RGBtoHDMI with optional analog front end (IanB):
-[[images/6bit.jpg]]
+- The new 2020 12  bits per pixel "Generic" RGBtoHDMI with optional analog front end (IanB):
+[[images/12bit.jpg]]
 
 ## Parts needed
 
