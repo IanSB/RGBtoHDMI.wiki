@@ -5,13 +5,13 @@ This page lists the parts needed by the 12 bit Extender board for use with the 1
 The 12 bit boards have the same 8 bit header as the earlier 8 bit boards with the extra 4 bits on another header as there isn't enough room for the full 12 bit header so the extender consolidates this and brings all 12 bits, sync and power outside the case on a single connector. This is only required for computers that have to pick up all 12 bits internally.
 
 The latest schematics are here:
-- [github](https://github.com/hoglet67/RGBtoHDMI/tree/dev/kicad_Extender_12_bit_adapter/V2/buffer.pdf)
-- [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/dev/kicad_Extender_12_bit_adapter/V2/buffer.pdf)
+- [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/kicad_Extender_12_bit_adapter/V2/buffer.pdf)
+- [raw.githack.com](https://raw.githack.com/hoglet67/RGBtoHDMI/master/kicad_Extender_12_bit_adapter/V2/buffer.pdf)
 
 
 The latest gerbers are here:
 
-- [12 bit extender V2](https://github.com/hoglet67/RGBtoHDMI/blob/dev/kicad_Extender_12_bit_adapter/V2/manufacturing/12bit-extender-V2.zip)
+- [12 bit extender V2](https://github.com/hoglet67/RGBtoHDMI/blob/master/kicad_Extender_12_bit_adapter/V2/manufacturing/12bit-extender-V2.zip)
 
 
 
