@@ -236,7 +236,7 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | RGBtoHDMI 6 way IDC | 10 way IDC | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 1 or 2 | |
-| Pin 2  SYNC | banded ends of diode pair |  |
+| Pin 2  SYNC | banded ends of diode pair from Pins 8 & 9 |  |
 | Pin 3  BLUE | Pin 5 | Blue |
 | Pin 4  GREEN | Pin 4 | Green |
 | Pin 5  RED | Pin 3 | Red |
