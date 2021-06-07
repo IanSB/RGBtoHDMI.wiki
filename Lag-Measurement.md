@@ -4,8 +4,7 @@ A bbc micro was programmed to flash it's screen from black to white for 1 frame 
 The 8 frame interval is to ensure that any measurement shows up lags of multiple frames. 
  
 It's output was connected to an RGBtoHDMI and the HDMI output was connected to a HDMI to VGA converter to produce an analog VGA output. The output resolution and refresh was set to 720x576 at 50Hz which was supported by the VGA converter I was using and the test was made with no menu on the screen. The output refresh rate must match the input refresh rate (50Hz in this case)  
-The green lines from the BBC micro input and the VGA output were then connected to two inputs of an oscilloscope:  
-
+The green video lines from the BBC micro input and the VGA output were then connected to two inputs of an oscilloscope:  
 
 [[images/lag1.png]]
 
