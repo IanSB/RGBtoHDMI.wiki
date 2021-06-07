@@ -232,6 +232,20 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V | N/C | |
 
+## Tandy color computer 3 (Analog RGB)
+| RGBtoHDMI 6 way IDC | 10 way IDC | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | Pin 1 or 2 | |
+| Pin 2  SYNC | banded ends of diode pair |  |
+| Pin 3  BLUE | Pin 5 | Blue |
+| Pin 4  GREEN | Pin 4 | Green |
+| Pin 5  RED | Pin 3 | Red |
+| Pin 6  +5V| N/C | |
+
+The RGB connector on the CoCo 3 has separate H & V sync but the analog input expects composite sync so you must diode OR the two sync signals together:  
+Connect the unbanded ends of two 1N4148 diodes to Pin 8 and Pin 9 of the CoCo RGB connector  
+Connect the banded ends of both diodes to the Pin 2 SYNC input of RGBtoHDMI  
+
 ## 48K Spectrum (Analog YUV)
 | RGBtoHDMI 6 way IDC | Spectrum Edge Connector | Notes |
 | --------- | ------------- | ----- |
@@ -310,20 +324,6 @@ You will also have to pick up the sound internally to connect to an external amp
 | Pin 6  +5V| 6847 PIN 17 | Leave unconnected if powering Pi externally |
 
 You will also have to pick up the sound internally to connect to an external amplifier
-
-## Tandy color computer 3 (Analog RGB)
-| RGBtoHDMI 6 way IDC | 10 way IDC | Notes |
-| --------- | ------------- | ----- |
-| Pin 1  GND | Pin 1 or 2 | |
-| Pin 2  SYNC | banded ends of diode pair |  |
-| Pin 3  BLUE | Pin 5 | Blue |
-| Pin 4  GREEN | Pin 4 | Green |
-| Pin 5  RED | Pin 3 | Red |
-| Pin 6  +5V| N/C | |
-
-The RGB connector on the CoCo 3 has separate H & V sync but the analog input expects composite sync so you must diode OR the two sync signals together:  
-Connect the unbanded ends of two 1N4148 diodes to Pin 8 and Pin 9 of the CoCo RGB connector 
-Connect the banded ends of both diodes to the Pin 2 SYNC input of RGBtoHDMI  
 
 ## Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
 | RGBtoHDMI 6 way IDC | Phono Connector | Notes |
