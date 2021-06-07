@@ -142,7 +142,7 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 9  red2 | Pin 5  red2 | | |
 | Pin 10  blue2 | Pin 6  blue2 | | |
 | Pin 11  RED3 | Pin 7  RED3 | | |
-| Pin 12  HSYNC | Pin 8  HSYNC | Pin 3 | Composite sync |
+| Pin 12  HSYNC | Pin 8  HSYNC | Pin 3 | SYNC - Composite sync |
 | Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 11 | SEROUT - TTL video |
 | Pin 14  VSYNC | Pin 10  VSYNC | | |
 | Pin 15  BLUE3 | Pin 11  BLUE3 | | |
