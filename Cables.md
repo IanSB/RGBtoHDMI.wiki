@@ -127,6 +127,26 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
   
 Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector connected to ribbon from GND to BLUE3 
 
+## Sam Coupe (7 bit RrGgBbI TTL)
+| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | Euroconnector | Notes |
+| --------- | ------------- | ----- | ----- |
+| Pin 1  green0 | | | |
+| Pin 2  red0 | | | |
+| Pin 3  blue0 | | | |
+| Pin 4  green1 | | | |
+| Pin 5  red1 | Pin 1 red1 | 31A | BRIGHT |
+| Pin 6  blue1 | Pin 2 blue 1| | |
+| Pin 7  GND | Pin 3  GND | 32C | 0 VOLTS |
+| Pin 8  green2 | Pin 4  green2 | 31C | GREEN0 |
+| Pin 9  red2 | Pin 5  red2 | 30A | RED0 |
+| Pin 10  blue2 | Pin 6  blue2 | 29A | BLUE0 |
+| Pin 11  RED3 | Pin 7  RED3 | 25A | RED1 |
+| Pin 12  HSYNC | Pin 8  HSYNC | 27A | CSYNC |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | 26A | GREEN1 |
+| Pin 14  VSYNC | Pin 10  VSYNC | | |
+| Pin 15  BLUE3 | Pin 11  BLUE3 | 26C | BLUE1 |
+| Pin 16  +5V | Pin 12  +5V | 32A | +5V |
+
 ## Apple IIc digital interface (1 + 1 bit TTL)  
 This is preferred to connecting using the analog composite video interface as the 4 lines of text in mixed text and graphics mode will be displayed without artifacts. Connecting this way should also work with the IIe and maybe the II+ if you pick up the same signals internally. 
 | 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 15 way D-Type | Notes |
