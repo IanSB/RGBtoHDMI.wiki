@@ -163,7 +163,7 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 10  blue2 | Pin 6  blue2 | | |
 | Pin 11  RED3 | Pin 7  RED3 | | |
 | Pin 12  HSYNC | Pin 8  HSYNC | Pin 3 | SYNC - Composite sync |
-| Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 11 | SEROUT - TTL video |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 11 | SEROUT - TTL inverted video |
 | Pin 14  VSYNC | Pin 10  VSYNC | | |
 | Pin 15  BLUE3 | Pin 11  BLUE3 | | |
 | Pin 16  +5V | Pin 12  +5V | N/C | |
@@ -178,16 +178,16 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 4  green1 | | | |
 | Pin 5  red1 | Pin 1 red1 | | |
 | Pin 6  blue1 | Pin 2 blue 1| | |
-| Pin 7  GND | Pin 3  GND | UF5 pin 8 | 74LS166 GND |
-| Pin 8  green2 | Pin 4  green2 | UE5 pin 2 | IOU GR - switches graphics on |
+| Pin 7  GND | Pin 3  GND | UF5 166 pin 8 | 74166 GND |
+| Pin 8  green2 | Pin 4  green2 | UE5 344-0022 pin 2 | IOU GR - switches graphics on |
 | Pin 9  red2 | Pin 5  red2 | | |
 | Pin 10  blue2 | Pin 6  blue2 | | |
 | Pin 11  RED3 | Pin 7  RED3 | | |
-| Pin 12  HSYNC | Pin 8  HSYNC | UE5 pin 39 | IOU SYNC - Composite sync |
-| Pin 13  GREEN3 | Pin 9  GREEN3 | UF5  pin 1 or pin 13 | 74LS166 SEROUT - TTL video |
+| Pin 12  HSYNC | Pin 8  HSYNC | UE5 344-0022 pin 39 | IOU SYNC - Composite sync |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | UF5 166 pin 1 or pin 13 | 74166 SEROUT - TTL inverted video |
 | Pin 14  VSYNC | Pin 10  VSYNC | | |
 | Pin 15  BLUE3 | Pin 11  BLUE3 | | |
-| Pin 16  +5V | Pin 12  +5V | N/C | |
+| Pin 16  +5V | Pin 12  +5V | UF5 166 pin 16 | 74166 +5V leave unconnected if powering Pi externally |
     
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
