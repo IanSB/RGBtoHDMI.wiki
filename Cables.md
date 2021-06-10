@@ -179,11 +179,11 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 5  red1 | Pin 1 red1 | | |
 | Pin 6  blue1 | Pin 2 blue 1| | |
 | Pin 7  GND | Pin 3  GND | UF5 166 pin 8 | 74166 GND |
-| Pin 8  green2 | Pin 4  green2 | UE5 344-0022 pin 2 | IOU GR - switches graphics on |
+| Pin 8  green2 | Pin 4  green2 | UE5 344-002x pin 2 | IOU GR - switches graphics on |
 | Pin 9  red2 | Pin 5  red2 | | |
 | Pin 10  blue2 | Pin 6  blue2 | | |
 | Pin 11  RED3 | Pin 7  RED3 | | |
-| Pin 12  HSYNC | Pin 8  HSYNC | UE5 344-0022 pin 39 | IOU SYNC - Composite sync |
+| Pin 12  HSYNC | Pin 8  HSYNC | UE5 344-002x pin 39 | IOU SYNC - Composite sync |
 | Pin 13  GREEN3 | Pin 9  GREEN3 | UF5 166 pin 1 or pin 13 | 74166 SEROUT - TTL inverted video |
 | Pin 14  VSYNC | Pin 10  VSYNC | | |
 | Pin 15  BLUE3 | Pin 11  BLUE3 | | |
