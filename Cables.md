@@ -170,7 +170,7 @@ This is preferred to connecting using the analog composite video interface as th
 
 ## Apple IIe digital interface internal pickup (1 + 1 bit TTL)  
 This is preferred to connecting using the analog composite video interface as the 4 lines of text in mixed text and graphics mode will be displayed without artifacts. Connecting this way should also work with the II+ if you pick up the similar signals internally. 
-| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 15 way D-Type | Notes |
+| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | Motherboard | Notes |
 | --------- | ------------- | ----- | ----- |
 | Pin 1  green0 | | | |
 | Pin 2  red0 | | | |
