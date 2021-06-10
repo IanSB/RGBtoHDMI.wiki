@@ -148,7 +148,7 @@ Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector 
 | Pin 16  +5V | Pin 12  +5V | 32A | +5V |
 
 ## Apple IIc digital interface (1 + 1 bit TTL)  
-This is preferred to connecting using the analog composite video interface as the 4 lines of text in mixed text and graphics mode will be displayed without artifacts. Connecting this way should also work with the IIe and maybe the II+ if you pick up the same signals internally. 
+This is preferred to connecting using the analog composite video interface as the 4 lines of text in mixed text and graphics mode will be displayed without artifacts. 
 | 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 15 way D-Type | Notes |
 | --------- | ------------- | ----- | ----- |
 | Pin 1  green0 | | | |
@@ -167,7 +167,28 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 14  VSYNC | Pin 10  VSYNC | | |
 | Pin 15  BLUE3 | Pin 11  BLUE3 | | |
 | Pin 16  +5V | Pin 12  +5V | N/C | |
-  
+
+## Apple IIe digital interface internal pickup (1 + 1 bit TTL)  
+This is preferred to connecting using the analog composite video interface as the 4 lines of text in mixed text and graphics mode will be displayed without artifacts. Connecting this way should also work with the II+ if you pick up the similar signals internally. 
+| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 15 way D-Type | Notes |
+| --------- | ------------- | ----- | ----- |
+| Pin 1  green0 | | | |
+| Pin 2  red0 | | | |
+| Pin 3  blue0 | | | |
+| Pin 4  green1 | | | |
+| Pin 5  red1 | Pin 1 red1 | | |
+| Pin 6  blue1 | Pin 2 blue 1| | |
+| Pin 7  GND | Pin 3  GND | UF5 pin 8 | 74LS166 GND |
+| Pin 8  green2 | Pin 4  green2 | UE5 pin 2 | IOU GR - switches graphics on |
+| Pin 9  red2 | Pin 5  red2 | | |
+| Pin 10  blue2 | Pin 6  blue2 | | |
+| Pin 11  RED3 | Pin 7  RED3 | | |
+| Pin 12  HSYNC | Pin 8  HSYNC | UE5 pin 39 | IOU SYNC - Composite sync |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | UF5  pin 1 or pin 13 | 74LS166 SEROUT - TTL video |
+| Pin 14  VSYNC | Pin 10  VSYNC | | |
+| Pin 15  BLUE3 | Pin 11  BLUE3 | | |
+| Pin 16  +5V | Pin 12  +5V | N/C | |
+    
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
