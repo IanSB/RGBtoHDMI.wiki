@@ -189,6 +189,26 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 15  BLUE3 | Pin 11  BLUE3 | | |
 | Pin 16  +5V | Pin 12  +5V | UF5 166 pin 16 | 74166 +5V leave unconnected if powering Pi externally |
     
+## Apple IIGS (12 bit RGB TTL) - WORK IN PROGRESS
+| 12 Bit Extender 16 way IDC | Motherboard | Notes |
+| --------- | ----- | ----- |
+| Pin 1  green0 | H3 Pin 5 | |
+| Pin 2  red0 | H4 Pin 5 | |
+| Pin 3  blue0 | H2 Pin 5 | |
+| Pin 4  green1 | H3 Pin 4 | |
+| Pin 5  red1 | H4 Pin 4 | |
+| Pin 6  blue1 | H2 Pin 4 | |
+| Pin 7  GND | H3 Pin 7 | |
+| Pin 8  green2 | H3 Pin 3 | |
+| Pin 9  red2 | H4 Pin 3 | |
+| Pin 10  blue2 | H2 Pin 3 | |
+| Pin 11  RED3 | H4 Pin 2 | |
+| Pin 12 HSYNC | H1 Pin 3 | |
+| Pin 13  GREEN3 | H3 Pin 2 | |
+| Pin 14  VSYNC | | |
+| Pin 15  BLUE3 | H2 Pin 2 | |
+| Pin 16  +5V |  | Leave unconnected if powering Pi externally |
+
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
