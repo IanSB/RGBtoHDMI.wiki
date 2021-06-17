@@ -124,6 +124,14 @@ The 4 lines of text in mixed modes will be clean when using the Apple IIc TTL in
 [Game4 (Artifact quality set to sharp):](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigame4.png)
 [[images/gallery/appleiigame4.png]]
 
+Apple IIGS:
+
+[Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigsdesk.png)
+[[images/gallery/appleiigsdesk.png]]
+
+[Game:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/appleiigsgame.png)
+[[images/gallery/appleiigsgame.png]]
+
 TI 99/4a: (Requires 4 level analog board with U7 fitted)
 
 [Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/ti99-4a.png)
