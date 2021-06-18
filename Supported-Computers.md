@@ -42,6 +42,7 @@ RGB CPLD with digital interface:
     Amiga
     Amiga 2000
     Apple IIc TTL
+    Apple IIGS
     Aquarius
     Atari ST
     Atari STE
