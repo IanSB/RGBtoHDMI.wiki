@@ -23,6 +23,8 @@ RGBtoHDMI questions and answers:
 
 Installing a c0pperdragon Amiga board with Vampire board:  
 [FULL Amiga HDMI on 1 cable: The FASTEST hi-res A500! Vampire + RGB2HDMI](https://www.youtube.com/watch?v=Xz1_W0oKH14) (8th May 2021)
+  
+[Update to the above with auto switching solution](https://www.youtube.com/watch?v=I3_5P_k_6VE) (19th June 2021) 
 
 ## Casual Retro Gamer (CRG)
 
