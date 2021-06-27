@@ -205,9 +205,9 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 11  RED3 | H4 Pin 2 | |
 | Pin 12 HSYNC | H1 Pin 3 | |
 | Pin 13  GREEN3 | H3 Pin 2 | |
-| Pin 14  VSYNC | | |
+| Pin 14  VSYNC | UF3 Pin 2 (74F86) | Flip 6 Also available on VGC Pin 49 and TP24 |
 | Pin 15  BLUE3 | H2 Pin 2 | |
-| Pin 16  +5V |  | Leave unconnected if powering Pi externally |
+| Pin 16  +5V | H1 Pin 10 | Leave unconnected if powering Pi externally |
 
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
