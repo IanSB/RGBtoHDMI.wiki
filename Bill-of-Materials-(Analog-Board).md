@@ -40,14 +40,16 @@ Fitting:
 
 | Part Description | Supplier | Quantity |  Part Ref | Min Order | Notes |
 | ---------------- | -------- | -------- | ---------- | ---------  |----- |
-| MAX9108ESD+ | [Farnell 2515069](https://uk.farnell.com/maxim-integrated-products/max9108esd/comparator-quad-25ns-nsoic/dp/2515069)  | 2 off | U1,2 |  1 | SOIC-14 |
+| MAX9144ESD+ | [Farnell 2518925](https://uk.farnell.com/maxim-integrated-products/max9144esd/ic-comparator-low-power-quad/dp/2518925)  | 2 off | U1,2 |  1 | SOIC-14 (Previously used MAX9108ESD+)|
 | 74LVC4066D | [RS 051-0493](https://uk.rs-online.com/web/p/multiplexer-switch-ics/0510493/) | 1 off | U3 | 10 | SOIC-14 |
 |  MAX5259EEE+ | [Farnell 2514646](https://uk.farnell.com/maxim-integrated-products/max5259eee/dac-8bit-octal-qsop-16/dp/2514646) | 1 off | U4 | 1 | QSOP-16 |
 | MCP1754ST-3302 | [RS 755&#8209;9521](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/7559521) | 1 off | U5 | 5 | SOT23A package |
 | TS5A3159ADBVR |[Farnell 3118293](https://uk.farnell.com/texas-instruments/ts5a3159adbvr/analogue-switch-1-ch-sot-23-6/dp/3118293) | 1 off | U6 | 1 | SOT23A package |
 | Schottky diode MBR130LSFT1G  |[Farnell 2463407](https://uk.farnell.com/on-semiconductor/mbr130lsft1g/rectifier-1a-30v-sod-123fl/dp/2463407) | 1 off | D1 | 5 | SOD-123FL package |
 
-Note there is an optional extra IC on the underside of the pcb (U7 - also MAX9108ESD+) this is not normally fitted
+There is an optional extra IC on the underside of the pcb (U7 - also MAX9144ESD+) this is not normally fitted
+
+NOTE: Earlier versions of this BOM used MAX9108ESD+ instead of MAX9144ESD+ for U1,U2 & U7. All three parts must be the same type if you are fitting U7 on an existing board.
 
 ## Sockets / Connectors
 
