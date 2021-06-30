@@ -352,7 +352,10 @@ Photo of modified Dragon 32: (This picked up +5v from another chip)
 | Pin 5  V | 6847 PIN 11 | PA |
 | Pin 6  +5V| 6847 PIN 17 | Leave unconnected if powering Pi externally |
 
-You will also have to pick up the sound internally to connect to an external amplifier
+You will also have to pick up the sound internally via a 1K resistor to connect to an external amplifier
+
+It is also recommended that you power the Pi zero externally for better noise immunity but if you are having issues, try both ways.
+Also powering externally results in instant video after the CoCo is power cycled.
 
 ## NTSC Tandy color computer 1/2/MC10 (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
@@ -364,7 +367,15 @@ You will also have to pick up the sound internally to connect to an external amp
 | Pin 5  V | 6847 PIN 11 | PA |
 | Pin 6  +5V| 6847 PIN 17 | Leave unconnected if powering Pi externally |
 
-You will also have to pick up the sound internally to connect to an external amplifier
+You will also have to pick up the sound internally via a 1K resistor to connect to an external amplifier
+
+NOTE:  
+For the NTSC CoCo 2 you must also remove C59 (150pf) and R9 (1k) as they degrade the video signal. Removing R9 disables the colour artifacting in hires mono mode on the RF output so if you still want that you can try leaving it in if it makes no difference to the RGBtoHDMI picture quality (Both components are not fitted on the NTSC CoCo 1).  
+
+For the NTSC MC10 you must remove C33, 150pF  
+
+It is also recommended that you power the Pi zero externally for better noise immunity but if you are having issues, try both ways.
+Also powering externally results in instant video after the CoCo is power cycled.
 
 ## Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
 | RGBtoHDMI 6 way IDC | Phono Connector | Notes |
