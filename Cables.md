@@ -189,7 +189,7 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 15  BLUE3 | Pin 11  BLUE3 | | |
 | Pin 16  +5V | Pin 12  +5V | UF5 166 pin 16 | 74166 +5V leave unconnected if powering Pi externally |
     
-## Apple IIGS (12 bit RGB TTL) - WORK IN PROGRESS
+## Apple IIGS (12 bit RGB TTL)
 | 12 Bit Extender 16 way IDC | Motherboard | Notes |
 | --------- | ----- | ----- |
 | Pin 1  green0 | H3 Pin 5 | |
@@ -209,6 +209,47 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 15  BLUE3 | H2 Pin 2 | |
 | Pin 16  +5V | H1 Pin 10 | Leave unconnected if powering Pi externally |
 
+## Atari ST 40 pin shifter (9 bit RGB TTL + mono TTL)
+| 12 Bit Extender 16 way IDC | Motherboard | Notes |
+| --------- | ----- | ----- |
+| Pin 1  green0 | Shifter40 pin 26 | G0 |
+| Pin 2  red0 | Shifter40 pin 29 | R0 |
+| Pin 3  blue0 | Shifter40 pin 23 | B0 |
+| Pin 4  green1 | Shifter40 pin 25 | G1 |
+| Pin 5  red1 | Shifter40 pin 28 | R1 |
+| Pin 6  blue1 | Shifter40 pin 22 | B1 |
+| Pin 7  GND | Shifter40 pin 20 | |
+| Pin 8  green2 | Shifter40 pin 24 | G2 |
+| Pin 9  red2 | Shifter40 pin 27 | R2 |
+| Pin 10  blue2 | Shifter40 pin 21 | B2 |
+| Pin 11  RED3 | | N/C |
+| Pin 12 HSYNC | Glue pin 37 | Also on modulator connector pin 5 |
+| Pin 13  GREEN3 | Shifter40 pin 30 | MONO |
+| Pin 14  VSYNC | Glue pin 38 |  Also on modulator connector pin 4 |
+| Pin 15  BLUE3 | Glue pin 36 | BLANK Also on diodes near shifter |
+| Pin 16  +5V | Shifter40 Pin 40 | Leave unconnected if powering Pi externally |
+
+## Atari STE 84 pin shifter (12 bit RGB TTL + mono TTL)
+| 12 Bit Extender 16 way IDC | Motherboard | Notes |
+| --------- | ----- | ----- |
+| Pin 1  green0 | Shifter84 pin 45 | G0 |
+| Pin 2  red0 | Shifter84 pin 41 | R0 |
+| Pin 3  blue0 | Shifter84 pin 49 | B0 |
+| Pin 4  green1 | Shifter84 pin 44 | G1 |
+| Pin 5  red1 | Shifter84 pin 40 | R1 |
+| Pin 6  blue1 | Shifter84 pin 48 | B1 |
+| Pin 7  GND | Shifter84 pin 74 or 75 | |
+| Pin 8  green2 | Shifter84 pin 43 | G2 |
+| Pin 9  red2 | Shifter84 pin 39 | R2 |
+| Pin 10  blue2 | Shifter84 pin 47 | B2 |
+| Pin 11  RED3 | Shifter84 pin 38 | R3 |
+| Pin 12 HSYNC | U211C pin 6 (74LS04) | Composite sync: Also on U403 (MC1377) Pin 2 |
+| Pin 13  GREEN3 | Shifter84 pin 42 | G3 |
+| Pin 14  VSYNC | Shifter84 pin 50 |  MONO |
+| Pin 15  BLUE3 | Shifter84 pin 46 | B3 |
+| Pin 16  +5V | Shifter40 Pin 40 | Leave unconnected if powering Pi externally |  
+
+It is probably easier to solder the RGB lines to the ends of the resistors connected to the shifter
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
