@@ -189,7 +189,7 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 15  BLUE3 | Pin 11  BLUE3 | | |
 | Pin 16  +5V | Pin 12  +5V | UF5 166 pin 16 | 74166 +5V leave unconnected if powering Pi externally |
     
-## Apple IIGS (12 bit RGB TTL) - WORK IN PROGRESS
+## Apple IIGS (12 bit RGB TTL)
 | 12 Bit Extender 16 way IDC | Motherboard | Notes |
 | --------- | ----- | ----- |
 | Pin 1  green0 | H3 Pin 5 | |
@@ -209,6 +209,47 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 15  BLUE3 | H2 Pin 2 | |
 | Pin 16  +5V | H1 Pin 10 | Leave unconnected if powering Pi externally |
 
+## Atari ST 40 pin shifter (9 bit RGB TTL + mono TTL)
+| 12 Bit Extender 16 way IDC | Motherboard | Notes |
+| --------- | ----- | ----- |
+| Pin 1  green0 | Shifter40 pin 26 | G0 |
+| Pin 2  red0 | Shifter40 pin 29 | R0 |
+| Pin 3  blue0 | Shifter40 pin 23 | B0 |
+| Pin 4  green1 | Shifter40 pin 25 | G1 |
+| Pin 5  red1 | Shifter40 pin 28 | R1 |
+| Pin 6  blue1 | Shifter40 pin 22 | B1 |
+| Pin 7  GND | Shifter40 pin 20 | |
+| Pin 8  green2 | Shifter40 pin 24 | G2 |
+| Pin 9  red2 | Shifter40 pin 27 | R2 |
+| Pin 10  blue2 | Shifter40 pin 21 | B2 |
+| Pin 11  RED3 | | N/C |
+| Pin 12 HSYNC | Glue pin 37 | Also on modulator connector pin 5 |
+| Pin 13  GREEN3 | Shifter40 pin 30 | MONO |
+| Pin 14  VSYNC | Glue pin 38 |  Also on modulator connector pin 4 |
+| Pin 15  BLUE3 | Glue pin 36 | BLANK Also on diodes near shifter |
+| Pin 16  +5V | Shifter40 Pin 40 | Leave unconnected if powering Pi externally |
+
+## Atari STE 84 pin shifter (12 bit RGB TTL + mono TTL)
+| 12 Bit Extender 16 way IDC | Motherboard | Notes |
+| --------- | ----- | ----- |
+| Pin 1  green0 | Shifter84 pin 45 | G0 |
+| Pin 2  red0 | Shifter84 pin 41 | R0 |
+| Pin 3  blue0 | Shifter84 pin 49 | B0 |
+| Pin 4  green1 | Shifter84 pin 44 | G1 |
+| Pin 5  red1 | Shifter84 pin 40 | R1 |
+| Pin 6  blue1 | Shifter84 pin 48 | B1 |
+| Pin 7  GND | Shifter84 pin 74 or 75 | |
+| Pin 8  green2 | Shifter84 pin 43 | G2 |
+| Pin 9  red2 | Shifter84 pin 39 | R2 |
+| Pin 10  blue2 | Shifter84 pin 47 | B2 |
+| Pin 11  RED3 | Shifter84 pin 38 | R3 |
+| Pin 12 HSYNC | U211C pin 6 (74LS04) | Composite sync: Also on U403 (MC1377) Pin 2 |
+| Pin 13  GREEN3 | Shifter84 pin 42 | G3 |
+| Pin 14  VSYNC | Shifter84 pin 50 |  MONO |
+| Pin 15  BLUE3 | Shifter84 pin 46 | B3 |
+| Pin 16  +5V | Shifter84 Pin 11 or 32 | Leave unconnected if powering Pi externally |  
+
+It is probably easier to solder the RGB lines to the ends of the resistors connected to the shifter
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
@@ -352,7 +393,10 @@ Photo of modified Dragon 32: (This picked up +5v from another chip)
 | Pin 5  V | 6847 PIN 11 | PA |
 | Pin 6  +5V| 6847 PIN 17 | Leave unconnected if powering Pi externally |
 
-You will also have to pick up the sound internally to connect to an external amplifier
+You will also have to pick up the sound internally via a 1K resistor to connect to an external amplifier
+
+It is also recommended that you power the Pi zero externally for better noise immunity but if you are having issues, try both ways.
+Also powering externally results in instant video after the CoCo is power cycled.
 
 ## NTSC Tandy color computer 1/2/MC10 (Analog YUV)
 | RGBtoHDMI 6 way IDC | Internal Connections | Notes |
@@ -364,7 +408,15 @@ You will also have to pick up the sound internally to connect to an external amp
 | Pin 5  V | 6847 PIN 11 | PA |
 | Pin 6  +5V| 6847 PIN 17 | Leave unconnected if powering Pi externally |
 
-You will also have to pick up the sound internally to connect to an external amplifier
+You will also have to pick up the sound internally via a 1K resistor to connect to an external amplifier
+
+NOTE:  
+For the NTSC CoCo 2 you must also remove C59 (150pf) and R9 (1k) as they degrade the video signal. Removing R9 disables the colour artifacting in hires mono mode on the RF output so if you still want that you can try leaving it in if it makes no difference to the RGBtoHDMI picture quality (Both components are not fitted on the NTSC CoCo 1).  
+
+For the NTSC MC10 you must remove C33, 150pF  
+
+It is also recommended that you power the Pi zero externally for better noise immunity but if you are having issues, try both ways.
+Also powering externally results in instant video after the CoCo is power cycled.
 
 ## Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
 | RGBtoHDMI 6 way IDC | Phono Connector | Notes |
