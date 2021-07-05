@@ -247,7 +247,7 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 13  GREEN3 | Shifter84 pin 42 | G3 |
 | Pin 14  VSYNC | Shifter84 pin 50 |  MONO |
 | Pin 15  BLUE3 | Shifter84 pin 46 | B3 |
-| Pin 16  +5V | Shifter40 Pin 40 | Leave unconnected if powering Pi externally |  
+| Pin 16  +5V | Shifter84 Pin 11 or 32 | Leave unconnected if powering Pi externally |  
 
 It is probably easier to solder the RGB lines to the ends of the resistors connected to the shifter
 
