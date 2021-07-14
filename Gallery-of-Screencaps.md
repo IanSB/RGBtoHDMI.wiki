@@ -208,11 +208,11 @@ Sam Coupe:
 
 Apple Lisa:
 
-[Boot1:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/lisa1.png)
-[[images/gallery/lisa1.png]]
+[Boot1:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/lisa1.png)  
+[[images/gallery/lisa1thumb.png]]  
 
-[Boot2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/lisa2.png)
-[[images/gallery/lisa2.png]]
+[Boot2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/lisa2.png)  
+[[images/gallery/lisa2thumb.png]]  
 
-[Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/lisa3.png)
-[[images/gallery/lisa3.png]]
+[Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/lisa3.png)  
+[[images/gallery/lisa3thumb.png]]  
