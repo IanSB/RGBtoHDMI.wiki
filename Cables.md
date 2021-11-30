@@ -411,10 +411,19 @@ Also powering externally results in instant video after the CoCo is power cycled
 You will also have to pick up the sound internally via a 1K resistor to connect to an external amplifier
 
 NOTE:  
-For the NTSC CoCo 2 you must also remove C59 (150pf) and R9 (1k) as they degrade the video signal. Removing R9 disables the colour artifacting in hires mono mode on the RF output so if you still want that you can try leaving it in if it makes no difference to the RGBtoHDMI picture quality (Both components are not fitted on the NTSC CoCo 1).  
+For the NTSC Color Computers you must also remove a capacitor (normally 150pf) on the Y output of the 6847 as it degrades the video signal and will result in a poor quality noisy image.  
+The component numbering varies depending on the issue of board you have. These are the ones found so far:
 
-For the NTSC MC10 you must remove C33, 150pF  
-
+| Model | Model Number | Capacitor to cut |
+| --------------- | --------------- | --------------- |
+| TRS-80 CoCo1 | 26-3002 | Not Fitted |
+| TRS-80 CoCo2 | 26-3026 | C59|
+| TRS-80 CoCo2 | 26-3027 | C59|
+| TRS-80 CoCo2 | 26-3134 | C59 |
+| TRS-80 CoCo2 | 26-3136 | C59 |
+| TRS-80 CoCo2 | 26-3134A | C23 |
+| MC-10 | 26-3011 |  C33  |
+ 
 It is also recommended that you power the Pi zero externally for better noise immunity but if you are having issues, try both ways.
 Also powering externally results in instant video after the CoCo is power cycled.
 

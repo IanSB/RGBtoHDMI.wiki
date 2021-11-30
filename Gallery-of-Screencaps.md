@@ -182,7 +182,7 @@ Commodore Amiga:
 [Game3:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amiga5.png)
 [[images/gallery/amiga5.png]]
 
-Atari ST:  
+Atari ST / STE:  
 
 [320x200 Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/atari1.png)
 [[images/gallery/atari1.png]]
@@ -205,3 +205,14 @@ Sam Coupe:
 
 [Game2](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/samcoupegame2.png)
 [[images/gallery/samcoupegame2.png]]
+
+Apple Lisa:
+
+[Boot1:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/lisa1.png)  
+[[images/gallery/lisa1.png]]  
+
+[Boot2:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/lisa2.png)  
+[[images/gallery/lisa2.png]]  
+
+[Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/lisa3.png)  
+[[images/gallery/lisa3.png]]  
