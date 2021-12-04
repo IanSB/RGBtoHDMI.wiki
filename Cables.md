@@ -147,6 +147,26 @@ Note: You can use a straight through IDC ribbon to a 9 way IDC D type connector 
 | Pin 15  BLUE3 | Pin 11  BLUE3 | 26C | BLUE1 |
 | Pin 16  +5V | Pin 12  +5V | 32A | +5V |
 
+## (Elan) Enterprise (8 bit RrrGggBb TTL)
+| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | Internal IC | Notes |
+| --------- | ------------- | ----- | ----- |
+| Pin 1  green0 | | | |
+| Pin 2  red0 | | | |
+| Pin 3  blue0 | | | |
+| Pin 4  green1 | | | |
+| Pin 5  red1 | Pin 1 red1 | IC33 Pin 5 | |
+| Pin 6  blue1 | Pin 2 blue 1| IC33 Pin 14 | same as blue3 |
+| Pin 7  GND | Pin 3  GND | IC33 Pin 10 | 0 VOLTS |
+| Pin 8  green2 | Pin 4  green2 | IC33 Pin 9 | |
+| Pin 9  red2 | Pin 5  red2 | IC33 Pin 12 | |
+| Pin 10  blue2 | Pin 6  blue2 | IC33 Pin 7 | |
+| Pin 11  RED3 | Pin 7  RED3 | IC33 Pin 18 | |
+| Pin 12  HSYNC | Pin 8  HSYNC | >IC32 Pin 8< | CSYNC on different chip |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | IC33 Pin 16 | |
+| Pin 14  VSYNC | Pin 10  VSYNC | IC33 Pin 3 | GREEN1 in 9bpp (Vsync) mode |
+| Pin 15  BLUE3 | Pin 11  BLUE3 | IC33 Pin 14 | same as blue1 |
+| Pin 16  +5V | Pin 12  +5V | IC33 Pin 20 | +5V |
+
 ## Apple IIc digital interface (1 + 1 bit TTL)  
 This is preferred to connecting using the analog composite video interface as the 4 lines of text in mixed text and graphics mode will be displayed without artifacts. 
 | 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 15 way D-Type | Notes |
