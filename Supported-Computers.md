@@ -36,23 +36,28 @@ BBC CPLD with digital interface:
     ZX80 TTL
 
 RGB CPLD with digital interface:
-
+  
+    ABC80
     Acorn Atom TTL
     Acorn Electron
     Amiga
     Amiga 2000
     Apple IIc TTL
     Apple IIGS
+    Apple_II-IIe_TTL
+    Apple Lisa
     Aquarius
     Atari ST
     Atari STE
     Camputers Lynx
     Colour Genie
     Commodore 128-80col
+    Intellivision (60Hz)
     Laser 128
     Mac Classic
     Olivetti Prodest-PC1
     Oric
+    PC 98
     PC CGA MDA
     PC EGA
     PC ET3000AX
@@ -63,6 +68,7 @@ RGB CPLD with digital interface:
     Spectrum 128 +2
     Tandy 1000 200 Lines
     Tandy 1000 225 Lines
+    TRS_80_Model_3
     ZX80 TTL
 
 YUV CPLD with digital interface:
