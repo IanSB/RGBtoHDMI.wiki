@@ -18,6 +18,7 @@ Note as mentioned above, some profiles will work with multiple combinations of C
 BBC CPLD with digital interface:
 
     Acorn Atom TTL
+    Acorn_Communicator
     Acorn Electron
     Acorn Teletext
     Amiga
@@ -27,8 +28,6 @@ BBC CPLD with digital interface:
     BBC NuLA 3bpp Mode7
     BBC NuLA 12bpp Mode7
     Camputers Lynx
-    Communicator
-    Communicator Mode7
     Oric
     RML 480Z
     Sam Coupe
