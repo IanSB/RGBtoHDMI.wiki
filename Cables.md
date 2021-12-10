@@ -124,6 +124,7 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 15  BLUE3 | Pin 11  BLUE3 | U10 Pin 6 | V3 on AY-3-8195 |
 | Pin 16  +5V | Pin 12  +5V | | |
 
+Note 50Hz Intellivision should work but will require a completely different connection and profile which has not yet been created as we don't have the hardware to test it.
 
 ## IBM PC MDA, CGA, EGA (2, 4 or 6 bit TTL) / Olivetti Prodest PC1 (4 bit RGBI TTL) / Commodore 128 80 column (4 bit RGBI TTL)
 | 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 9 way D-Type | Notes |
