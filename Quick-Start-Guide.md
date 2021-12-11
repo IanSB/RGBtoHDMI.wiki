@@ -82,7 +82,7 @@ This option is tedious to use for anything complicated but does allow adjustment
 
 ### Powering On
 
-:warning: When using RGBtoHDMI with a BBC or Atom, the Pi is powered by the RGBtoHDMI adapter (which is powered by the Beeb/Atom). Do not power the Pi from a separate power supply.
+:warning: When using RGBtoHDMI with a BBC or Atom, the Pi is powered by the RGBtoHDMI adapter (which is powered by the Beeb/Atom). Do not power the Pi from a separate power supply. NOTE: Always ensure that all cables are connected before powering on your system and the converter and never plug or unplug cables with the power on.
 
 Switch on the Monitor first and select the HDMI input
 
