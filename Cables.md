@@ -107,7 +107,7 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 16  +5V | Pin 12  +5V | | |
 
 ## Intellivision 60Hz (4 bit TTL)
-| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
+| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | U10 chip | Notes |
 | --------- | ------------- | ----- | ----- |
 | Pin 1  green0 | | | |
 | Pin 2  red0 | | | |
