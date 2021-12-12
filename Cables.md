@@ -116,14 +116,14 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 5  red1 | Pin 1 red1 | | |
 | Pin 6  blue1 | Pin 2 blue 1| | |
 | Pin 7  GND | Pin 3  GND | U10 Pin 1 | |
-| Pin 8  green2 | Pin 4  green2 | U10 Pin 5 | V4 on AY-3-8195 |
+| Pin 8  green2 | Pin 4  green2 | U10 Pin 5 | V4 on AY-3-8915 |
 | Pin 9  red2 | Pin 5  red2 | | |
 | Pin 10  blue2 | Pin 6  blue2 | | |
-| Pin 11  RED3 | Pin 7  RED3 | U10 Pin 8 | V1 on AY-3-8195 |
-| Pin 12  HSYNC | Pin 8  HSYNC | U10 Pin 4 | V5 on AY-3-8195 |
-| Pin 13  GREEN3 | Pin 9  GREEN3 | U10 Pin 7 | V2 on AY-3-8195 |
+| Pin 11  RED3 | Pin 7  RED3 | U10 Pin 8 | V1 on AY-3-8915 |
+| Pin 12  HSYNC | Pin 8  HSYNC | U10 Pin 4 | V5 on AY-3-8915 |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | U10 Pin 7 | V2 on AY-3-8915 |
 | Pin 14  VSYNC | Pin 10  VSYNC | | |
-| Pin 15  BLUE3 | Pin 11  BLUE3 | U10 Pin 6 | V3 on AY-3-8195 |
+| Pin 15  BLUE3 | Pin 11  BLUE3 | U10 Pin 6 | V3 on AY-3-8915 |
 | Pin 16  +5V | Pin 12  +5V | | |
 
 Note 50Hz Intellivision should work but will require a completely different connection and profile which has not yet been created as we don't have the hardware to test it.
