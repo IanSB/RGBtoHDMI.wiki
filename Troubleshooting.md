@@ -35,7 +35,9 @@ This indicates that the source input timing doesn't match the profile and you wi
 If you end up with multiple profiles for a computer you can replace the original single profile with a folder instead and put the multiple profiles in that folder. The software should automatically select the correct profile corresponding to the source timing as long as there is sufficent difference in the hsync frequency, number of lines or sync polarity.
 (see examples in the profiles folder on the SD card)
  
-
+# Screen blanking during mode changes
+On the BBC micro, When the mode changes between modes0-6 and mode7, the hdmi output has to be re-genlocked to the beeb's video. Ifyour monitor doesn't like the speed at which the genlock is changing the hdmi clock it will blank the screen during this process but there is an option in the settings menu to help with this:
+Go to the settings menu and change "Genlock speed" to Slow or Medium (It defaults to Fast) then save configuration.
 
 
 
