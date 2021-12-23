@@ -49,10 +49,9 @@ Short press = Screen capture (File is written to SD card)
 Long press = Toggle NTSC artifact colours on/off  
 
 SW3:  
-Short press = This option changes depending on which options are selected.  
 When NTSC artifacts are enabled, SW3 short press cycles though the four NTSC artifact phases  
-When Manual timing sets are enabled, SW3 switches between set 1 and set 2  
-If neither of the above are enabled, SW3 Enables (if disabled) or refreshes the genlock  
+When Manual timing sets are enabled, SW3 short press switches between set 1 and set 2  
+If neither of the above are enabled, SW3 short press enables (if disabled) or refreshes the genlock  
 Long press = Calibrate sampling position  
 
 When the menu is on screen:
