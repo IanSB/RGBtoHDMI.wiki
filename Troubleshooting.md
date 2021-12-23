@@ -39,5 +39,6 @@ If you end up with multiple profiles for a computer you can replace the original
 On some computers like the BBC micro or PC, When the video mode changes, the hdmi output has to be re-genlocked to the computer's video due to the sync disturbance. If your monitor doesn't like the speed at which the genlock is changing the hdmi clock it will blank the screen during this process but there is an option in the settings menu to help with this:
 Go to the settings menu and change "Genlock speed" to Slow or Medium (It defaults to Fast) then save configuration (use the highest speed that works).
 
-
+# Auto NTSC artifact switching on Apple II
+If the auto NTSC artifact detection isn't working on the Apple II, try adjusting the Y Lo setting in the sampling menu as that sets the level of the colour burst detection.
 
