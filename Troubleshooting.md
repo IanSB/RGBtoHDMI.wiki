@@ -1,3 +1,8 @@
+# No video output on first startup with a new monitor when using a 50Hz (PAL/European) computer
+
+Try holding down the menu button (SW1) until you get a video output, (may take 5-10 seconds). If this works it means that your monitor supports 50Hz but doesn't like the auto selected resolution. Holding SW1 down during startup forces the output to 60Hz so you can change the menu settings.
+Try manually selecting other resolutions like 1920x1080 or 1280x720 as they have a better chance of working at 50Hz. If all else fails you can change the refresh to 60Hz but that is less than optimal as it means there will be judder on any motion with 50Hz computers.
+
 # Noisy / flickering pixels
 
 When setup correctly, the output of RGBtoHDMI should be completely noise free and any flickering pixels usually means that an adjustment in the sampling menu is required which will generally only need to be done once for any particular machine. If you are regularly switching between machines that share the same profile but require different settings then it would be better to create separate profiles for each machine by making renamed copies of the existing profile .txt file or folder in the Profiles folder on the SD card.
