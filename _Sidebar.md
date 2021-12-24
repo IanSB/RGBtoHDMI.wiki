@@ -24,7 +24,6 @@ User Documentation
 * [[Lag Measurement]]
 * [[Tutorial on Adding a New Profile]]
 * [[Gallery of Screencaps]]
-* [[Kit Assembly Notes]]
 * [[Troubleshooting]]
 * [[Mode 7 Clock Modification]]
 * [[YouTube Videos]]
