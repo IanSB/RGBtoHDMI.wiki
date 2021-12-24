@@ -1,6 +1,6 @@
 # No video output on first startup with a new monitor when using a 50Hz (PAL/European) computer
 
-Try holding down the menu button (SW1) until you get a video output, (may take 5-10 seconds). If this works it means that your monitor supports 50Hz but doesn't like the auto selected resolution. Holding SW1 down during startup forces the output to 60Hz so you can change the menu settings.
+Try holding down the menu button (SW1) on power up/reset until you get a video output, (may take 5-10 seconds). If this works it means that your monitor supports 50Hz but doesn't like the auto selected resolution. Holding SW1 down during startup forces the output to 60Hz so you can change the menu settings.
 Try manually selecting other resolutions like 1920x1080 or 1280x720 as they have a better chance of working at 50Hz. If all else fails you can change the refresh to 60Hz but that is less than optimal as it means there will be judder on any motion with 50Hz computers.
 
 # Noisy / flickering pixels
