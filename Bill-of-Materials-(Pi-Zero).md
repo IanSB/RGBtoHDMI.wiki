@@ -31,7 +31,7 @@ For the Pi zero, zero W or zero WH you must solder a two pin header into the 'ru
 Changes for the Pi zero 2W are more complex as the 'run' holes have been removed:  
 You will need two right angle pins (one slightly cropped) and a female to female dupont cable like below:   
 Note you must use the right angle type on the right, the left one is unsuitable.  
-This modification can also be used to add reset to other Pi models 
+This modification can also be used to add reset to other Pi models by soldering a right angle pin into the 'run' hole on those boards
 
 [[images/reset/rstcomponents.jpg]]
 
