@@ -106,8 +106,8 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 8 | |
 | Pin 16  +5V | Pin 12  +5V | | |
 
-## Intellivision 60Hz (4 bit TTL)
-| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | U10 chip | Notes |
+## Intellivision (4 bit TTL)
+| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | AY-3-8900 chip | Notes |
 | --------- | ------------- | ----- | ----- |
 | Pin 1  green0 | | | |
 | Pin 2  red0 | | | |
@@ -115,18 +115,17 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 4  green1 | | | |
 | Pin 5  red1 | Pin 1 red1 | | |
 | Pin 6  blue1 | Pin 2 blue 1| | |
-| Pin 7  GND | Pin 3  GND | U10 Pin 1 | |
-| Pin 8  green2 | Pin 4  green2 | U10 Pin 5 | V4 on AY-3-8915 |
+| Pin 7  GND | Pin 3  GND | AY-3-8900 Pin 1 | Vss  on AY-3-8900 |
+| Pin 8  green2 | Pin 4  green2 | AY-3-8900 Pin 16 | V4 on AY-3-8900 |
 | Pin 9  red2 | Pin 5  red2 | | |
 | Pin 10  blue2 | Pin 6  blue2 | | |
-| Pin 11  RED3 | Pin 7  RED3 | U10 Pin 8 | V1 on AY-3-8915 |
-| Pin 12  HSYNC | Pin 8  HSYNC | U10 Pin 4 | V5 on AY-3-8915 |
-| Pin 13  GREEN3 | Pin 9  GREEN3 | U10 Pin 7 | V2 on AY-3-8915 |
+| Pin 11  RED3 | Pin 7  RED3 | AY-3-8900 Pin 22 | V1 on AY-3-8900 |
+| Pin 12  HSYNC | Pin 8  HSYNC | AY-3-8900 Pin 19 | V5 on AY-3-8900 |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | AY-3-8900 Pin 21 | V2 on AY-3-8900 |
 | Pin 14  VSYNC | Pin 10  VSYNC | | |
-| Pin 15  BLUE3 | Pin 11  BLUE3 | U10 Pin 6 | V3 on AY-3-8915 |
+| Pin 15  BLUE3 | Pin 11  BLUE3 | AY-3-8900 Pin 18 | V3 on AY-3-8900 |
 | Pin 16  +5V | Pin 12  +5V | | |
 
-Note 50Hz Intellivision should work but will require a completely different connection and profile which has not yet been created as we don't have the hardware to test it.
 
 ## IBM PC MDA, CGA, EGA (2, 4 or 6 bit TTL) / Olivetti Prodest PC1 (4 bit RGBI TTL) / Commodore 128 80 column (4 bit RGBI TTL)
 | 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 9 way D-Type | Notes |
