@@ -16,14 +16,14 @@ https://www.sellmyretro.com/offer/details/rgbtohdmi-for-black-spectrum-%2B2~~%2B
  
 https://www.sellmyretro.com/offer/details/rgbtohdmi-for-bbc~~master~~compactamstrad-cpc-464~~664~~6128-and-black-spectrum-%2B2~~%2B3-61598  
  
-Atari ST (12 bit digital interface)  
-https://www.sellmyretro.com/offer/details/rgbtohdmi-for-atari-st~~ste-61574  
-
 Spectrum 128 toastrack and Spectrum +2 (digital interface)  
 https://www.sellmyretro.com/offer/details/rgbtohdmi-for-grey-spectrum-%2B2-and~~or-toastrack-61596  
 
 Sinclair QL (digital interface)  
 https://www.sellmyretro.com/offer/details/rgbtohdmi-for-sinclair-ql-61597  
+
+Atari ST (12 bit digital interface)  
+https://www.sellmyretro.com/offer/details/rgbtohdmi-for-atari-st~~ste-61574  
 
 Also check:
 https://stardot.org.uk/forums/viewtopic.php?f=8&t=23649  
