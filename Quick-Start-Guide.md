@@ -252,7 +252,7 @@ Once the system has rebooted, there is one final step you can perform: Auto Cali
 
 If the sampling phase is set incorrectly you will end up with noisy / flickering pixels.
 
-In many cases the default sampling phase will be satisfactory so first try it with the default and examine the output for any glitches. If any flickering pixels are present and you want to optimise the phase, it is best performed in the highest resolution mode, with a reasonable about of text and/or multi colour graphics on the screen. The image must be static while the calibration is performed and if you have a flashing cursor that should be disabled if possible (Running 10 GOTO 10 on some computers will do that).
+Calibration is best performed in the highest resolution mode, with a reasonable about of text and/or multi colour graphics on the screen and the image must be static while the calibration is performed (flashing cursors are automatically ignored).
 
 You should always run the calibration on the BBC micro.
 
@@ -263,11 +263,12 @@ Bring up the main menu again and select the Auto Calibration option:
 [[images/quick_start/cal2.png]]
 
 Note: On most systems you only need to perform Auto Calibration once. However, on the BBC micro, you should perform Auto Calibration twice: once in MODE 0 (or 3), and again in MODE 7. This is because MODE 7 use different pixel clock to the other modes.  
-If you get problems in MODE 7 with certain combinations of foreground & background colours you should always run the Auto calibration with those being displayed.
+If you get problems in MODE 7 with certain combinations of foreground & background colours you should always run the Auto calibration with those being displayed. This is a BBC mode7 test program that displays all possible colour combinations to aid with calibration: [mode7 test program](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Mode7_Calibration.zip)  
+Similarly on the PC you should perform the calibration in CGA and EGA modes if required.
 
 ### Manual Calibration
 Sometimes auto calibration is unable to produce an optimum result e.g:  
-On the original IBM PC CGA card the text and graphics pixel clocks are out of phase which means that an auto calibration performed in text mode might produce an unsatisfactory noisy result in graphics mode and vice-versa. In such a case you can manually adjust the Sampling Phase setting in the sampling menu to a compromise value that works with both.  
+On some IBM PC CGA cards the text and graphics pixel clocks are out of phase which means that an auto calibration performed in text mode might produce an unsatisfactory noisy result in graphics mode and vice-versa. In such a case you can manually adjust the Sampling Phase setting in the sampling menu to a compromise value that works with both.  
 
 [[images/reference/sampling_ttl.png]]
 
