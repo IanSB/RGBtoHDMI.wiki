@@ -27,7 +27,7 @@ This section covers the software installation and initial setup of RGBtoHDMI.
 
 Using a PC or MAC:
 * Start with a blank Micro SD Card (it should be FAT32 formatted)
-* Download the latest release zip file from [here](https://github.com/hoglet67/RGBtoHDMI/releases)
+* Download the latest release zip file from [here](https://github.com/IanSB/RGBtoHDMI/wiki/Latest-Software)
 * Unzip this to the SD Card (so all the files are in the root directory of the SD Card)
 * Safely remove the SD Card from the PC
 * Insert the SD Card into the Raspberry Pi
