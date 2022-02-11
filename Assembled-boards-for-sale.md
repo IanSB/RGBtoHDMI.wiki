@@ -8,9 +8,13 @@ Assembled units with case and appropriate leads are available from here:
 
 For BBC Micro, Spectrum, Amstrad CPC, Sinclair QL, Atari ST etc:  
 
-https://www.sellmyretro.com/user/profile/Meesse 
+https://www.sellmyretro.com/user/profile/Meesse
+  
+also on ebay:   
 
-Also check:
+https://www.ebay.co.uk/usr/retro_tinkering  
+
+Also check for any updates:
 https://stardot.org.uk/forums/viewtopic.php?f=8&t=23649  
   
 
