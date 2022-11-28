@@ -403,15 +403,18 @@ Connect the following signals to the top of the DIN connector:
 6847 Pin 10 (PB) to DIN pin 6  
 6847 Pin 11 (PA) to DIN pin 7  
 6847 Pin 17 (+5v) to DIN pin 8  
-Disconnect one end of R65 to disable the colour subcarrier and give mono video on the video output.  
+IC14 (74LS86) Pin 3 (HSYNC) to DIN pin 5  
+Disconnect one end of R65 to disable the colour subcarrier and give mono video on the video output.
+You can also disconnect one leg of the 4.43Mhz crystal to reduce noise  
 
-Your original composite cable can still be plugged in after this mod but you have to reconnect R65 to get composite colour  
+Your original composite cable can still be plugged in after this mod but you have to reconnect R65 and crystal to get composite colour  
+If you get 50Hz hum bars try connecting a 470uF to 1000uF capacitor across the 6847 power pins (Pin1 = GND, Pin 17= +5v)
 
 You can now make up the following lead:
 | RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 2 | |
-| Pin 2  SYNC | Pin 3 | Same as Y |
+| Pin 2  HSYNC | Pin 5 | IC14 Pin 3 |
 | Pin 3  U | Pin 6 | 6847 PIN 10 (PB) |
 | Pin 4  Y | Pin 3 | Y |
 | Pin 5  V | Pin 7 | 6847 PIN 11 (PA) |
@@ -421,7 +424,7 @@ Pick up the sound from DIN pin 1 to feed to an external amplifier.
 You will probably also have to adjust RV2 to set the DC level of the video output so that sync tips are at 0V (It won't lock if they are below 0V)
 After connecting the the converter, adjust RV2 until you get a locked stable image.  
 
-Photo of modified Dragon 32: (This picked up +5v from another chip)
+Photo of modified Dragon 32: (This picked up +5v from R3 on the power board)
 
 [[images/cables/dragon.jpg]]
 
