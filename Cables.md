@@ -418,7 +418,7 @@ You can now make up the following lead:
 | Pin 3  U | Pin 6 | 6847 PIN 10 (PB) |
 | Pin 4  Y | Pin 3 | Y |
 | Pin 5  V | Pin 7 | 6847 PIN 11 (PA) |
-| Pin 6  +5V| Pin 8 | Leave unconnected if powering Pi externally but it is preferable to power the Pi from the Dragon |
+| Pin 6  +5V| Pin 8 | Leave unconnected if powering Pi externally |
 
 Pick up the sound from DIN pin 1 to feed to an external amplifier.  
 You will probably also have to adjust RV2 to set the DC level of the video output so that sync tips are at 0V (It won't lock if they are below 0V)
