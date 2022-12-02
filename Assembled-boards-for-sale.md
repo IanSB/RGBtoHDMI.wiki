@@ -1,24 +1,29 @@
 ## Assembled units and boards for sale
 
-RGBtoHDMI is primarily a DIY project although ready built units and boards are available as follows:  
+RGBtoHDMI is primarily a DIY project although ready built units and boards are available as follows:
+  
+Note these are improved designs using higher density components with additional features and signal protection that couldn't be fitted on the DIY boards due to space limitations.
 
 ## UK
 
-Assembled units with case and appropriate leads are available from here:
+Assembled units with case and appropriate leads are available from here:  
 
 For BBC Micro, Spectrum, Amstrad CPC, Sinclair QL, Atari ST etc:  
-
 https://www.sellmyretro.com/user/profile/Meesse
   
 also on ebay:   
 
 https://www.ebay.co.uk/usr/retro_tinkering  
 
-Also check for any updates:
-https://stardot.org.uk/forums/viewtopic.php?f=8&t=23649  
-  
+NOTE for EU residents:  
+ebay will automatically add VAT at the rate for your country to the price and no further tax or fees should be payable on delivery. 
+
+sellmyretro does not add VAT so that and handling fees may be charged on delivery.
+
 
 ## USA
 Assembled boards are available in the USA from here:
 
 https://retrohackshack.com/product/rgbtohdmi/  
+
+Buyers outside the USA may be charged import taxes and fees on delivery
