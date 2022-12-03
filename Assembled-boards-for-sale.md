@@ -20,7 +20,7 @@ https://www.ebay.co.uk/usr/retro_tinkering
 NOTE for EU residents:  
 ebay will automatically add VAT at the rate for your country to the price and no further tax or fees should be payable on delivery. 
 
-sellmyretro does not add VAT so that and handling fees may be charged on delivery.
+sellmyretro does not add VAT so import VAT and handling fees may be charged on delivery.
 
 
 ## USA
