@@ -9,7 +9,8 @@ A portion of the proceeds from these sales helps to support further development 
 
 Assembled units with case and appropriate leads are available from here:  
 
-For BBC Micro, Spectrum, Amstrad CPC, Sinclair QL, Atari ST etc:  
+For BBC Micro, Spectrum, Amstrad CPC, Sinclair QL, Atari ST etc:
+  
 https://www.sellmyretro.com/user/profile/Meesse
   
 also on ebay:   
