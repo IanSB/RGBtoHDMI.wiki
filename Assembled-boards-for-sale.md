@@ -3,6 +3,7 @@
 RGBtoHDMI is primarily a DIY project although ready built units and boards are available as follows:
   
 Note these are improved designs using higher density components with additional features and signal protection that couldn't be fitted on the DIY boards due to space limitations.
+A portion of the proceeds from these sales helps to support further development of the project.
 
 ## UK
 
