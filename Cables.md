@@ -211,7 +211,7 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 16  +5V | Pin 12  +5V | N/C | |
 
 ## Apple IIe digital interface internal pickup (1 + 1 bit TTL)  
-This is preferred to connecting using the analog composite video interface as the 4 lines of text in mixed text and graphics mode will be displayed without artifacts. Connecting this way should also work with the II+ if you pick up the similar signals internally. 
+This is preferred to connecting using the analog composite video interface as the 4 lines of text in mixed text and graphics mode will be displayed without artifacts. 
 | 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | Motherboard | Notes |
 | --------- | ------------- | ----- | ----- |
 | Pin 1  green0 | | | |
@@ -231,6 +231,27 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 15  BLUE3 | Pin 11  BLUE3 | | |
 | Pin 16  +5V | Pin 12  +5V | UF5 166 pin 16 | 74166 +5V leave unconnected if powering Pi externally |
     
+## Apple II / II+ digital interface internal pickup (1 + 1 bit TTL)  
+This is preferred to connecting using the analog composite video interface as the 4 lines of text in mixed text and graphics mode will be displayed without artifacts. 
+| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | Motherboard | Notes |
+| --------- | ------------- | ----- | ----- |
+| Pin 1  green0 | | | |
+| Pin 2  red0 | | | |
+| Pin 3  blue0 | | | |
+| Pin 4  green1 | | | |
+| Pin 5  red1 | Pin 1 red1 | | |
+| Pin 6  blue1 | Pin 2 blue 1| | |
+| Pin 7  GND | Pin 3  GND | chip B10 pin 7 | GND |
+| Pin 8  green2 | Pin 4  green2 | chip B13 pin 13 | switches graphics on |
+| Pin 9  red2 | Pin 5  red2 | | |
+| Pin 10  blue2 | Pin 6  blue2 | | |
+| Pin 11  RED3 | Pin 7  RED3 | | |
+| Pin 12  HSYNC | Pin 8  HSYNC | chip C13 Pin 8 | Composite sync |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | chip B10 pin 5 | Video output |
+| Pin 14  VSYNC | Pin 10  VSYNC | | |
+| Pin 15  BLUE3 | Pin 11  BLUE3 | | |
+| Pin 16  +5V | Pin 12  +5V | Chip B10 pin 14 | +5V leave unconnected if powering Pi externally |
+
 ## Apple IIGS (12 bit RGB TTL)
 | 12 Bit Extender 16 way IDC | Motherboard | Notes |
 | --------- | ----- | ----- |
