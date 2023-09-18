@@ -32,7 +32,7 @@ Buyers outside the USA may be charged import taxes and fees on delivery
 
 
 ## EU
-Lumacode boards for the Commodore 64, Atari 800 and other plus the special lumacode version of the CPLD board are available here: 
+Lumacode boards for the Commodore 64, Atari 800 etc plus the special mono / lumacode version of the CPLD board are available here: 
 
 https://www.tindie.com/stores/c0pperdragon/
 
