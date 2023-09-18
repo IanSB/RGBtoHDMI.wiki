@@ -29,3 +29,12 @@ Assembled boards are available in the USA from here:
 https://retrohackshack.com/product/rgbtohdmi/  
 
 Buyers outside the USA may be charged import taxes and fees on delivery
+
+
+## EU
+Lumacode boards for the Commodore 64, Atari 800 and other plus the special lumacode version of the CPLD board are available here: 
+
+https://www.tindie.com/stores/c0pperdragon/
+
+Buyers outside the EU may be charged import taxes and fees on delivery
+
