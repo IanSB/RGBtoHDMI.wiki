@@ -101,7 +101,7 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 9  red2 | Pin 5  red2 | | |
 | Pin 10  blue2 | Pin 6  blue2 | | |
 | Pin 11  RED3 | Pin 7  RED3 | Pin 6 | |
-| Pin 12 HSYNC | Pin 8  HSYNC | Pin 3 | |
+| Pin 12 HSYNC | Pin 8  HSYNC | Pin 3 | CSYNC |
 | Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 7 | |
 | Pin 14  VSYNC | Pin 10  VSYNC | | |
 | Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 8 | |
