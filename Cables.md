@@ -86,6 +86,28 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 8 | |
 | Pin 16  +5V | Pin 12  +5V | | |
 
+
+## Sharp MZ700 (3 bit RGB TTL)
+| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
+| --------- | ------------- | ----- | ----- |
+| Pin 1  green0 | | | |
+| Pin 2  red0 | | | |
+| Pin 3  blue0 | | | |
+| Pin 4  green1 | | | |
+| Pin 5  red1 | Pin 1 red1 | | |
+| Pin 6  blue1 | Pin 2 blue 1| | |
+| Pin 7  GND | Pin 3  GND | Pin 2 | |
+| Pin 8  green2 | Pin 4  green2 | | |
+| Pin 9  red2 | Pin 5  red2 | | |
+| Pin 10  blue2 | Pin 6  blue2 | | |
+| Pin 11  RED3 | Pin 7  RED3 | Pin 6 | |
+| Pin 12 HSYNC | Pin 8  HSYNC | Pin 3 | |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 7 | |
+| Pin 14  VSYNC | Pin 10  VSYNC | | |
+| Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 8 | |
+| Pin 16  +5V | Pin 12  +5V | | |
+
+
 ## Spectrum 128 or +2 (4 bit RGBI TTL)
 | 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
