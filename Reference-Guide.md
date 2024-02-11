@@ -80,36 +80,56 @@ All the above allow the output image to be adjusted
 
 ### Palette Control
 
-_Values: Off / In Band Commands / CGA NTSC Artifact / Mono NTSC Artifact / Auto NTSC Artifact / PAL Artifact / Atari GTIA_
+_Values: Off / In Band Commands / CGA NTSC Artifact / Mono NTSC Artifact / Auto NTSC Artifact / Commodore 64 YUV / Atari GTIA YUV / 4 Bit Lumacode / 6/8 Bit Lumacode / 8 Bit Lumacode_
 
 In Band Commands allows the computer to reprogram the palette by sending special pixel combinations.  
 
 NTSC Artifacting simulates the false colour effects used on NTSC systems to generate colour from a monochrome source.  
 The Auto option detects the colour burst to turn artifacting on and off.  
 
-PAL Artifact - not implemented yet  
+Commodore 64 YUV - For c0pperdragon's C64 YUV converter and also supports PAL artifacts
 
 Atari GTIA - decodes 256 Atari colours from c0pperdragons's YUV converter 
   
-The above options are still under development.  
+4 Bit Lumacode / 6/8 Bit Lumacode / 8 Bit Lumacode supports c0pperdragon's lumacode protocol for getting bit perfect digital data out of computers that only generate composite colour video in their video chips.  
+
+4 Bit Lumacode also supports PAL Artifacts
 
 ### Artifact Colour
 
 _Values: On / Off_
 
-Manually turns NTSC artifacting on and off
+Manually turns NTSC or PAL artifacting on and off
 
-### Artifact Phase
+### NTSC Phase
 
 _Values: 0 / 90 / 180 / 270_
 
 Selects which NTSC quadrant the artifact colours use. This should be adjusted until the artifact colours look correct.
 
-### Artifact Quality
+### NTSC Type
+
+_Values: New CGA (Zero2W) / New CGA (Zero2W) / Apple (Zero2W) / Simple (Old Code)_
+
+Selects the NTSC artifact emulation type when used on a Zero2W.
+
+### NTSC Quality
 
 _Values: Soft / Normal / Sharp_
 
 Selects the artifact quality: Adjust for personal preference.
+
+### PAL Odd Line
+
+_Values: Off / Blended Colours / All Colours_
+
+Simulates the Odd line offset for PAL artifacts on the Commodore 64.
+
+### PAL Odd Line Level
+
+_Values: -180 to 180_
+
+Phase shift for the Odd line offset for PAL artifacts on the Commodore 64.
 
 ## Preferences Menu
 
