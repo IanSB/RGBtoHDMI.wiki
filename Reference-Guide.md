@@ -210,6 +210,12 @@ Converts a 3:2 progressive image to 4:3
 Same as Teletext Scaling but for non-teletext modes.  
 This option will only have an effect on 3:2 screens and is generally only useful for the Camputers lynx and Oric which have 6 Mhz pixel clocks.
 
+### Drop Frame (25/30Hz)
+
+_Values: Off / On_
+
+Enables or disables alternate frame dropping for a "film" effect
+
 ### ScreenCap Size
 
 _Values: Normal / Full Screen / 4:3 Crop / Full 4:3 Crop_
@@ -219,6 +225,18 @@ Normal - captures with screen aspect ratio usually at half size
 Full Screen - captures with screen aspect ratio at full screen size  
 4:3 Crop - captures with 4:3 aspect ratio usually at half size  
 Full 4:3 Crop - captures with 4:3 aspect ratio at full screen size  
+
+### YUV Pixel Double
+
+_Values: Off / On_
+
+Enables or disables alternate pixel doubling which can make dotted fonts like the Ohio Superboard into solid fonts
+
+### Integer Aspect
+
+_Values: Normal / Maximise_
+
+When set to Maximise, Integer scaling will try to fill the screen and not be contrained by the pixel aspect ratio settings in the geometry menu
 
 ### Powerup Message
 
