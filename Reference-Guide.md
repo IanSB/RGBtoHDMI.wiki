@@ -314,6 +314,18 @@ _Values: 1 to 4_
 Controls the number of frame buffers used to buffer the video signal. Settings 2 to 4 add 1 to 3 frames of lag respectively to the output.  
 The default is 1 and it is only useful to use other options to prevent tearing if genlock is disabled.
 
+### HDMI Mode Detect
+
+_Values: Auto / Manual_ 
+
+Enables or Disables Auto detection of DVI or HDMI monitors
+
+### Manual Mode
+
+_Values: DVI Compatible / HDMI (Auto RGB/YUV) / HDMI (RGB Limited) / HDMI (RGB Full) / HDMI (YUV Limited) / HDMI (YUV Full)_ 
+
+Selects the type of DVI or HDMI output when HDMI Mode Detect set to manual
+
 ### HDMI Grey Standby
 
 _Values: Off / On_ 
@@ -345,6 +357,9 @@ Overclocks the SDRAM in Mhz
 ### Debug
 
 Switches on vertical lines in the video capture area, used to check alignment.
+
+### Update CPLD Menu
+Allows manual reprogramming of the CPLD although this is now mainly done automatically via the Select Profile Menu.
 
 ## Geometry Menu
 Sets the capture area sampling size, clock and sync etc.  
