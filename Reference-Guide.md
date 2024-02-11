@@ -841,9 +841,52 @@ _Values: Off / On_
 Enables noise filtering in the U & V channels
 
 
-### Update CPLD Menu
-Allows the CPLD to be reprogrammed
-[[images/reference/info_update_cpld.png]]
+### Create Custom Profile
+Simplifies the creation of custom profiles.  
+This menu can only be entered if valid syncs are detected
+[[images/reference/custom.png]]
+
+### Analyse Timing
+
+Should be selected when first trying to create a profile to make some initial adjustments
+
+### Pixel Width
+
+Set to the number of pixels used by the source computer
+
+### Pixel Height
+
+Set to the number of pixels used by the source computer
+
+### Clock Frequency
+
+Set to the pixel clock frequency used by the source computer (if known)
+Adjusting this value will auto set the Line Length based on the sync timing
+
+### Line Length
+
+Set to the number of clock cycles per vide line used by the source computer (if known)
+Adjusting this value will auto set the Clock Frequency based on the sync timing
+
+### H Offset
+
+Adjust to centre the image
+
+### V Offset
+
+Adjust to centre the image
+
+### Auto Calibrate Video Sampling
+
+Use to select the correct sampling phase once the above values are correct
+
+### Custom Profile Num
+
+_Values 0 - 9_
+
+Used to set the index number for Save and Delete Custom Profile
+
+See also the help menus
 
 
 ## Analog board theory of operation
