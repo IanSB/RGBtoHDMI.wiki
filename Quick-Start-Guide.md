@@ -106,7 +106,6 @@ Once the CPLD has been programmed, after a few seconds you should see the startu
 There is a slight possibility that you will get no output at all including no menus because the EDID erroneously indicates the monitor supports 50Hz and you have connected a 50Hz source. If that happens you should hold down SW1 during power up/reset to disable 50Hz support until you can set the resolution setting correctly (see below).
 
 The first time RGBtoHDMI is used, it's necessary to configure a few settings:
-- the CPLD type (BBC, RGB or YUV) - You may have already done this above
 - the Profile for the source system  
 and optionally:
 - the output Resolution that best matches the monitor you are using
@@ -122,26 +121,25 @@ Start by pressing SW1 to bring up the Main Menu:
 
 [[images/quick_start/menu.png]]
 
-If you haven't already selected an appropriate CPLD firmware version as described above or you want to program a different CPLD, select the "Update CPLD Menu" and then select the appropriate CPLD. It was not possible to fit all the required features into the CPLD at the same time so they have been split as follows:  
-
-The BBC CPLD is primarily used by the BBC micro but will also work with some other RGB computers.  
-The RGB CPLD supports computers with an RGB output including the IBM PC and compatibles but excluding the BBC micro.  
-The YUV CPLD supports computers with a YUV output or a monochrome composite output such as Tandy Color Computer or Apple II  
-
-See the [[Supported Computers]] section for a list of supported computers and which CPLD firmware and interface they require
-
-[[images/quick_start/cpld1.png]]
-[[images/quick_start/cpld2.png]]
-
-
 ### Selecting a Profile
 
-Once you have programmed the appropriate CPLD, you need to select the profile for your computer:
+You need to select the profile for your computer:
 
 Each "Profile" optimises the system for a particular source (e.g. a BBC Micro or a ZX81). When you select a Profile, many of the settings on the other menus (especially Geometry and Sampling) will change to reflect the video format of that source. This allows the user to quickly configure the system, without needing to understand the technical details of each system.
 
-Choose the profile that matches your system:
+Move the cursor to the Select Profile line
 [[images/quick_start/profile.png]]
+
+Press Menu to enter the Select Profile menu and move the cursor to the manufacturer category you require.
+[[images/quick_start/profile2.png]]
+
+Press Menu again to enter the machine menu, move the cursor to the required computer and press Menu again to select.  
+Some profiles will be prefixed with (BBC), (RGB) or (YUV) and that means the CPLD requires reprogramming to use that profile.  
+If you choose a profile without a prefix it will be selected immediately and you will return to the main menu.  
+If you select a profile with a prefix, the CPLD will automatically be reprogrammed with the appropriate firmware and the system will reboot and select the desired profile.
+
+[[images/quick_start/profile3.png]]
+
 
 If you are using a BBC Master 128 make sure the *TV setting in the CMOS (which controls the vertical position of the image) is set to 0 (using *CONFIGURE TV 0,0 ) otherwise you might get the top or bottom of the image cropped off
 
@@ -293,7 +291,8 @@ Any 6847 based system like Atom, Tandy Color Computer or Dragon.
 
 ### Saving the Configuration
 
-After performing Auto Calibration, or indeed after changing any other settings, you need to select the "Save Configuration" option to make the changes permanent:
+After performing Auto Calibration you will prompted to press Menu to save the new setting.  
+You can also use the "Save Configuration" option to make that or any other changes permanent:
 [[images/quick_start/save.png]]
 
 Finally, select Return to close the menu:
