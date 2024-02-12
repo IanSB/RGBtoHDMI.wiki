@@ -7,14 +7,12 @@
 Unlike many general purpose converters, RGBtoHDMI needs to know some details about the video source in order to produce the very high quality results with integer scaling so you first need to do some research about the computer you intend to use with it.
 
 You will need to know at least some of the following:
-1. The resolution of the computer video output. (If it has multiple resolutions you need the highest one)
-2. The approximate pixel aspect ratio (not the screen aspect ratio)
-3. The sync type (composite or separate H/V)
-4. The pixel clock frequency. This will usually be the frequency of one of the crystals on the motherboard or a half or quarter of that value.
-5. The number of clock cycles per line
+1. The resolution of the computer video output. (If it has multiple resolutions you need the highest one.
+2. The pixel clock frequency. This will usually be the frequency of one of the crystals on the motherboard or a half or quarter of that value.
+3. The number of clock cycles per line
+4. The approximate pixel aspect ratio (not the screen aspect ratio)
 
 First select one of the Base Profiles or an existing profile for another computer that is similar to your computer.  
-The sync type of the profile (either separate or composite) must be set correctly in your base profile.  
 e.g. if your computer has a non-standard CGA implementation then use the CGA profile as your base.  
 Then fill the screen of the computer with alternate vertical lines of black and white pixels or the letter 'M' or 'W' or similar fine detail.
 
