@@ -50,8 +50,8 @@ Finally use the H and V Offset to centre the image and run a final Auto Calibrat
 After this you should have a usable starting point for a profile but it may require some fine tuning in the geometry and sampling menus to further optimise the profile.  
 You can save up to 10 custom profiles by selecting the custom profile number 0-9 and using the "Save Custom Profile" option.
 This will save your profile under /Profiles/[CPLD FOLDER]/_Custom/
-If you made any further tweaks to your new profile and saved them using the "Save Configuration" option then the profile will be in:
-/Saved_Profiles/<CPLD FOLDER>/_Custom/ instead with the unmodified version in the folder above.
+If you made any further tweaks to your new profile and saved them using the "Save Configuration" option then the profile will be in:  
+/Saved_Profiles/[CPLD FOLDER]/_Custom/ instead with the unmodified version in the folder above.
 
 Please submit any new profiles you have created for inclusion in future releases by using the Issues tab
 
