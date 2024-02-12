@@ -31,9 +31,9 @@ If you know either the pixel clock frequency or the number of Clock Cycles per l
 
 Once the settings are correct, select the Auto calibrate Sampling option to set the optimal sampling phase. If you have a completely noise free display then it is likely that all settings are correct. If you have one or two columns of noise across the screen then the Line Length setting will need to be adjusted plus or minus by a very small amount.
 
-If you don't know the clock frequency or line length the adjust the line length until all columns of noise have disappeared or noise appears across the width of the screen. (Confirm that such noise cleans up when selecting Auto Calibration).  
+If you don't know the clock frequency or line length then adjust the line length until all columns of noise have disappeared or noise appears across the width of the screen. (Confirm that such noise cleans up when selecting Auto Calibration).  
 
-Finally use the H and V Offset to centre the image and run  a final Auto Calibration.
+Finally use the H and V Offset to centre the image and run a final Auto Calibration.
 
 After this you should have a usable starting point for a profile but it may require some fine tuning in the geometry and sampling menus
 You can save up to 10 custom profiles by selecting the custom profile number 0-9 and using the "Save Custom Profile" option
@@ -45,9 +45,9 @@ You can save up to 10 custom profiles by selecting the custom profile number 0-9
 
 
 
-
-
-
+  
+  
+  
 
 ## Work in progress - old info that requires reworking below
 
