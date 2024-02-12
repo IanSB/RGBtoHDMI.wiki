@@ -7,10 +7,12 @@
 Unlike many general purpose converters, RGBtoHDMI needs to know some details about the video source in order to produce the very high quality results with integer scaling so you first need to do some research about the computer you intend to use with it.
 
 You will need to know at least some of the following:
-1. The resolution of the computer video output. (If it has multiple resolutions you need the highest one.
+1. The resolution of the computer video output. (If it has multiple resolutions you need the highest one.  
+If the computer has a graphics resolution such as 320x200 or 640x480 then use that.
+If the computer is text only then you need to know the text resolution such as 80x25 plus the font resolution such as 7x8 so the pixel resolution will be 80x7 = 560 and 25x8 = 200.
 2. The pixel clock frequency. This will usually be the frequency of one of the crystals on the motherboard or a half or quarter of that value.
-3. The number of clock cycles per line
-4. The approximate pixel aspect ratio (not the screen aspect ratio)
+3. The number of clock cycles per line.  
+This is more difficult to determine but may be documented somewhere. If you already know the pixel clock frequency then you don't need to know this.  
 
 First select one of the Base Profiles or an existing profile for another computer that is similar to your computer.  
 e.g. if your computer has a non-standard CGA implementation then use the CGA profile as your base.  
@@ -30,6 +32,22 @@ If you know either the pixel clock frequency or the number of Clock Cycles per l
 Once the settings are correct, select the Auto calibrate Sampling option to set the optimal sampling phase. If you have a completely noise free display then it is likely that all settings are correct. If you have one or two columns of noise across the screen then the Line Length setting will need to be adjusted plus or minus by a very small amount.
 
 If you don't know the clock frequency or line length then adjust the line length until all columns of noise have disappeared or noise appears across the width of the screen. (Confirm that such noise cleans up when selecting Auto Calibration).  
+
+This shows typical results using a screen full of the letter M:  
+Values set incorrectly:  
+[[images/reference/M-1057.png]]
+Values set off by one showing one column of noise:  
+[[images/reference/M-1025.png]]
+Values set correctly:  
+[[images/reference/M-1024.png]]
+
+This shows typical results using a screen full of alternating vertical lines:  
+Values set incorrectly:  
+[[images/reference/L-1057.png]]
+Values set off by one showing one column of noise:  
+[[images/reference/L-1025.png]]
+Values set correctly:  
+[[images/reference/L-1024.png]]
 
 Finally use the H and V Offset to centre the image and run a final Auto Calibration.
 
