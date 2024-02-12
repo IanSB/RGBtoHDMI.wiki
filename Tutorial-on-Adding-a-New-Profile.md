@@ -2,37 +2,57 @@
 
 :warning: Under Construction
 
-## Core Concepts
+## Using the Create Custom Profile Menu ##
 
-It's important to understand:
-   * Min / Max capture area
-   * Source Size
-   * Scaling
-
-_Not sure if that's best explained here, or in the [[Reference Guide]]_
-
-## Profile file format
-
-* Custom.txt:
-```
-sampling=0,3,3,3,3,3,3,3,0,6,5,0,0,0,0,0,0
-geometry=152,21,672,270,672,270,1,8,16000000,1024,0,312,4,0
-```
-* Correspondance to Sampling and Geometry Menus
-* Inheritance of settings
-
-### Setting up the Geometry Menu
-
-Unlike many general purpose converters, RGBtoHD needs to know some details about the video source in order to produce the very high quality results with integer scaling so you first need to do some research about the computer you intend to use with it.
+Unlike many general purpose converters, RGBtoHDMI needs to know some details about the video source in order to produce the very high quality results with integer scaling so you first need to do some research about the computer you intend to use with it.
 
 You will need to know at least some of the following:
 1. The resolution of the computer video output. (If it has multiple resolutions you need the highest one)
 2. The approximate pixel aspect ratio (not the screen aspect ratio)
 3. The sync type (composite or separate H/V)
-4. The pixel clock frequency
+4. The pixel clock frequency. This will usually be the frequency of one of the crystals on the motherboard or a half or quarter of that value.
 5. The number of clock cycles per line
 
-Select the Custom profile and enter any of the above information you have:
+First select one of the Base Profiles or an existing profile for another computer that is similar to your computer.  
+The sync type of the profile (either separate or composite) must be set correctly in your base profile.  
+e.g. if your computer has a non-standard CGA implementation then use the CGA profile as your base.  
+Then fill the screen of the computer with alternate vertical lines of black and white pixels or the letter 'M' or 'W' or similar fine detail.
+
+Then select the "Create Custom Profile" Menu.  
+[[images/reference/custom.png]]
+
+You may be prompted to anayse the sync pulses and you should press menu to confirm that.  
+Note that you won't be able to enter the menu unless valid sync pulses are detected.  
+If you are setting up an analog source you must first set the DAC levels for the sync pulses to ensure they are detected.  
+  
+Upon entering the menu for the first time, select "Analyse Timing" which should make an initial attempt at setting some parameters and then enter the Pixel Width and Pixel Height of your Computer.  
+
+If you know either the pixel clock frequency or the number of Clock Cycles per line (Line Length) enter those values. When you alter one of these settings the other one will automatically be adjusted based on the sync timing.  
+
+Once the settings are correct, select the Auto calibrate Sampling option to set the optimal sampling phase. If you have a completely noise free display then it is likely that all settings are correct. If you have one or two columns of noise across the screen then the Line Length setting will need to be adjusted plus or minus by a very small amount.
+
+If you don't know the clock frequency or line length the adjust the line length until all columns of noise have disappeared or noise appears across the width of the screen. (Confirm that such noise cleans up when selecting Auto Calibration).  
+
+Finally use the H and V Offset to centre the image and run  a final Auto Calibration.
+
+After this you should have a usable starting point for a profile but it may require some fine tuning in the geometry and sampling menus
+You can save up to 10 custom profiles by selecting the custom profile number 0-9 and using the "Save Custom Profile" option
+
+
+
+
+
+
+
+
+
+
+
+
+## Work in progress - old info that requires reworking below
+
+
+
 1. The resolution should be entered in the "Min H Width" and "Min V Height" settings
 2. The approximate pixel aspect ratio should be entered in H and V pixel aspect as this is used with integer scaling (it has no effect in the 'Fill' scaling modes). If you don't know the aspect or are unsure put 0 for both values which will ignore the setting and fill the screen as much as possible with the source.
 Note this value is an approximation, not necessarily the exact pixel aspect. If the pixels look roughly square, use 1:1, if they look roughly twice as high as wide use 1:2 etc.  
