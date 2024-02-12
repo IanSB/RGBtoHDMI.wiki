@@ -41,14 +41,6 @@ Values set off by one showing one column of noise:
 Values set correctly:  
 [[images/reference/M-1024.png]]
 
-This shows typical results using a screen full of alternating vertical lines:  
-Values set incorrectly:  
-[[images/reference/L-1057.png]]
-Values set off by one showing one column of noise:  
-[[images/reference/L-1025.png]]
-Values set correctly:  
-[[images/reference/L-1024.png]]
-
 Finally use the H and V Offset to centre the image and run a final Auto Calibration.
 
 After this you should have a usable starting point for a profile but it may require some fine tuning in the geometry and sampling menus
