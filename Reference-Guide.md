@@ -584,10 +584,10 @@ When used with a BBC micro this value is set automatically as part of the "Auto 
 
 _Trailing / Leading / Leading with delay_  
 
-Selects which Edge of the sync pulse to trigger sampling
-Trailing = Trailing edge of the hsync pulse
-Leading = Leading edge of the hsync pulse
-Leading + Delay = trigger off the leading edge of the hsync pulse plus a delay. This option is only available in 3bpp mode and is used when Hsync pulses are wider than the blanking and start / end in active video. This happens with some built in monitors which use separate H and V syncs such as the CRTC PETs and the Apple Lisa. 
+Selects which Edge of the sync pulse to trigger sampling  
+Trailing = Trailing edge of the hsync pulse  
+Leading = Leading edge of the hsync pulse  
+Leading + Delay = trigger off the leading edge of the hsync pulse plus a delay. This option is only available in 3bpp mode and is used when Hsync pulses are wider than the blanking and start / end in active video. This happens with some built in monitors which use separate H and V syncs such as the CRTC PETs and the Apple Lisa.  
 
 ### Sync on G/V
 
