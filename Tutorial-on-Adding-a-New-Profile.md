@@ -40,6 +40,8 @@ Line length value set incorrectly:
 [[images/reference/M-1057.png]]
 Line length value set off by one showing one column of noise:  
 [[images/reference/M-1025.png]]
+Line length value set correctly but sampling phase calibration set incorrectly:  
+[[images/reference/M-1024-cal.png]]
 Line length value set correctly:  
 [[images/reference/M-1024.png]]
 
