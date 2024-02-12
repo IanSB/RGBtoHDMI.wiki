@@ -10,8 +10,8 @@ You will need to know at least some of the following:
 1. The pixel resolution of the computer video output. (If it has multiple resolutions you need the highest one.  
 If the computer has a graphics resolution such as 320x200 or 640x480 then use that.
 If the computer is text only then you need to know the text resolution such as 80x25 plus the font resolution such as 7x8 so the pixel resolution will be 80x7 = 560 and 25x8 = 200.
-2. The pixel clock frequency. This will usually be the frequency of one of the crystals on the motherboard or a half or quarter of that value.
-3. The number of clock cycles per line.  
+2. The pixel clock frequency. This will usually be the frequency of one of the crystals on the motherboard/video card or a half or quarter of that value.
+3. The number of clock cycles per line (Line Length).  
 This is more difficult to determine but may be documented somewhere. If you already know the pixel clock frequency then you don't need to know this.  
 
 It is possible to create a profile without knowing the pixel clock frequency or line length values as the correct settings can be determined visually but knowing at least one makes the process much easier. 
