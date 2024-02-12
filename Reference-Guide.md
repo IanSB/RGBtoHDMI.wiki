@@ -580,6 +580,19 @@ _Values: 0 to 15_
 Adjusts the fine horizontal position of the capture area that has been set in the Geometry menu.  
 When used with a BBC micro this value is set automatically as part of the "Auto Calibrate Video Sampling" option.  
 
+### Sync Edge
+
+_Trailing / Leading / Leading with delay_  
+
+Selects which Edge of the sync pulse to trigger sampling
+Trailing = Trailing edge of the hsync pulse
+Leading = Leading edge of the hsync pulse
+Leading + Delay = trigger off the leading edge of the hsync pulse plus a delay. This option is only available in 3bpp mode and is used when Hsync pulses are wider than the blanking and start / end in active video. This happens with some built in monitors which use separate H and V syncs such as the CRTC PETs and the Apple Lisa. 
+
+### Sync on G/V
+
+In the 6-12 BIT board when set to on, sync is sourced from the Vsync input rather than the normal sync input. This is primarily to support sync on green with the analog board.
+
 ### Sample Mode
 
 _Values: 3 Bits Per Pixel / 6 Bits Per Pixel / 9 Bits (V sync) / 9 Bits (Bits 0-2) / 9 Bits (Bits 1-3) / 12 Bits per pixel / 6x2 Mux (12BPP) / 6 Bits (4 Level) / 1 Bit Per Pixel_ 
@@ -591,20 +604,16 @@ Changes the type of sampling:
 9 Bits (Bits 0-2) = 9 bit sampling using bits 0-2 with bit 3 unused for each of RGB  
 9 Bits (Bits 1-3) = 9 bit sampling using bits 1-3 with bit 0 unused for each of RGB  
 12 Bits per pixel = 12 bit sampling  
-6x2 Mux (12BPP) =  12 bit sampling by multiplexing the 12 bits at double rate on the 6 bit input  
+9 Bits 0-2 Blanked =  9 bit sampling using bits 0-2 with blanking on B3  
 6 Bits (4 level) = use 3 line to 2 bit encoders on the analog card to increase the number of analog levels detected.  
 1 Bit per pixel = 1 bit sampling  
-
+1 Bit On Vsync = 1 bit sampling on the Vsync input 
 
 ### Input Mux 
 
 _Values: Off / On_
 
 In the 3 BIT board when set to on, a TTL buffer chip is switched into the RGB input path to change the logic thresholds from CMOS to TTL which improves logic level detection with some computers such as the Electron although it is not essential.
-
-### Sync on G/V
-
-In the 6-12 BIT board when set to on, sync is sourced from the Vsync input rather than the normal sync input. This is primarily to support sync on green with the analog board.
 
 ## Sampling Menu (6 BIT RGB analog inputs)
 
