@@ -27,23 +27,31 @@ You may be prompted to anayse the sync pulses and you should press menu to confi
 Note that you won't be able to enter the menu unless valid sync pulses are detected.  
 If you are setting up an analog source you must first set the DAC levels for the sync pulses and video to ensure they are detected.  
   
-Upon entering the menu for the first time, select "Analyse Timing" which should make an initial attempt at setting some parameters and then enter the Pixel Width and Pixel Height of your Computer.  
+Upon entering the menu for the first time, select "Analyse Timing" which should make an initial attempt at setting some parameters and then enter the Pixel Width and Pixel Height of your Computer. When you set the Pixel Width, the Line Length setting will be clipped to be between 110% and 175% of that value as that is a sensible range and that will subsequently affect the pixel clock as well based on the measured Hsync timing.
 
-If you know either the pixel clock frequency or the number of Clock Cycles per line (Line Length) enter one of those values. When you alter one of these settings the other one will automatically be adjusted based on the sync timing.
+If you know either the pixel clock frequency or the number of Clock Cycles per line (Line Length) enter one of those values. When you alter one of these settings the other one will automatically be adjusted based on the Hsync timing.
 
 If the settings are correct you should get a clean image but there is some chance you will get noise all across the screen which indicates that the sampling phase is incorrect so run an Auto Calibration to try to fix that. If you have a completely noise free display then it is likely that all settings are correct. If you have one or two columns of noise across the screen then the Line Length setting will need to be adjusted plus or minus by a very small amount.
 
-If you don't know the clock frequency or line length then adjust the line length until all columns of noise have disappeared or noise appears across the width of the screen. (Confirm that such noise cleans up when selecting Auto Calibration). You will get a warning at the top of the screen if you adjust the line length outside of it's sensible range which is is determined by the pixel resolution and measured sync timing. You should be looking for a transition from one column of noise to no noise (an adjustment of one either side of the correct value will result in one column of noise). If the transition is from one column of noise to all noise then run the auto calibration to clean that up. 
+If you don't know the clock frequency or line length then adjust the line length until all columns of noise have disappeared or noise appears across the width of the screen. (Confirm that such noise cleans up when selecting Auto Calibration). You will get a warning at the top of the screen if you adjust the line length outside of the sensible range mentioned above which is is determined by the pixel resolution and measured sync timing. You should be looking for a transition from one column of noise to no noise (an adjustment of one either side of the correct value will result in one column of noise). If the transition is from one column of noise to all noise then run the auto calibration to clean that up. 
 
 This shows typical results using a screen full of the letter M:  
-Line length value set incorrectly:  
-[[images/reference/M-1057.png]]
-Line length value set off by one showing one column of noise:  
-[[images/reference/M-1025.png]]
+
+Line length value set incorrectly showing many columns of noise:  
+  
+[[images/reference/M-1057.png]]  
+
+Line length value 'off by one' showing one column of noise:  
+
+[[images/reference/M-1025.png]]  
+
 Line length value set correctly but sampling phase calibration set incorrectly:  
-[[images/reference/M-1024-cal.png]]
-Line length value set correctly:  
-[[images/reference/M-1024.png]]
+
+[[images/reference/M-1024-cal.png]]  
+
+Line length value and sampling phase calibration set correctly:  
+
+[[images/reference/M-1024.png]]  
 
 Finally use the H and V Offset to centre the image and run a final Auto Calibration.
 
