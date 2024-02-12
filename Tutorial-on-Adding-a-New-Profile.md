@@ -34,11 +34,11 @@ Once the settings are correct, select the Auto calibrate Sampling option to set 
 If you don't know the clock frequency or line length then adjust the line length until all columns of noise have disappeared or noise appears across the width of the screen. (Confirm that such noise cleans up when selecting Auto Calibration).  
 
 This shows typical results using a screen full of the letter M:  
-Values set incorrectly:  
+Line length value set incorrectly:  
 [[images/reference/M-1057.png]]
-Values set off by one showing one column of noise:  
+Line length value set off by one showing one column of noise:  
 [[images/reference/M-1025.png]]
-Values set correctly:  
+Line length value set correctly:  
 [[images/reference/M-1024.png]]
 
 Finally use the H and V Offset to centre the image and run a final Auto Calibration.
