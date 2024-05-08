@@ -1,3 +1,23 @@
+# Unable to program CPLD or blank screen
+
+If you are sure your soldering is correct, the most likely cause is that the CPLD already has some other firmware programmed into it.
+This can either result in a programming failure if the CPLD recovery menu is displayed or just a blank screen with no menu.
+In the latter case holding down all 3 buttons during power up or reset will display the CPLD recovery menu and you can try reprogramming but that will probably fail.  
+  
+To recover from this, cut the three solder jumpers JP1, JP2 and JP4, reprogram the CPLD (holding 3 buttons to get to the menu if necessary) then remake the jumpers with solder blobs.  
+  
+Note for Amiga CPLD boards these jumpers may have been omitted making such recovery much harder although you can get the equivalent by desoldering and lifting up pins 6, 7, and 44 of the CPLD. Also such boards usually only have one button preventing use of the three button recovery menu option.  
+To work around this you can delete the file 'Delete_This_File_To_Erase_CPLD.txt' in the '/cpld_firmware' folder on the SD card.
+On the next bootup the software will try to erase the CPLD and as long as the pins are disconnected that should work.
+
+The general Amiga recovery procedure is as follows:  
+First delete 'Delete_This_File_To_Erase_CPLD.txt' and reboot  
+If you are lucky the CPLD might get erased without any hardware changes but if that doesn't work  
+Cut JP1, JP2 JP4 (or lift CPLD pins 6, 7, 44)  
+Then delete 'Delete_This_File_To_Erase_CPLD.txt' again and reboot  
+The file gets re-created after every reboot so you have to keep deleting it to keep trying to erase  
+Remake the jumpers or resolder the pins.  
+
 # No video output on first startup with a new monitor when using a 50Hz (PAL/European) computer
 
 Try holding down the menu button (SW1) on power up/reset until you get a video output, (may take 5-10 seconds). If this works it means that your monitor supports 50Hz but doesn't like the auto selected resolution. Holding SW1 down during startup forces the output to 60Hz so you can change the menu settings.
