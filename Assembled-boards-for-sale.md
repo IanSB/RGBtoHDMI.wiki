@@ -9,12 +9,12 @@ A portion of the proceeds from these sales helps to support further development 
 
 Assembled units with case and appropriate leads are available from here:  
 
-For BBC Micro, Spectrum, Amstrad CPC, Sinclair QL, Atari ST etc.
-Also Lumacode boards for the C64 / 128, VIC20, Atari 400/800/2600, TMS (TI99/4a etc): 
+For BBC Micro, Spectrum 128/128+2/128+2A/128+3, Amstrad CPC, Sinclair QL, Atari ST etc.  
+Also Lumacode boards for the Spectrum 48K, C64 / 128, VIC20, Atari 400/800/2600, TMS99XX (TI99/4a etc): 
 
 https://www.sellmyretro.com/user/profile/Meesse
 
-also on ebay:   
+Some of the above are also available on ebay:   
 
 https://www.ebay.co.uk/usr/retro_tinkering  
 
