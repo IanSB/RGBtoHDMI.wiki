@@ -32,14 +32,14 @@ The Sync jumper setting allows 0, 1 or 2 gate delays (default 0 delay)
 The "C" setting is Composite bypass which bypasses the sync regenerator and uses the BBC composite sync fed to the hsync input  
 The 6Mhz delay jumpers allow 0, 1, 2 or 3 gate delays (default 1 delay)  
 
-**Testing**  
-Use *VNPALETTE to start the palette programming menu and use R and Shift R then G and Shift G then B and Shift B to step up and down the 16 possible levels to confirm they are displayed correctly.
-
 **Usage**  
 Connect the NuLA adapter to an RGBtoHDMI with a 12 bit extender fitted using a 16 way ribbon cable.  
 Select one of the NuLA profiles in the BBC CPLD  
 The NuLA 3bpp Mode7 profiles don't show the extra NuLA colours in mode7 but use the high quality mode7 deinterlacing.  
 The NuLA 12bpp Mode7 profiles will show the extra NuLA colours in mode7 but only use weave deinterlacing in mode7.  
+
+**Testing**  
+Use *VNPALETTE to start the palette programming menu and use R and Shift R then G and Shift G then B and Shift B to step up and down the 16 possible levels to confirm they are displayed correctly.
 
 If you are happy that everything is working and reliable after several days testing, you can solder the remaining JTAG pins for extra mechanical strength and that will also allow reprogramming via J15 but it will be very difficult to remove after that.
 
