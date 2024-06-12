@@ -1,6 +1,6 @@
 **Nula Adapter Installation**
 
-Before starting, check that 6Mhz is being output on JP1 of the Nula  
+Before starting, check that 6Mhz is being output on JP1 of the Nula (near the JTAG header)  
 If that isn't being generated, contact RobC for a firmware update or consider using the clock fixer to generate an alternative 6Mhz  
 
 Push the pin header J14 of the adapter into the JTAG holes on the NuLA
