@@ -1,4 +1,4 @@
-Nula Adapter Installation
+**Nula Adapter Installation**
 
 Before starting, check that 6Mhz is being output on JP1 of the Nula  
 If that isn't being generated, contact RobC for a firmware update or consider using the clock fixer to generate an alternative 6Mhz  
@@ -27,7 +27,7 @@ Isolate Pin 19 (TR6) of the SAA5050 by either cutting and bending it out, cuttin
 Connect the 6Mhz out of the adapter to pin Pin 19 of the SAA5050  
 Alternatively connect the Inv6M which is the inverted version of the 6Mhz  
 
-Jumpers
+**Jumpers**  
 The Sync jumper setting allows 0, 1 or 2 gate delays (default 0 delay)  
 The "C" setting is Composite bypass which bypasses the sync regenerator and uses the BBC composite sync fed to the hsync input  
 The 6Mhz delay jumpers allow 0, 1, 2 or 3 gate delays (default 1 delay)  
