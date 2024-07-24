@@ -526,11 +526,11 @@ The component numbering varies depending on the issue of board you have. These a
 It is also recommended that you power the Pi zero externally for better noise immunity but if you are having issues, try both ways.
 Also powering externally results in instant video after the CoCo is power cycled.
 
-## Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
+## LumaCode / Apple II / ZX80 / ZX81 / UK101 / Nascom / Superboard II or any other mono computer
 | RGBtoHDMI 6 way IDC | Phono Connector | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | GND | |
-| Pin 2  SYNC | GND | Sync is detected on Y |
+| Pin 2  SYNC | VIDEO | Video on pins 2 & 4 |
 | Pin 3  U | GND | |
 | Pin 4  Y | VIDEO | |
 | Pin 5  V | GND | |
