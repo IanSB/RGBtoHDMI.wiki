@@ -7,7 +7,7 @@ A portion of the proceeds from these sales helps to support further development 
 
 ## UK
 
-New seller TBA shortly
+Sepetember update: Link for new seller will be posted shortly
 
 
 ## USA
