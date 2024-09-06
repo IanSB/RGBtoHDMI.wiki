@@ -7,7 +7,7 @@ A portion of the proceeds from these sales helps to support further development 
 
 ## UK
 
-Sepetember update: Link for new seller will be posted shortly
+September update: Link for new seller will be posted shortly
 
 
 ## USA
