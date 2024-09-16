@@ -55,6 +55,9 @@ Here's a test program to generate a challenging calibration screen:
 ```
 [[images/killer_mode7_test.png]]
 
+A more comprehensive test program is available as an ssd image here:  
+https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Mode7_Calibration.zip
+
 Here's a second scope photo after making this modification
 [[images/IMG_1405.JPG]]
 
