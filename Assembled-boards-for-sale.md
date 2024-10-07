@@ -7,8 +7,9 @@ A portion of the proceeds from these sales helps to support further development 
 
 ## UK
 
-September update: Link for new seller will be posted shortly
-
+October update: Boards and assembled units are available from here:
+https://cjemicros.co.uk/micros/prices/categories/rgbtohdmi.shtml#DB-IB-R2H
+Additional options including analog etc will be added in the next couple of weeks
 
 ## USA
 Assembled boards are available in the USA from here:
