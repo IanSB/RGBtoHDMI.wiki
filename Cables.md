@@ -24,6 +24,28 @@ For connections using the 10 way header on the old 6 bit design visit here: [[ol
 | Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 3 | |
 | Pin 16  +5V | Pin 12  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
+## Spectrum 128 or +2 (grey) and QL (4 bit RGBI TTL)
+| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
+| --------- | ------------- | ----- | ----- |
+| Pin 1  green0 | | | |
+| Pin 2  red0 | | | |
+| Pin 3  blue0 | | | |
+| Pin 4  green1 | | | |
+| Pin 5  red1 | Pin 1 red1 | | |
+| Pin 6  blue1 | Pin 2 blue 1| | |
+| Pin 7  GND | Pin 3  GND | Pin 2 | |
+| Pin 8  green2 | Pin 4  green2 | Pin 3 | Intensity |
+| Pin 9  red2 | Pin 5  red2 | | |
+| Pin 10  blue2 | Pin 6  blue2 | | |
+| Pin 11  RED3 | Pin 7  RED3 | Pin 7 | |
+| Pin 12  HSYNC | Pin 8  HSYNC | Pin 4 | |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 6 | |
+| Pin 14  VSYNC | Pin 10  VSYNC | | |
+| Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 8 | |
+| Pin 16  +5V | Pin 12  +5V | | |  
+
+Note the green2 / intensity pin is not used on the QL as it is only 3 bit TTL but the same cable can be used
+
 ## Oric 1 / Atmos (3 bit RGB TTL)
 | 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 5 way 180° DIN | Notes |
 | --------- | ------------- | ----- | ----- |
@@ -66,27 +88,6 @@ For connections using the 10 way header on the old 6 bit design visit here: [[ol
 
 Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 
-## Sinclair QL (3 bit RGB TTL)
-| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
-| --------- | ------------- | ----- | ----- |
-| Pin 1  green0 | | | |
-| Pin 2  red0 | | | |
-| Pin 3  blue0 | | | |
-| Pin 4  green1 | | | |
-| Pin 5  red1 | Pin 1 red1 | | |
-| Pin 6  blue1 | Pin 2 blue 1| | |
-| Pin 7  GND | Pin 3  GND | Pin 2 | |
-| Pin 8  green2 | Pin 4  green2 | | |
-| Pin 9  red2 | Pin 5  red2 | | |
-| Pin 10  blue2 | Pin 6  blue2 | | |
-| Pin 11  RED3 | Pin 7  RED3 | Pin 7 | |
-| Pin 12  HSYNC | Pin 8  HSYNC | Pin 4 | |
-| Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 6 | |
-| Pin 14  VSYNC | Pin 10  VSYNC | | |
-| Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 8 | |
-| Pin 16  +5V | Pin 12  +5V | | |
-
-
 ## Sharp MZ700 (3 bit RGB TTL)
 | 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- | ----- |
@@ -103,27 +104,6 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 11  RED3 | Pin 7  RED3 | Pin 6 | |
 | Pin 12 HSYNC | Pin 8  HSYNC | Pin 3 | CSYNC |
 | Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 7 | |
-| Pin 14  VSYNC | Pin 10  VSYNC | | |
-| Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 8 | |
-| Pin 16  +5V | Pin 12  +5V | | |
-
-
-## Spectrum 128 or +2 (4 bit RGBI TTL)
-| 12 Bit Extender 16 way IDC | RGBtoHDMI 12 way IDC | 8 way DIN | Notes |
-| --------- | ------------- | ----- | ----- |
-| Pin 1  green0 | | | |
-| Pin 2  red0 | | | |
-| Pin 3  blue0 | | | |
-| Pin 4  green1 | | | |
-| Pin 5  red1 | Pin 1 red1 | | |
-| Pin 6  blue1 | Pin 2 blue 1| | |
-| Pin 7  GND | Pin 3  GND | Pin 2 | |
-| Pin 8  green2 | Pin 4  green2 | Pin 3 | Intensity |
-| Pin 9  red2 | Pin 5  red2 | | |
-| Pin 10  blue2 | Pin 6  blue2 | | |
-| Pin 11  RED3 | Pin 7  RED3 | Pin 7 | |
-| Pin 12  HSYNC | Pin 8  HSYNC | Pin 4 | |
-| Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 6 | |
 | Pin 14  VSYNC | Pin 10  VSYNC | | |
 | Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 8 | |
 | Pin 16  +5V | Pin 12  +5V | | |
@@ -348,6 +328,28 @@ Note: The TTL computers will also work with the analog interface
 | Pin 5  RED | Pin 1 | |
 | Pin 6  +5V | Pin 6 | Leave unconnected if powering Pi externally |
 
+## Amstrad CPC (Analog RGB - same as BBC except power)
+| RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | Pin 5 | |
+| Pin 2  SYNC | Pin 4 | |
+| Pin 3  BLUE | Pin 3 | |
+| Pin 4  GREEN | Pin 2 | |
+| Pin 5  RED | Pin 1 | |
+| Pin 6  +5V | N/C | |
+
+## Spectrum +2 (grey), +2A, +3 and Sinclair QL (Analog RGB)
+| RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
+| --------- | ------------- | ----- |
+| Pin 1  GND | Pin 2 | |
+| Pin 2  SYNC | Pin 4 | |
+| Pin 3  BLUE | Pin 8 | |
+| Pin 4  GREEN | Pin 6 | |
+| Pin 5  RED | Pin 7 | |
+| Pin 6  +5V| N/C | |
+
+Spectrum 128 can be used with the analog board by connecting three 1N4148 diodes from the intensity DIN pin 3 to each of the RGB pins (DIN pins 6,7,8)  with banded ends of the diodes towards to pin 3 of the 8 way DIN)
+
 ## Oric 1 / Atmos (3 bit RGB TTL)
 | RGBtoHDMI 6 way IDC | 5 way 180° DIN | Notes |
 | --------- | ------------- | ----- |
@@ -369,16 +371,6 @@ Note: The TTL computers will also work with the analog interface
 | Pin 6  +5V| N/C | |
 
 Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
-## Sinclair QL (3 bit RGB TTL)
-| RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
-| --------- | ------------- | ----- |
-| Pin 1  GND | Pin 2 | |
-| Pin 2  SYNC | Pin 4 | |
-| Pin 3  BLUE | Pin 8 | |
-| Pin 4  GREEN | Pin 6 | |
-| Pin 5  RED | Pin 7 | |
-| Pin 6  +5V| N/C | |
-Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 
 ## Sharp MZ700 (3 bit RGB TTL)
 | RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
@@ -389,26 +381,6 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 4  GREEN | Pin 7 | |
 | Pin 5  RED | Pin 6 | |
 | Pin 6  +5V| N/C | |
-
-## Spectrum +2A or +3 (Analog RGB)
-| RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
-| --------- | ------------- | ----- |
-| Pin 1  GND | Pin 2 | |
-| Pin 2  SYNC | Pin 4 | |
-| Pin 3  BLUE | Pin 8 | |
-| Pin 4  GREEN | Pin 6 | |
-| Pin 5  RED | Pin 7 | |
-| Pin 6  +5V| N/C | |
-
-## Amstrad CPC (Analog RGB)
-| RGBtoHDMI 6 way IDC | 6 way DIN | Notes |
-| --------- | ------------- | ----- |
-| Pin 1  GND | Pin 5 | |
-| Pin 2  SYNC | Pin 4 | |
-| Pin 3  BLUE | Pin 3 | |
-| Pin 4  GREEN | Pin 2 | |
-| Pin 5  RED | Pin 1 | |
-| Pin 6  +5V | N/C | |
 
 ## Tandy color computer 3 (Analog RGB)
 | RGBtoHDMI 6 way IDC | 10 way IDC | Notes |
@@ -537,7 +509,12 @@ Also powering externally results in instant video after the CoCo is power cycled
 | Pin 6  +5V| N/C | |
 
 Notes:  
-The ZX80/81 require a composite video mod.  
+The ZX80/81 either require a composite video mod or the 220 ohm resistor mod which can be done as follows:  
+Open up the modulator and disconnect the wire going to the centre pin of the RF phono connector.  
+Then connect a 220 ohm resistor from the video input of the modulator to the centre of the phono connector.  
+You can then plug a phono cable into the modulator to feed the video to an RGBtoHDMI  
+Note this mod is only suitable for use with RGBtoHDMI as it will not have enough strength to drive a normal video input.
+  
 The PAL encoder on the PAL Apple IIe must be disabled (switch on motherboard) and artifact colour will only work with the manual SW2 switch. (NTSC Apples and PAL Apple II+ will auto detect colour modes)  
 
 ## TRS80 Model 1 (Mono) / Video Genie
