@@ -19,7 +19,7 @@ Removes any customisations for the currently selected configuration of the curre
 Fine tunes the sampling phase for best image quality (also available by long press of SW3)
 
 ### Test monitor for 50Hz support  
-Some monitors will work at 50hz even if their display information indicates they dont so you can use this option to test that  
+Some monitors will work at 50hz even if their display information indicates they don't so you can use this option to test that  
 Select and follow the on screen prompts
 
 ### Resolution  
@@ -47,18 +47,19 @@ Integer scaling may be suitable at lower monitor resolutions if you are using a 
 "Interpolate Full" allows arbitrary scaling without any attempt to preserve aspect ratio. The source image will fill all of the display, but will likely appear too stretched if the monitor is not 4:3.
 
 ### Saved Config  
-_Values Primary / Alt1 / Alt2 / Alt3 / Alt4_  
+_Values: Primary / Alt1 / Alt2 / Alt3 / Alt4_  
 Allows up to 5 different configurations for each profile. e.g. this could be used to store the calibrations for several different BBC micros  
 
 ### Profile  
 Displays the current profile selected by the Select Profile menu  
-You can also use SW2/3 to change to other profiles within the same CPLD firmware but this option is deprecated and might be removed.
+You can also use thia option to quickly change to other profiles within the same CPLD firmware but this option is deprecated and might be removed.  
+Normally you should use the Select Profile menu (see below)  
 
 ### Auto Switch  
-_Values Off / Sub-Profile Only / Sub + BBC Mode7 / Sub + Vsync / Sub + Apple IIGS / Sub + AppleIIGS + Manual / Sub + Manual_  
-This controls the switching of sub-profiles and timing sets
+_Values: Off / Sub-Profile Only / Sub + BBC Mode7 / Sub + Vsync / Sub + Apple IIGS / Sub + AppleIIGS + Manual / Sub + Manual_  
+This controls the switching of sub-profiles and timing sets  
 Sub Profiles are a group of profiles with different timings that are all stored in a single profile folder.  
-Timing sets are different values for the geometry and sampling menus. Each profile or sub-profile can have up to two timing sets.
+Timing sets are different values for the geometry and sampling menus. Each profile or sub-profile can have up to two timing sets.  
   
 Off = No sub-profile or timing set switching  
 Sub-Profile Only = Auto select the sub-profile that matches the incoming signal. e.g. 50Hz or 60Hz profile  
@@ -67,6 +68,27 @@ Sub + Vsync = as Sub-Profile Only but also switch between the two timing sets de
 Sub + Apple IIGS = as Sub-Profile Only but also switch between the two timing sets depending if Vsync has activity or not  
 Sub + AppleIIGS + Manual = as Sub + Apple IIGS but also switch between the two timing sets by pressing SW3  
 Sub + Manual = as Sub-Profile Only but also switch between the two timing sets by pressing SW3  
+
+### Sub-Profile  
+Shows which sub-profile has been auto selected. You can also manually select the sub-profile when Auto Switch is set to off but that change is not saved and should only be used for testing or setting up profiles, not regular use.
+
+### Timing Set
+_Values: Set1 / Set2_  
+Shows which timing set is in use and can also be used to switch between them instead of SW3  
+Note this option is only displayed when Auto Switch is set to Manual.
+
+### Button Reverse  
+_Values: Off / On_  
+Reverses the direction of short button presses in the menu in single button mode  
+This option is only displayed in single button mode.  
+
+### Select Profile  
+Used to select the desired profile. Select the option, choose the computer sub-category and then choose the desired computer profile.  
+Profiles that will work with the current CPLD firmware are shown without prefix.  
+Profiles that require reprogramming of the CPLD firmware are shown with the appropriate prefix such as [RGB] [BBC] [YUV]  
+
+
+## Sub Menus:
 
 ## Info Menu
 This menu allows various information to be displayed and also allows rebooting.
