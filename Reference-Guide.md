@@ -7,6 +7,66 @@ This is the initial menu displayed when the menu button is pressed and can be us
 
 [[images/reference/main.png]]
 
+Main options (sub menus described below)
+
+### Save Configuration  
+Saves any customisations for the currently selected configuration of the currently selected profile  
+
+### Restore Default Configuration  
+Removes any customisations for the currently selected configuration of the currently selected profile  
+
+### Auto Calibrate Video Sampling  
+Fine tunes the sampling phase for best image quality (also available by long press of SW3)
+
+### Test monitor for 50Hz support  
+Some monitors will work at 50hz even if their display information indicates they dont so you can use this option to test that  
+Select and follow the on screen prompts
+
+### Resolution  
+Usually left on Auto but can be used to force a specific resolution
+
+### Refresh   
+Selects the refresh rates as follows:  
+EDID 50Hz-60Hz - Sets the refresh to 50Hz if the source is 50Hz and the EDID indicates it will work otherwise output 60Hz.  
+Force 50Hz-60Hz - Always forces the refresh output to 50Hz or 60Hz as appropriate depending on the source.  
+Force 50Hz-Any - Always forces the refresh output to 50Hz, 60Hz or greater as appropriate depending on the source.  
+60Hz - Sets the refresh always to 60Hz  
+50Hz - Sets the refresh always to 50Hz (Doesn't work with Auto resolution so you must first specify a resolution)  
+
+### Scaling  
+_Values: Auto, Integer/Sharp, Integer/Soft, Integer/Softer, Interpolate4:3/Soft, Interpolate4:3/Softer, InterpolateFull/Soft, InterpolateFull/Softer_
+
+"Integer" scaling will map each input pixel to an integer number of output pixels (e.g. 2x4) and this gives a very sharp image. It may, however, result in black borders around the source image. If there is no suitable integer relationship between the source resolution and the monitor resolution you may end up with a small or distorted image with very large black borders.
+
+The best results for Integer scaling with higher resolution computers like BBC, Amstrad CPC or IBM PC are obtained with monitors of 1920x1080, 1920x1200, 1680x1050 or 1600x1200 resolution. If you are using a monitor with a lower resolution the "Interpolate 4:3" options (see below) are recommended and will be automatically selected by "Auto" mode.
+
+Integer scaling may be suitable at lower monitor resolutions if you are using a source with a lower resolution like the ZX80/81, Spectrum, Atom or Dragon/Tandy.
+
+"Interpolate 4:3" scaling reduces or eliminates any black borders by allowing scaling by a non-integer number of pixels using interpolation, while still preserving the source aspect ratio. However, if the source is 4:3 and the monitor is 16:9, there will still be vertical black bars on either side of the source image.
+
+"Interpolate Full" allows arbitrary scaling without any attempt to preserve aspect ratio. The source image will fill all of the display, but will likely appear too stretched if the monitor is not 4:3.
+
+### Saved Config  
+_Values Primary / Alt1 / Alt2 / Alt3 / Alt4_  
+Allows up to 5 different configurations for each profile. e.g. this could be used to store the calibrations for several different BBC micros  
+
+### Profile  
+Displays the current profile selected by the Select Profile menu  
+You can also use SW2/3 to change to other profiles within the same CPLD firmware but this option is deprecated and might be removed.
+
+### Auto Switch  
+_Values Off / Sub-Profile Only / Sub + BBC Mode7 / Sub + Vsync / Sub + Apple IIGS / Sub + AppleIIGS + Manual / Sub + Manual_  
+This controls the switching of sub-profiles and timing sets
+Sub Profiles are a group of profiles with different timings that are all stored in a single profile folder.  
+Timing sets are different values for the geometry and sampling menus. Each profile or sub-profile can have up to two timing sets.
+  
+Off = No sub-profile or timing set switching  
+Sub-Profile Only = Auto select the sub-profile that matches the incoming signal. e.g. 50Hz or 60Hz profile  
+Sub + BBC Mode7 = as Sub-Profile Only but also switch between the two timing sets depending if BBC mode7 is detected  
+Sub + Vsync = as Sub-Profile Only but also switch between the two timing sets depending if Vsync is high or low  
+Sub + Apple IIGS = as Sub-Profile Only but also switch between the two timing sets depending if Vsync has activity or not  
+Sub + AppleIIGS + Manual = as Sub + Apple IIGS but also switch between the two timing sets by pressing SW3  
+Sub + Manual = as Sub-Profile Only but also switch between the two timing sets by pressing SW3  
 
 ## Info Menu
 This menu allows various information to be displayed and also allows rebooting.
