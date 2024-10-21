@@ -12,7 +12,7 @@ October update: Boards and assembled units are available from here:
 https://cjemicros.co.uk/micros/prices/categories/rgbtohdmi.shtml#DB-IB-R2H
 
 Also on ebay:  
-https://www.ebay.co.uk/sch/i.html?_nkw=rgbtohdmi+cpld&_fss=1&_saslop=1&_sasl=four-d-pi-shop&LH_SpecificSeller=1
+https://www.ebay.co.uk/sch/i.html?_nkw=cpld&_fss=1&_saslop=1&_sasl=four-d-pi-shop&LH_SpecificSeller=1
 
 NOTE for EU residents:
 If your order is under 150 euro, ebay will automatically add VAT at the rate for your country to the price and no further tax or fees should be payable on delivery.
