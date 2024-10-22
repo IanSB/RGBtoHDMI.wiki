@@ -44,6 +44,9 @@ The NuLA 12bpp Mode7 profiles will show the extra NuLA colours in mode7 but only
 For each profile, run the auto calibration in mode 7, preferably using the mode7 calibration test pattern and also mode 0, then save the results.  
 After that you would only need to run the calibration again after a software upgrade.
 
+A mode 7 calibration test program can be downloaded here:
+https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Mode7_Calibration.zip
+
 **Testing**  
 Use *VNPALETTE to start the palette programming menu and use R and Shift R then G and Shift G then B and Shift B to step up and down the 16 possible levels to confirm they are displayed correctly.
 
