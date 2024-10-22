@@ -22,10 +22,13 @@ Solder a wire jumper from JP1 on the NuLA to J13 on the adapter
 Solder the wires to the ULA header pins 16 and 28
 [[images/nula/adapter6.jpg]]
 
-Connect the Hsync and Vsync outputs of the 6845 (Pin 39 = Hsync, Pin 40 = Vsync) to the adapter  
-Isolate Pin 19 (TR6) of the SAA5050 by either cutting and bending it out, cutting the pcb track or cutting the pin of the TTL chip connected to it  
-Connect the 6Mhz out of the adapter to pin Pin 19 of the SAA5050  
-Alternatively connect the Inv6M which is the inverted version of the 6Mhz  
+Pick up the Hsync and Vsync outputs of the 6845 (Pin 39 = Hsync, Pin 40 = Vsync) and connect them to the adapter using dupont cables. You can solder one end to the 6845 pins and plug the other end into the HSYNC and VSYNC inputs on the adapter board. (Do not modify or cut the 6845 pins)  
+    
+Isolate Pin 19 (TR6) of the SAA5050 by either by bending it out if socketed or cutting and bending it out if soldered. Alternatively you can cut the pcb track connected to that pin or cut the pin of the TTL chip connected to it. (Check BBC or Master schematic for details of which chip)   
+
+Connect the 6Mhz out of the adapter to pin Pin 19 of the SAA5050. Plug one end of the dupont cable into the 6Mhz out and solder the other end to pin 19  
+
+Alternatively try connecting the Inv6M which is the inverted version of the 6Mhz if you have any problems with the non inverted 6Mhz.   
 
 **Jumpers**  
 The Sync jumper setting allows 0, 1 or 2 gate delays (default 0 delay)  
