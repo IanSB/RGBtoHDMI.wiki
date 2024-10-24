@@ -28,8 +28,6 @@ Isolate Pin 19 (TR6) of the SAA5050 by either by bending it out if socketed or c
 
 Connect the 6Mhz out of the adapter to pin Pin 19 of the SAA5050. Plug one end of the dupont cable into the 6Mhz out and solder the other end to pin 19  
 
-Alternatively try connecting the Inv6M which is the inverted version of the 6Mhz if you have any problems with the non inverted 6Mhz.   
-
 **Jumpers**  
 The Sync jumper setting allows 0, 1 or 2 gate delays (default 0 delay)  
 The "C" setting is Composite bypass which bypasses the sync regenerator and uses the BBC composite sync fed to the hsync input  
@@ -47,8 +45,10 @@ After that you would only need to run the calibration again after a software upg
 A mode 7 calibration test program can be downloaded here:
 https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/Mode7_Calibration.zip
 
+If you have problems getting a clean calibration then try adjusting the 6Mhz delay jumper or try moving the 6Mhz cable to the Inverted 6Mhz pin (Inv6M)
+
 **Testing**  
 Use *VNPALETTE to start the palette programming menu and use R and Shift R then G and Shift G then B and Shift B to step up and down the 16 possible levels to confirm they are displayed correctly.
 
-If you are happy that everything is working and reliable after several days testing, you can solder the remaining JTAG pins for extra mechanical strength and that will also allow reprogramming via J15 but it will be very difficult to remove after that.
+If you are happy that everything is working and reliable after several days testing, you can solder the remaining JTAG pins for extra mechanical strength and that will also allow reprogramming via J15 but it will be very difficult to remove after that. (To remove after fully soldering you would need to heat and remove each pin individually and then use hot air to separate the two boards as they are so close together the pads will be connected with solder blobs)
 
