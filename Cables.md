@@ -295,26 +295,41 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 16  +5V | Shifter40 Pin 40 | Leave unconnected if powering Pi externally |
 
 ## Atari STE 84 pin shifter (12 bit RGB TTL + mono TTL)
+There is a problem with bit ordering due to the way that the STE schematic numbered the bits.
+
+On RGBtoHDMI the bits are R3, R2, R1, R0 ; G3, G2, G1, G0 ; B3, B2, B1, B0 with the '3' being the most significant bit and '0' being the least significant bit.
+
+On the ST there were only 3 bits each of RGB and they were numbered R2, R1, R0 and they could be mapped easily to the existing RGB inputs with the same order.
+
+However on the STE an extra bit for each of RGB was added and this was the least significant bit but it was named R3, G3, B3 so the bit ordering is messed up. This may have been done so that the most significant 3 bits matched the ST but it meant that the bit order was R2, R1, R0, R3 etc. which means that the Rx Gx Bx bits cannot be mapped directly.
+
+The correct order is RGBtoHDMI R3, R2, R1, R0 to STE R2, R1, R0, R3 etc:
+
 | 12 Bit Extender 16 way IDC | Motherboard | Notes |
 | --------- | ----- | ----- |
-| Pin 1  green0 | Shifter84 pin 45 | G0 |
-| Pin 2  red0 | Shifter84 pin 41 | R0 |
-| Pin 3  blue0 | Shifter84 pin 49 | B0 |
-| Pin 4  green1 | Shifter84 pin 44 | G1 |
-| Pin 5  red1 | Shifter84 pin 40 | R1 |
-| Pin 6  blue1 | Shifter84 pin 48 | B1 |
+| Pin 1  green0 | Shifter84 pin 42 | shifter G3 |
+| Pin 2  red0 | Shifter84 pin 38 | shifter R3 |
+| Pin 3  blue0 | Shifter84 pin 46 | shifter B3 |
+| Pin 4  green1 | Shifter84 pin 45 | shifter G0 |
+| Pin 5  red1 | Shifter84 pin 41 | shifter R0 |
+| Pin 6  blue1 | Shifter84 pin 49 | shifter B0 |
 | Pin 7  GND | Shifter84 pin 74 or 75 | |
-| Pin 8  green2 | Shifter84 pin 43 | G2 |
-| Pin 9  red2 | Shifter84 pin 39 | R2 |
-| Pin 10  blue2 | Shifter84 pin 47 | B2 |
-| Pin 11  RED3 | Shifter84 pin 38 | R3 |
+| Pin 8  green2 | Shifter84 pin 44 | shifter G1 |
+| Pin 9  red2 | Shifter84 pin 40 | shifter R1 |
+| Pin 10  blue2 | Shifter84 pin 48 | shifter B1 |
+| Pin 11  RED3 | Shifter84 pin 39 | shifter R2 |
 | Pin 12 HSYNC | U211C pin 6 (74LS04) | Composite sync: Also on U403 (MC1377) Pin 2 |
-| Pin 13  GREEN3 | Shifter84 pin 42 | G3 |
+| Pin 13  GREEN3 | Shifter84 pin 43 | shifter G2 |
 | Pin 14  VSYNC | Shifter84 pin 50 |  MONO |
-| Pin 15  BLUE3 | Shifter84 pin 46 | B3 |
+| Pin 15  BLUE3 | Shifter84 pin 47 | shifter B2 |
 | Pin 16  +5V | Shifter84 Pin 11 or 32 | Leave unconnected if powering Pi externally |  
 
-It is probably easier to solder the RGB lines to the ends of the resistors connected to the shifter
+It is probably easier to solder the RGB lines to the ends of the resistors connected to the shifter so the easiest way to avoid confusion is to go by resistor values:
+
+The smallest value RGB resistors (1.5K) are connected to RGBtoHDMI R3, G3, B3
+The next largest value RGB resistors (3K) are connected to RGBtoHDMI R2, G2, B2
+The next largest value RGB resistors (6.2K) are connected to RGBtoHDMI R1, G1, B1
+The largest RGB resistor values (12k) are connected to RGBtoHDMI R0, G0, B0
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
