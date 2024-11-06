@@ -326,10 +326,10 @@ The correct order is RGBtoHDMI R3, R2, R1, R0 to STE R2, R1, R0, R3 etc:
 
 It is probably easier to solder the RGB lines to the ends of the resistors connected to the shifter so the easiest way to avoid confusion is to go by resistor values:
 
-The smallest value RGB resistors (1.5K) are connected to RGBtoHDMI R3, G3, B3
-The next largest value RGB resistors (3K) are connected to RGBtoHDMI R2, G2, B2
-The next largest value RGB resistors (6.2K) are connected to RGBtoHDMI R1, G1, B1
-The largest RGB resistor values (12k) are connected to RGBtoHDMI R0, G0, B0
+The smallest value RGB resistors (1.5K) are connected to RGBtoHDMI R3, G3, B3  
+The next largest value RGB resistors (3K) are connected to RGBtoHDMI R2, G2, B2  
+The next largest value RGB resistors (6.2K) are connected to RGBtoHDMI R1, G1, B1  
+The largest RGB resistor values (12k) are connected to RGBtoHDMI R0, G0, B0  
 
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
