@@ -331,6 +331,8 @@ The next largest value RGB resistors (3K) are connected to RGBtoHDMI R2, G2, B2
 The next largest value RGB resistors (6.2K) are connected to RGBtoHDMI R1, G1, B1  
 The largest RGB resistor values (12k) are connected to RGBtoHDMI R0, G0, B0  
 
+Use an STE diagnostic cartridge or program to display RGB colour gradients which should show if the connections are correct  
+
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
 ## BBC micro / Master 128 / Electron (3 bit RGB TTL)
