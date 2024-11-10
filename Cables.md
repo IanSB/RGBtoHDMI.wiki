@@ -294,6 +294,12 @@ This is preferred to connecting using the analog composite video interface as th
 | Pin 15  BLUE3 | Glue pin 36 | BLANK Also on diodes near shifter |
 | Pin 16  +5V | Shifter40 Pin 40 | Leave unconnected if powering Pi externally |
 
+Photos showing connections on an Atari STFM using the 40 pin ST shifter pickup board. Other models may require different pickup points for the Hsync, Vsync and Blank signals:  
+[[images/cables/ataristfm1.jpg]]  
+[[images/cables/ataristfm2.jpg]]  
+This photo shows use of a cable mounted header so the external cable can be detached:    
+[[images/cables/ataristfm3.jpg]]  
+
 ## Atari STE 84 pin shifter (12 bit RGB TTL + mono TTL)
 There is a problem with bit ordering due to the way that the STE schematic numbered the bits.
 
