@@ -23,10 +23,29 @@ Solder the wires to the ULA header pins 16 and 28
 [[images/nula/adapter6.jpg]]
 
 Pick up the Hsync and Vsync outputs of the 6845 (Pin 39 = Hsync, Pin 40 = Vsync) and connect them to the adapter using dupont cables. You can solder one end to the 6845 pins and plug the other end into the HSYNC and VSYNC inputs on the adapter board. (Do not modify or cut the 6845 pins)  
-    
-Isolate Pin 19 (TR6) of the SAA5050 by either by bending it out if socketed or cutting and bending it out if soldered. Alternatively you can cut the pcb track connected to that pin or cut the pin of the TTL chip connected to it. (Check BBC or Master schematic for details of which chip)   
 
-Connect the 6Mhz out of the adapter to pin Pin 19 of the SAA5050. Plug one end of the dupont cable into the 6Mhz out and solder the other end to pin 19  
+The new 6Mhz from the adapter has to be connected to the SAA5050 replacing the original 6Mhz and there are several ways to do this:
+
+Option A: The most direct way is to isolate Pin 19 (TR6) of the SAA5050 by either by bending it out if socketed or cutting and bending it out if soldered and then plug one end of the dupont cable into the 6Mhz out of the adapter and solder the other end to the bent out Pin 19 of the SAA5050.
+
+Option B: Cut the pin of the chip connected to Pin 19 (TR6) of the SAA5050 and then plug one end of the dupont cable into the 6Mhz out of the adapter and solder the other end to Pin 19 of the SAA5050.
+
+Cut IC37 pin 8 for the BBC to isolate Pin 19 on the SAA5050
+Cut IC25 pin 11 for the Master to isolate Pin 19 on the SAA5050
+
+Option C: 
+Remove a resistor and capacitor to disconnect the existing 6Mhz signal and connect the 6Mhz out of the adapter at that point:
+For the BBC:
+Remove R119 (100R) and C48 (270pF) and solder the 6 Mhz cable to IC37 pin 9
+
+For the Master:
+Remove R59 (150R) and C30 (100pf) and solder the 6 Mhz cable to IC25 pin 12
+
+You could just lift one leg and leave one leg of the above resistors and capacitors in the board so it would easy to undo.
+
+To understand what these changes do, find the SAA5050 on the relevant schematic and follow the connection back from pin 19 until you find those chips.
+
+Note Option C passes the new 6Mhz through a TTL chip before connecting to the SAA5050 and that might cause thermal drift in the calibration so you will have to try one of the other options if that happens.
 
 **Jumpers**  
 The Sync jumper setting allows 0, 1 or 2 gate delays (default 0 delay)  
