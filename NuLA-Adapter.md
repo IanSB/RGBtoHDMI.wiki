@@ -30,16 +30,16 @@ Option A: The most direct way is to isolate Pin 19 (TR6) of the SAA5050 by eithe
 
 Option B: Cut the pin of the chip connected to Pin 19 (TR6) of the SAA5050 and then plug one end of the dupont cable into the 6Mhz out of the adapter and solder the other end to Pin 19 of the SAA5050.
 
-Cut IC37 pin 8 for the BBC to isolate Pin 19 on the SAA5050  
-Cut IC25 pin 11 for the Master to isolate Pin 19 on the SAA5050  
+Cut IC37 (74LS04) pin 8 for the BBC to isolate Pin 19 on the SAA5050  
+Cut IC25 (74LS86) pin 11 for the Master to isolate Pin 19 on the SAA5050  
 
 Option C: 
 Remove a resistor and capacitor to disconnect the existing 6Mhz signal and connect the 6Mhz out of the adapter at that point:  
 For the BBC:  
-Remove R119 (100R) and C48 (270pF) and solder the 6 Mhz cable to IC37 pin 9  
+Remove R119 (100R) and C48 (270pF) and solder the 6 Mhz cable to IC37 (74LS04) pin 9  
 
 For the Master:  
-Remove R59 (150R) and C30 (100pf) and solder the 6 Mhz cable to IC25 pin 12  
+Remove R59 (150R) and C30 (100pf) and solder the 6 Mhz cable to IC25 (74LS86) pin 12  
 
 You could just lift one leg and leave one leg of the above resistors and capacitors in the board so it would easy to undo.  
 
