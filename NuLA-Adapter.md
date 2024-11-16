@@ -33,7 +33,7 @@ Option B: Cut the pin of the chip connected to Pin 19 (TR6) of the SAA5050 and t
 Cut IC37 (74LS04) pin 8 for the BBC to isolate Pin 19 on the SAA5050  
 Cut IC25 (74LS86) pin 11 for the Master to isolate Pin 19 on the SAA5050  
 
-Option C (Not recommended due to thermal drift): 
+Option C (Not recommended due to thermal drift):  
 Remove a resistor and capacitor to disconnect the existing 6Mhz signal and connect the 6Mhz out of the adapter at that point:  
 For the BBC:  
 Remove R119 (100R) and C48 (270pF) and solder the 6 Mhz cable to IC37 (74LS04) pin 9  
