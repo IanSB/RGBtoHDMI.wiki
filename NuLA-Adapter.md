@@ -33,7 +33,7 @@ Option B: Cut the pin of the chip connected to Pin 19 (TR6) of the SAA5050 and t
 Cut IC37 (74LS04) pin 8 for the BBC to isolate Pin 19 on the SAA5050  
 Cut IC25 (74LS86) pin 11 for the Master to isolate Pin 19 on the SAA5050  
 
-Option C: 
+Option C (Not recommended due to thermal drift): 
 Remove a resistor and capacitor to disconnect the existing 6Mhz signal and connect the 6Mhz out of the adapter at that point:  
 For the BBC:  
 Remove R119 (100R) and C48 (270pF) and solder the 6 Mhz cable to IC37 (74LS04) pin 9  
@@ -45,7 +45,7 @@ You could just lift one leg and leave one leg of the above resistors and capacit
 
 To understand what these changes do, find the SAA5050 on the relevant schematic and follow the connection back from pin 19 until you find those chips.
 
-Note Option C passes the new 6Mhz through a TTL chip before connecting to the SAA5050 and that might cause thermal drift in the calibration so you will have to try one of the other options if that happens.
+Note Option C passes the new 6Mhz through a TTL chip before connecting to the SAA5050 and that will likely cause thermal drift in the calibration so you will have to try one of the other options if that happens.
 
 **Jumpers**  
 The Sync jumper setting allows 0, 1 or 2 gate delays (default 0 delay)  
