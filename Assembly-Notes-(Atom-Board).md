@@ -69,7 +69,7 @@ To save typing this in, it is included in the Atom Software Archive, Chapter D, 
 
 RV1 sets the main Y (luminance) threshold - this is the most important setting.
 
-RV2 sets an additional Y threshold that allows light and dark orange to be distinguished.
+RV2 sets an additional Y threshold that allows bright and dark orange (aka amber) to be distinguished.
 
 The two adjustments operate independently.
 
