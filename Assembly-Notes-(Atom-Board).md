@@ -36,7 +36,7 @@ CPLD programming instructions can be found [here](https://github.com/hoglet67/RG
 
 ## Adjust and test
 
-Use the following program:
+Use the following program to aid setting RV1 and RV2 to the optimal positions:
 ```
    10 GOSUB a
    20 FOR A=#8000 TO #81FF
@@ -66,6 +66,25 @@ Use the following program:
   260 RETURN
 ```
 To save typing this in, it is included in the Atom Software Archive, Chapter D, as "COLOUR TEST 1".
+
+RV1 sets the main Y (luminance) threshold - this is the most important setting.
+
+RV2 sets an additional Y threshold that allows light and dark orange to be distinguished.
+
+The two adjustments operate independently.
+
+The procedure for adjusting RV1 and RV2 is as follows:
+
+* Initially set both RV1 and RV2 to full anti-clockwise.
+
+* Power on the Atom and slowly turn RV1 clockwise until the green "Acorn Atom" text is visible.
+
+* Allow the system to warm up for about 10 minutes, then run the "Colour Test 1" program.
+
+* Set RV1 back to fully anti-clockwise. The screen will now be mostly black, with just the Yellow/Red/Cyan block graphics visible.
+Slowly turn RV1 clockwise until all of the green and orange text is visible and stable. Mark this position. Continue turning RV1 slowly clockwise until noise just starts to appear (the text in particular will start to pulsate). Mark this second position. The optimal position for RV1 is mid-way between the two marks.
+
+* The procedure for RV2 is similar. Initially all orange (text and graphics) will be bright orange. Slowly turn RV2 clockwise until the row of orange block graphics at the bottom turns from bright orange to dark orange. Mark this position. Continue turning RV2 slowly clockwise until noise just starts to appear on the orange text. Mark this second position. The optimal position for RV2 is mid-way between the two marks.
 
 ## Finalise the Case
 
