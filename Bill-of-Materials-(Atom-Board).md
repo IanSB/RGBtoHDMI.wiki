@@ -26,7 +26,7 @@ All resistors are standard metal film (0.3W or 0.6W) 1%
 | 7K5 | [13-MFR-25FRF52-7K5CT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-7K5CT-ND)<br>MFR-25FRF52-7K5<br>RES 7.5K OHM 1% 1/4W AXIAL | 2 | R3,5 |  |
 | 10K | [13-MFR-25FRF52-10KCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-10KCT-ND)<br>MFR-25FRF52-10K<br>RES 10K OHM 1% 1/4W AXIAL | 3 | R20-22 |  |
 | 12K | [13-MFR-25FRF52-12KCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-12KCT-ND)<br>MFR-25FRF52-12K<br>RES 12K OHM 1% 1/4W AXIAL | 1 | R11 |  |
-| 1K Preset | [3386P-102LF-ND](https://www.digikey.co.uk/en/products/result?keywords=3386P-102LF-ND)<br>3386P-1-102LF<br>TRIMMER 1K OHM 0.5W PC PIN TOP | 2 | RV1-2 | check footprint matches Bourns 3386P if substituting |
+| 1K Preset | [3386P-102LF-ND](https://www.digikey.co.uk/en/products/result?keywords=3386P-102LF-ND)<br>3386P-1-102LF<br>TRIMMER 1K OHM 0.5W PC PIN TOP | 2 | RV1-2 | check footprint<br>matches Bourns 3386P<br>if substituting |
 
 ## Capacitors
 
