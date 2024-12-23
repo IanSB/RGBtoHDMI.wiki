@@ -1,6 +1,6 @@
 ## Introduction
 
-This is a bill of materials for the Atom Video to HDMI Adapter.
+This is a bill of materials for the Atom Video to HDMI Adapter with predominantly digikey part numbers (thanks to John Kortink for these)
 
 Latest schematics are here:
 - [github](https://github.com/hoglet67/RGBtoHDMI/tree/master/kicad_atom/v2/rgb-to-hdmi.pdf)
