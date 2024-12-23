@@ -14,10 +14,6 @@ Note the 6 bit board combined with the analog board will also work with the Atom
 
 All resistors are standard metal film (0.3W or 0.6W) 1%
 
-E.g. Multicomp MCMF series from Farnell
-
-Here's a link to a [Farnell Search](https://uk.farnell.com/w/c/passive-components/resistors-fixed-value/through-hole-resistors/prl/results?resistance=100ohm|330ohm|430ohm|470ohm|1kohm|1.1kohm|5.6kohm|7.5kohm|10kohm|12kohm&product-range=mcmf-series&range=exc-delivery-surcharge&sort=P_ATT_BASE_VALUE_1000194_EN_GB) for all the values below:
-
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | 100R | [13-MFR-25FRF52-100RCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-100RCT-ND)<br>MFR-25FRF52-100R<br>RES 100 OHM 1% 1/4W AXIAL | 1 | R1 |  |
@@ -30,7 +26,7 @@ Here's a link to a [Farnell Search](https://uk.farnell.com/w/c/passive-component
 | 7K5 | [13-MFR-25FRF52-7K5CT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-7K5CT-ND)<br>MFR-25FRF52-7K5<br>RES 7.5K OHM 1% 1/4W AXIAL | 2 | R3,5 |  |
 | 10K | [13-MFR-25FRF52-10KCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-10KCT-ND)<br>MFR-25FRF52-10K<br>RES 10K OHM 1% 1/4W AXIAL | 3 | R20-22 |  |
 | 12K | [13-MFR-25FRF52-12KCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-12KCT-ND)<br>MFR-25FRF52-12K<br>RES 12K OHM 1% 1/4W AXIAL | 1 | R11 |  |
-| 1K Preset | [Farnell 9355022](https://uk.farnell.com/bourns/3386p-1-102lf/trimmer-1k/dp/9355022) | 2 | RV1-2 | check footprint matches Bourns 3386P if substituting |
+| 1K Preset | [3386P-102LF-ND](https://www.digikey.co.uk/en/products/result?keywords=3386P-102LF-ND)<br>3386P-1-102LF<br>TRIMMER 1K OHM 0.5W PC PIN TOP | 2 | RV1-2 | check footprint matches Bourns 3386P if substituting |
 
 ## Capacitors
 
@@ -39,7 +35,7 @@ Here's a link to a [Farnell Search](https://uk.farnell.com/w/c/passive-component
 | 27pF ceramic |  | 2 | C2-3 | not normally fitted |
 | 47nF multilayer ceramic |  | 2 | C5-6 | 5mm pin spacing |
 | 100nF multilayer ceramic |  | 4 | C1,7-8,18 | 5mm pin spacing |
-| 100nF multilayer axial ceramic | [Farnell 2860037](https://uk.farnell.com/vishay/a104m15x7rf5taa/cap-0-1-f-50v-20-x7r/dp/2860037) | 3 | C10-12 | min order 10 |
+| 100nF multilayer axial ceramic | [BC5250CT-ND](https://www.digikey.co.uk/en/products/result?keywords=BC5250CT-ND)<br>A104M15X7RF5TAA<br>CAP CER 0.1UF 50V X7R AXIAL | 3 | C10-12 | min order 10 |
 | 100nF 0805 multilayer ceramic | [Farnell 1907331](https://uk.farnell.com/tdk/c2012x7r2a104k125aa/cap-0-1-f-100v-10-x7r-0805/dp/1907331) | 3 | C9,14-15 | min order 5 |
 | 10uF >16V electrolytic | [Farnell 2917914](https://uk.farnell.com/panasonic/eca2am100i/cap-10uf-100v-alu-elec-radial/dp/2917914) | 4 | C4,13,16-17 | min order 5 |
 
@@ -49,11 +45,11 @@ Note: C2-3 (on the schematic) do not normally need to be fitted. They are marked
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| SN74LVC1G66DBV  | [RS 662-2621](https://uk.rs-online.com/web/p/multiplexer-switch-ics/6622621) | 1 | U1 | min order 10<br/>needs to be SOT-23 package |
+| SN74LVC1G66DBV  | [296-13253-1-ND](https://www.digikey.co.uk/en/products/result?keywords=296-13253-1-ND)<br>SN74LVC1G66DBVR<br>IC SWITCH SPST-NOX1 10OHM SOT23 | 1 | U1 | min order 10<br/>needs to be SOT-23 package |
 | LM319N | [RS 533-5749](https://uk.rs-online.com/web/p/comparators/5335749) | 3 | U2-4 | TI or ST preferred |
-| XC9572XL-10VQG44C | [Farnell 2831287](https://uk.farnell.com/xilinx/xc9572xl-10vqg44c/cpld-flash-10ns-100mhz-vqfp-44/dp/2831287) | 1 | U5 | |
-| LE33CZ | [RS 686-9186](https://uk.rs-online.com/web/p/low-dropout-voltage-regulators/6869186) | 1 | U6 |  |
-| 3mm Green LED | [Farnell 1581123](https://uk.farnell.com/multicomp/mcl034gt/led-3mm-32-green/dp/1581123) | 2 | D1-2 |  |
+| XC9572XL-10VQG44C | [122-1448-ND](https://www.digikey.co.uk/en/products/result?keywords=122-1448-ND)<br>XC9572XL-10VQG44C<br>IC CPLD 72MC 10NS 44VQFP | 1 | U5 | |
+| LE33CZ | [497-4258-1-ND](https://www.digikey.co.uk/en/products/result?keywords=497-4258-1-ND)<br>LE33CZ-TR<br>IC REG LINEAR 3.3V 100MA TO92-3 | 1 | U6 |  |
+| 3mm Green LED | [516-HLMP-Y802-F0000-ND](https://www.digikey.co.uk/en/products/result?keywords=516-HLMP-Y802-F0000-ND)<br>HLMP-Y802-F0000<br>LED GREEN CLEAR T-1 T/H | 2 | D1-2 |  |
 
 ## Sockets / Connectors
 
@@ -80,8 +76,8 @@ Note: J6-10 (on the schematic) do not need to be fitted. They are marked as NF o
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 6mm tactile switch | [Spiratronics](http://spiratronics.com/miniature-square-tactile-switch-9.5mm.html) | 3 | SW1-3 | 9.5mm button length* |
-| 6mm tactile switch (right angle) | [Spiratronics](http://spiratronics.com/right-angle-tactile-switch-long-button.html) | 1 | SW4  | 5.85mm button length*|
+| 6mm tactile switch | [EG1833-ND](https://www.digikey.co.uk/en/products/result?keywords=EG1833-ND)<br>TL1105BF160Q<br>SWITCH TACTILE SPST-NO 0.05A 12V | 3 | SW1-3 | 9.5mm button length* |
+| 6mm tactile switch (right angle) | [141-TL1105XF160QBLKSTEM-ND](https://www.digikey.co.uk/en/products/result?keywords=141-TL1105XF160QBLKSTEM-ND)<br>TL1105XF160QBLKSTEM<br>SWITCH TACTILE SPST-NO 0.05A 12V | 1 | SW4  | 5.85mm button length*|
 | Evatron EVA73G Enclosure | [Rapid Electronics](https://www.rapidonline.com/evatron-eva73g-multipurpose-abs-enclosure-grey-110-x-85-x-35mm-30-1504) | 1 |  |  |
 | No. 2 x 6.5mm self tapping screws | [eBay](https://www.ebay.co.uk/itm/No-2-No-4-No-6-No-7-A2-STAINLESS-STEEL-POZI-PAN-HEAD-SELF-TAPPING-SCREWS-TAPPERS/232253962378) | 5 |  |  |
 
