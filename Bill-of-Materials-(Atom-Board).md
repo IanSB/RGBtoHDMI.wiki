@@ -46,7 +46,7 @@ Note: C2-3 (on the schematic) do not normally need to be fitted. They are marked
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | SN74LVC1G66DBV  | [296-13253-1-ND](https://www.digikey.co.uk/en/products/result?keywords=296-13253-1-ND)<br>SN74LVC1G66DBVR<br>IC SWITCH SPST-NOX1 10OHM SOT23 | 1 | U1 | min order 10<br/>needs to be SOT-23 package |
-| LM319N | [RS 533-5749](https://uk.rs-online.com/web/p/comparators/5335749) | 3 | U2-4 | TI or ST preferred |
+| LM319N | [LM319NNS/NOPB-ND](https://www.digikey.co.uk/en/products/results?kewords=LM319NNS/NOPB-ND)<br>LM319N/NOPB<br>IC COMPARATOR 2 GEN PUR 14DIP | 3 | U2-4 | TI or ST preferred |
 | XC9572XL-10VQG44C | [122-1448-ND](https://www.digikey.co.uk/en/products/result?keywords=122-1448-ND)<br>XC9572XL-10VQG44C<br>IC CPLD 72MC 10NS 44VQFP | 1 | U5 | |
 | LE33CZ | [497-4258-1-ND](https://www.digikey.co.uk/en/products/result?keywords=497-4258-1-ND)<br>LE33CZ-TR<br>IC REG LINEAR 3.3V 100MA TO92-3 | 1 | U6 |  |
 | 3mm Green LED | [516-HLMP-Y802-F0000-ND](https://www.digikey.co.uk/en/products/result?keywords=516-HLMP-Y802-F0000-ND)<br>HLMP-Y802-F0000<br>LED GREEN CLEAR T-1 T/H | 2 | D1-2 |  |
