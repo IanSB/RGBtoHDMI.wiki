@@ -33,8 +33,8 @@ All resistors are standard metal film (0.3W or 0.6W) 1%
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | 27pF ceramic |  | 2 | C2-3 | not normally fitted |
-| 47nF multilayer ceramic | [56-K473K15X7RF53H5G-ND](https://www.digikey.co.uk/en/products/result?keywords=56-K473K15X7RF53H5G-ND)<br>K473K15X7RF53H5G<br>K 50V 47NF 10% X7R BULK GREEN AU | 2 | C5-6 | 5mm pin spacing |
-| 100nF multilayer ceramic | [56-K104K15X7RH53H5G-ND](https://www.digikey.co.uk/en/products/result?keywords=56-K104K15X7RH53H5G-ND)<br>K104K15X7RH53H5G<br>K 100V 100NF 10% X7R BULK GREEN | 4 | C1,7-8,18 | 5mm pin spacing |
+| 47nF multilayer ceramic | [56-K473K15X7RF5UH5CT-ND](https://www.digikey.co.uk/en/products/result?keywords=56-K473K15X7RF5UH5CT-ND)<br>K473K15X7RF5UH5<br>CAP CER 0.047UF 50V X7R RADIAL | 2 | C5-6 | 5mm pin spacing |
+| 100nF multilayer ceramic | [BC2665CT-ND](https://www.digikey.co.uk/en/products/result?keywords=BC2665CT-ND)<br>K104K10X7RF5UH5<br>CAP CER 0.1UF 50V X7R RADIAL | 4 | C1,7-8,18 | 5mm pin spacing |
 | 100nF multilayer axial ceramic | [BC5250CT-ND](https://www.digikey.co.uk/en/products/result?keywords=BC5250CT-ND)<br>A104M15X7RF5TAA<br>CAP CER 0.1UF 50V X7R AXIAL | 3 | C10-12 | |
 | 100nF 0805 multilayer ceramic | [Farnell 1907331](https://uk.farnell.com/tdk/c2012x7r2a104k125aa/cap-0-1-f-100v-10-x7r-0805/dp/1907331) | 3 | C9,14-15 | min order 5 |
 | 10uF >16V electrolytic | [Farnell 2917914](https://uk.farnell.com/panasonic/eca2am100i/cap-10uf-100v-alu-elec-radial/dp/2917914) | 4 | C4,13,16-17 | min order 5 |
