@@ -35,7 +35,7 @@ All resistors are standard metal film (0.3W or 0.6W) 1%
 | 27pF ceramic |  | 2 | C2-3 | not normally fitted |
 | 47nF multilayer ceramic |  | 2 | C5-6 | 5mm pin spacing |
 | 100nF multilayer ceramic |  | 4 | C1,7-8,18 | 5mm pin spacing |
-| 100nF multilayer axial ceramic | [BC5250CT-ND](https://www.digikey.co.uk/en/products/result?keywords=BC5250CT-ND)<br>A104M15X7RF5TAA<br>CAP CER 0.1UF 50V X7R AXIAL | 3 | C10-12 | min order 10 |
+| 100nF multilayer axial ceramic | [BC5250CT-ND](https://www.digikey.co.uk/en/products/result?keywords=BC5250CT-ND)<br>A104M15X7RF5TAA<br>CAP CER 0.1UF 50V X7R AXIAL | 3 | C10-12 | |
 | 100nF 0805 multilayer ceramic | [Farnell 1907331](https://uk.farnell.com/tdk/c2012x7r2a104k125aa/cap-0-1-f-100v-10-x7r-0805/dp/1907331) | 3 | C9,14-15 | min order 5 |
 | 10uF >16V electrolytic | [Farnell 2917914](https://uk.farnell.com/panasonic/eca2am100i/cap-10uf-100v-alu-elec-radial/dp/2917914) | 4 | C4,13,16-17 | min order 5 |
 
@@ -45,7 +45,7 @@ Note: C2-3 (on the schematic) do not normally need to be fitted. They are marked
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| SN74LVC1G66DBV  | [296-13253-1-ND](https://www.digikey.co.uk/en/products/result?keywords=296-13253-1-ND)<br>SN74LVC1G66DBVR<br>IC SWITCH SPST-NOX1 10OHM SOT23 | 1 | U1 | min order 10<br/>needs to be SOT-23 package |
+| SN74LVC1G66DBV  | [296-13253-1-ND](https://www.digikey.co.uk/en/products/result?keywords=296-13253-1-ND)<br>SN74LVC1G66DBVR<br>IC SWITCH SPST-NOX1 10OHM SOT23 | 1 | U1 | needs to be SOT-23 package |
 | LM319N | [LM319NNS/NOPB-ND](https://www.digikey.co.uk/en/products/results?kewords=LM319NNS/NOPB-ND)<br>LM319N/NOPB<br>IC COMPARATOR 2 GEN PUR 14DIP | 3 | U2-4 | TI or ST preferred |
 | XC9572XL-10VQG44C | [122-1448-ND](https://www.digikey.co.uk/en/products/result?keywords=122-1448-ND)<br>XC9572XL-10VQG44C<br>IC CPLD 72MC 10NS 44VQFP | 1 | U5 | |
 | LE33CZ | [497-4258-1-ND](https://www.digikey.co.uk/en/products/result?keywords=497-4258-1-ND)<br>LE33CZ-TR<br>IC REG LINEAR 3.3V 100MA TO92-3 | 1 | U6 |  |
