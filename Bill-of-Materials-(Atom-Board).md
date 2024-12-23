@@ -20,16 +20,16 @@ Here's a link to a [Farnell Search](https://uk.farnell.com/w/c/passive-component
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 100R |  | 1 | R1 |  |
-| 330R |  | 2 | R23-24 |  |
-| 430R |  | 1 | R7 |  |
-| 470R |  | 10 | R8-9,R12-19 |  |
-| 1K0 |  | 1 | R6 |  |
-| 1K1 |  | 2 | R2,4 |  |
-| 5K6 |  | 1 | R10 |  |
-| 7K5 |  | 2 | R3,5 |  |
-| 10K |  | 3 | R20-22 |  |
-| 12K |  | 1 | R11 |  |
+| 100R | [13-MFR-25FRF52-100RCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-100RCT-ND)<br>MFR-25FRF52-100R<br>RES 100 OHM 1% 1/4W AXIAL | 1 | R1 |  |
+| 330R | [13-MFR-25FRF52-330RCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-330RCT-ND)<br>MFR-25FRF52-330R<br>RES 330 OHM 1% 1/4W AXIAL | 2 | R23-24 |  |
+| 430R | [13-MFR-25FRF52-430RCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-430RCT-ND)<br>MFR-25FRF52-430R<br>RES 430 OHM 1% 1/4W AXIAL | 1 | R7 |  |
+| 470R | [13-MFR-25FRF52-470RCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-470RCT-ND)<br>MFR-25FRF52-470R<br>RES 470 OHM 1% 1/4W AXIAL | 10 | R8-9,R12-19 |  |
+| 1K0 | [13-MFR-25FRF52-1KCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-1KCT-ND)<br>MFR-25FRF52-1K<br>RES 1K OHM 1% 1/4W AXIAL | 1 | R6 |  |
+| 1K1 | [13-MFR-25FRF52-1K1CT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-1K1CT-ND)<br>MFR-25FRF52-1K1<br>RES 1.1K OHM 1% 1/4W AXIAL | 2 | R2,4 |  |
+| 5K6 | [13-MFR-25FRF52-5K6CT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-5K6CT-ND)<br>MFR-25FRF52-5K6<br>RES 5.6K OHM 1% 1/4W AXIAL | 1 | R10 |  |
+| 7K5 | [13-MFR-25FRF52-7K5CT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-7K5CT-ND)<br>MFR-25FRF52-7K5<br>RES 7.5K OHM 1% 1/4W AXIAL | 2 | R3,5 |  |
+| 10K | [13-MFR-25FRF52-10KCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-10KCT-ND)<br>MFR-25FRF52-10K<br>RES 10K OHM 1% 1/4W AXIAL | 3 | R20-22 |  |
+| 12K | [13-MFR-25FRF52-12KCT-ND](https://www.digikey.co.uk/en/products/result?keywords=13-MFR-25FRF52-12KCT-ND)<br>MFR-25FRF52-12K<br>RES 12K OHM 1% 1/4W AXIAL | 1 | R11 |  |
 | 1K Preset | [Farnell 9355022](https://uk.farnell.com/bourns/3386p-1-102lf/trimmer-1k/dp/9355022) | 2 | RV1-2 | check footprint matches Bourns 3386P if substituting |
 
 ## Capacitors
