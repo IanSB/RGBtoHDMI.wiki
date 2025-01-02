@@ -23,10 +23,17 @@ Solder the wires to the ULA header pins 16 and 28
 [[images/nula/adapter6.jpg]]
 
 Pick up the Hsync and Vsync outputs of the 6845 (Pin 39 = Hsync, Pin 40 = Vsync) and connect them to the adapter using dupont cables. You can solder one end to the 6845 pins and plug the other end into the HSYNC and VSYNC inputs on the adapter board. (Do not modify or cut the 6845 pins)  
-    
-Isolate Pin 19 (TR6) of the SAA5050 by either by bending it out if socketed or cutting and bending it out if soldered. Alternatively you can cut the pcb track connected to that pin or cut the pin of the TTL chip connected to it. (Check BBC or Master schematic for details of which chip)   
 
-Connect the 6Mhz out of the adapter to pin Pin 19 of the SAA5050. Plug one end of the dupont cable into the 6Mhz out and solder the other end to pin 19  
+The new 6Mhz from the adapter has to be connected to the SAA5050 replacing the original 6Mhz and there are several ways to do this:
+
+Option A: The most direct way is to isolate Pin 19 (TR6) of the SAA5050 by either by bending it out if socketed or cutting and bending it out if soldered and then plug one end of the dupont cable into the 6Mhz out of the adapter and solder the other end to the bent out Pin 19 of the SAA5050.
+
+Option B: Cut the pin of the chip connected to Pin 19 (TR6) of the SAA5050 and then plug one end of the dupont cable into the 6Mhz out of the adapter and solder the other end to Pin 19 of the SAA5050.
+
+Cut IC37 (74LS04) pin 8 for the BBC to isolate Pin 19 on the SAA5050  
+Cut IC25 (74LS86) pin 11 for the Master to isolate Pin 19 on the SAA5050 
+
+Option C: Cut the PCB track between Pin 19 of the SAA5050 and the pin of the chip listed in option B then connect the wire as option B
 
 **Jumpers**  
 The Sync jumper setting allows 0, 1 or 2 gate delays (default 0 delay)  
