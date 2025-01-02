@@ -28,11 +28,11 @@ Buyers outside the USA may be charged import taxes and fees on delivery
 
 
 ## EU
-EU sales resume in January 2025
+Lumacode boards are available here:
 
+https://www.c0pperdragon.com/
 
-More details of lumacode here
+More details of lumacode here:
 https://github.com/c0pperdragon/LumaCode/wiki
 
 Buyers outside the EU may be charged import taxes and fees on delivery
-
