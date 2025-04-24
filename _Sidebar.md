@@ -18,6 +18,7 @@ Construction (older designs)
 * [[CPLD Programming]]
 
 User Documentation
+* [[Audio]]
 * [[Latest Software]]
 * [[Supported Computers]]
 * [[Quick Start Guide]]
