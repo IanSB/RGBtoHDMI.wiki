@@ -79,7 +79,7 @@ Connection to pick up audio:
 [[images/audio/amiga-audio.jpg]]
 
 ## Alternative fitting methods for other boards
-It should be possible to fit the audio upgrade to other Amiga board variants so if anyone does that, please post photos on the issues tab for inclusion in future updates to the wiki.  
+It should be possible to fit the audio upgrade to other Amiga board variants (Pin 1 of the 40 way Pi zero connector connects to the hole by "J1") so if anyone does that, please post photos on the issues tab for inclusion in future updates to the wiki.  
 
 If it is not possible to fit the upgrade board due to clearance or other issues, 8 wires could be used instead to move the board to a more suitable position but another alternative is to solder the board upside down to the Pi zero as shown in this photo:    
 Put a layer of insulating tape on the Pi zero PCB before soldering the board to avoid any shorts.
