@@ -63,7 +63,7 @@ Under normal circumstances mono audio would be used in which case a normal 3.5mm
 
 ## c0pperdragon Amiga board fitting
 The board can also be fitted to Amiga internal upgrade boards such as c0pperdragon's adapter:  
-Solder the board as indicated in the photos and wire up the left and right solder pads to the Amiga's audio connectors.
+Solder the board as indicated in the photos (Pin 1 of the 40 way connector to the hole by "J1") and wire up the left and right solder pads to the Amiga's audio connectors.
 [[images/audio/amiga-bottom.jpg]]  
 
 Top view:  
