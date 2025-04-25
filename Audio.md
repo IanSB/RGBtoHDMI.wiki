@@ -1,20 +1,28 @@
-The audio board is an addon for existing RGBtoHDMI boards and provides HDMI audio support
-It is designed to be soldered on top of the existing CPLD board using just 8 solder points for power and data and 3 solder pads for the audio and ground:
+The audio board is an addon for existing RGBtoHDMI boards and provides HDMI audio support.  
+It is designed to be soldered on top of the existing CPLD board using just 8 solder points for power and data and 3 solder pads for the audio and ground.  
+The board is so thin that the resulting combination will still fit inside the plastic case.
 
 Currently the audio board is only available assembled from the suppliers listed below (or will be shortly):
 * [[Assembled boards for sale]]
 
-Photo of the upgrade board:
-[[images/audio/audio-board-issue2.jpg]]
+Photo of the upgrade board:  
+[[images/audio/audio-board-issue2.jpg]]  
 
-##Audio Menu
-[[images/audio/audio-menu.jpg]]
-##Options  
-Audio Capture On/Off - turns audio capture on or off  
-Capture Type: Direct mode is lowest latency, Delayed DMA mode uses a memory buffer to delay the audio   
-DMA delay: amount of audio delay in milliseconds
-Clock Sync: Several different ways of keeping the audio in sync.  Variable PLL is the default with other options to try if there are problems
-Optimise profile: when On changes settings such as over clocking or bit depth to optimise audio capture
+## Audio Menu  
+[[images/audio/audio-menu.png]]  
+## Options   
+Audio Capture On/Off - turns audio capture on or off.  
+Audio Mode: Options are Stereo, Mono, Mono (Right), Stereo (LR Swapped). Mono sends the left audio to both speakers.    
+Capture Type: Direct mode is lowest latency, Delayed DMA mode uses a memory buffer to delay the audio.   
+DMA delay: amount of audio delay in milliseconds.  
+Clock Sync: Several different ways of keeping the audio in sync.  Variable PLL is the default with other options to try if there are problems.  
+Optimise profile: when On changes settings such as over clocking or bit depth to optimise audio capture.  
+Test WAV File: selects the test wav.  
+Play Test WAV: Plays the selected test wav file. Can be used to test HDMI audio output if audio interface not fitted.  
+Play all test WAVs: Plays all the WAV files in the WAV folder.  
+Play Test Tone: Plays a test tone.  
+Stop Playing Audio: Stops playing the wav or test tone.  
+
 
 ## Standard CPLD board fitting
 The board should be fitted to the standard CPLD board as follows by placing it over the CPLD and soldering the 8 holes.  
