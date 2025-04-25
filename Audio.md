@@ -7,8 +7,16 @@ Currently the audio board is only available assembled from the suppliers listed 
 Photo of the upgrade board:
 [[images/audio/audio-board-issue2.jpg]]
 
+##Audio Menu
+[[images/audio/audio-menu.jpg]]
+##Options  
+Audio Capture On/Off - turns audio capture on or off  
+Capture Type: Direct mode is lowest latency, Delayed DMA mode uses a memory buffer to delay the audio   
+DMA delay: amount of audio delay in milliseconds
+Clock Sync: Several different ways of keeping the audio in sync.  Variable PLL is the default with other options to try if there are problems
+Optimise profile: when On changes settings such as over clocking or bit depth to optimise audio capture
 
-## Standard CPLD board
+## Standard CPLD board fitting
 The board should be fitted to the standard CPLD board as follows by placing it over the CPLD and soldering the 8 holes.  
 First place the board over the CPLD and solder one hole.  
 Then press on the large black chip on the audio board while re-melting the solder on that hole which will ensure that the audio board is laying flat on top of the large CPLD chip.  
