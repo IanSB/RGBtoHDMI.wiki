@@ -8,7 +8,7 @@ Photo of the upgrade board:
 [[images/audio/audio-board-issue2.jpg]]
 
 
-
+## Standard CPLD board
 The board should be fitted to the standard CPLD board as follows by placing it over the CPLD and soldering the 8 holes.  
 First place the board over the CPLD and solder one hole.  
 Then press on the large black chip on the audio board while re-melting the solder on that hole which will ensure that the audio board is laying flat on top of the large CPLD chip.  
@@ -23,6 +23,8 @@ Route the cable out of the case with the video cable or connector. You might hav
 
 [[images/audio/standard-cpld.jpg]]  
 
+
+## Mono / Lumacode CPLD board
 To fit the audio board to the mono/lumacode CPLD board, you must first open or cut the solder jumpers labelled JP7 and JP8 on the underside of the board:  
 Note that some boards were supplied with those jumpers open, some boards were supplied with them solder bridged, some were supplied with them bridged by default on the PCB and some might have been bridged on the PCB then had a solder blob on top so make sure that those jumpers are actually opened.
 
@@ -44,7 +46,7 @@ Under normal circumstances mono audio would be used in which case a normal 3.5mm
 
 
 
-
+## c0pperdragon Amiga board
 The board can also be fitted to Amiga internal upgrade boards such as c0pperdragon's adapter:  
 Solder the board as indicated in the photos and wire up the left and right solder pads to the Amiga's audio connectors.
 [[images/audio/amiga-bottom.jpg]]  
@@ -67,13 +69,15 @@ Fitted in the Amiga:
 Connection to pick up audio:   
 [[images/audio/amiga-audio.jpg]]
 
-
+## Alternative fitting methods for other boards
 It should be possible to fit the audio upgrade to other Amiga board variants so if anyone does that, please post photos on the issues tab for inclusion in future updates to the wiki.  
 
 If it is not possible to fit the upgrade board due to clearance or other issues, 8 wires could be used instead to move the board to a more suitable position but another alternative is to solder the board upside down to the Pi zero as shown in this photo:
   
 [[images/audio/audio-pi-zero.jpg]]  
 
+
+## 2GPIO and 1GPIO modes
 Due to lack of spare GPIOs, the audio makes use of two GPIOs that are already allocated to other functions: LED2 and FFOSD.  
 LED2 is the second LED by the reset button and when audio is enabled it will glow at approx 50%
 
