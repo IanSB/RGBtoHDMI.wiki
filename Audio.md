@@ -29,8 +29,8 @@ You can add your own WAV files to the WAV folder on the SD card (48Khz sampling 
 
 
 ## Standard CPLD board fitting
-The board should be fitted to the standard CPLD board as follows:    
-First place the board over the CPLD as shown in the photo and solder one hole.  
+The audio board should be fitted to the standard CPLD board as follows:    
+First place the board over the CPLD as shown in the photo and solder one hole. On the DIY issue 4 CPLD boards you will have to trim the ends of the leads of resitor network RN3 so the audio input end of the audio pcb lies flat. This is not required on the later issue 5,6 or 7 pre-assembled boards as they use surface mounted resistor networks.  
 Then press on the large black chip on the audio board while re-melting the solder on that hole which will ensure that the audio board is laying flat on top of the large CPLD chip.  
 Then solder the remaining 7 holes.  
 Finally thread your audio cable through the hole in the CPLD board as indicated and solder it to the three solder pads (Left, Ground and Right).
@@ -44,7 +44,7 @@ Route the cable out of the case with the video cable or connector. You might hav
 Photo of 3.5mm stereo cable tail optionally available from some suppliers 
 [[images/audio/3-5mm-cable.jpg]] 
 
-## Mono / Lumacode CPLD board
+## Mono / Lumacode CPLD board fitting
 To fit the audio board to the mono/lumacode CPLD board, you must first open or cut the solder jumpers labelled JP7 and JP8 on the underside of the board:  
 Note that some boards were supplied with those jumpers open, some boards were supplied with them solder bridged, some were supplied with them bridged by default on the PCB and some might have been bridged on the PCB then had a solder blob on top so make sure that those jumpers are actually opened.
 
@@ -60,7 +60,7 @@ Ring2: Right Audio
 Under normal circumstances mono audio would be used in which case a normal 3.5mm stereo jack to phono cable can be used with this board with video on the tip and mono audio on the ring with the right audio input being ignored.
 [[images/audio/jack-to-rca.jpg]]  
 
-## c0pperdragon Amiga board
+## c0pperdragon Amiga board fitting
 The board can also be fitted to Amiga internal upgrade boards such as c0pperdragon's adapter:  
 Solder the board as indicated in the photos and wire up the left and right solder pads to the Amiga's audio connectors.
 [[images/audio/amiga-bottom.jpg]]  
