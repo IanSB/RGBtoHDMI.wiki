@@ -18,7 +18,7 @@ Audio Mode: Options are Stereo, Mono, Mono (Right), Stereo (LR Swapped). Mono se
 Capture Type: Direct mode is lowest latency, Delayed DMA mode uses a memory buffer to delay the audio.   
 DMA delay: amount of audio delay in milliseconds.  
 Clock Sync: Several different ways of keeping the audio in sync.  Variable PLL is the default with other options to try if there are problems.  
-Optimise profile: On/Off. when On changes settings such as core overclocking or bit depth to optimise audio capture.  
+Optimise profile: On/Off. when On, it changes settings such as core overclocking or bit depth to optimise audio capture.  
 Test WAV File: selects the test wav.  
 Play Test WAV: Plays the selected test wav file. Can be used to test HDMI audio output if audio interface not fitted.  
 Play all test WAVs: Plays all the WAV files in the WAV folder.  
