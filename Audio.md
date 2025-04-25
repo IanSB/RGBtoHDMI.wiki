@@ -30,7 +30,7 @@ You can add your own WAV files to the WAV folder on the SD card (48Khz sampling 
 
 ## Standard CPLD board fitting
 The audio board should be fitted to the standard CPLD board as follows:    
-First place the board over the CPLD as shown in the photo and solder one hole. On the DIY issue 4 CPLD boards you will have to trim the ends of the leads of resitor network RN3 so the audio input end of the audio pcb lies flat. This is not required on the later issue 5,6 or 7 pre-assembled boards as they use surface mounted resistor networks.  
+First place the board over the CPLD as shown in the photo and solder one hole. On the DIY issue 4 CPLD boards you will have to trim the ends of the leads of resistor network RN3 so the audio input end of the audio pcb lies flat. This is not required on the later issue 5,6 or 7 pre-assembled boards as they use surface mount resistor networks.  
 Then press on the large black chip on the audio board while re-melting the solder on that hole which will ensure that the audio board is laying flat on top of the large CPLD chip.  
 Then solder the remaining 7 holes.  
 Finally thread your audio cable through the hole in the CPLD board as indicated and solder it to the three solder pads (Left, Ground and Right).
