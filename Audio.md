@@ -1,6 +1,32 @@
-[[images/audio/audio-board-issue2.jpg]]  
+The audio board is an addon for existing RGBtoHDMI boards and provides HDMI audio support
+It is designed to be soldered on top of the existing CPLD board using just 8 solder points for power and data and 3 solder pads for the audio and ground:
+
+Currently the audio board is only available assembled from the suppliers listed below (or will be shortly):
+* [[Assembled boards for sale]]
+
+Photo of the upgrade board:
+[[images/audio/audio-board-issue2.jpg]]
+
+
+The board should be fitted to the standard CPLD board as follows by placing it over the CPLD and soldering the 8 holes.  
+First place the board over the CPLD and solder one hole.  
+Then press on the large black chip on the audio board while re-melting the solder on that hole which will ensure that the audio board is laying flat on top of the large CPLD chip.  
+Then solder the remaining 7 holes.  
+Finally thread your audio cable through the hole in the CPLD board as indicated and solder it to the three solder pads (Left, Ground and Right).
+If the 3.5mm cable mounted socket wire was supplied with your board, the colours are as shown in the photo
+(black = Ground, red = left and white = right.
+Note that mono audio should be fed to the left input only.
+Route the cable out of the case with the video cable or connector. You might have to use a file to enlarge the existing hole if necessary.
+   
 [[images/audio/standard-cpld.jpg]]  
+
+To fit the audio board to the mono/lumacode CPLD board, you must first open or cut the solder jumpers labelled JP7 and JP8 on the underside of the board:  
+Note that some boards were supplied with those jumpers open, some boards were supplied with them solder bridged, some were supplied with them bridged by default on the PCB and some might have been bridged on the PCB then had a solder blob on top so make sure that those jumpers are actually opened.
+
 [[images/audio/mono-bottom.jpg]]  
+
+
+Then fit the board to the top of the CPLD as described above for the standard CPLD but connect the audio to the 3.5mm socket pins using short jumper wires as shown in the photo:
 [[images/audio/mono-top.jpg]]  
 [[images/audio/amiga-bottom.jpg]]  
 [[images/audio/amiga-top.jpg]]  
