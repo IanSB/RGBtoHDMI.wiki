@@ -28,9 +28,11 @@ Buyers outside the USA may be charged import taxes and fees on delivery
 
 
 ## EU
-Lumacode boards are available here:
+Lumacode boards and several RGBtoHDMI variants including the special simplified mono/lumacode version and the standard CPLD+analog boards are available here:  
 
 https://www.c0pperdragon.com/
+
+Note the CPLD+analog board combination can be used for lumacode as well as normal analog RGB computers
 
 More details of lumacode here:
 https://github.com/c0pperdragon/LumaCode/wiki
