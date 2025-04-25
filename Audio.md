@@ -89,7 +89,7 @@ Put a layer of insulating tape on the Pi zero PCB before soldering the board to 
 Due to lack of spare GPIOs, the audio makes use of two GPIOs that are already allocated to other functions: LED2 and FFOSD.  
 LED2 is the second LED by the reset button and when audio is enabled it will glow at approx 50%
 
-Normally this Two GPIO mode is used to pass the audio data but the use of FFOSD means that this Gotek overlay feature can't be used when the audio board is fitted.
+Normally this Two GPIO mode is used to pass the audio data but the use of FFOSD means that the Amiga's Gotek overlay feature can't be used when the audio board is fitted.
 
 However the board can be switched into One GPIO mode where it only uses the LED2 input thus freeing FFOSD for for use with the Gotek.  
 This mode is more CPU intensive and requires core overclocking so it is not the default.  
