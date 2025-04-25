@@ -1,3 +1,5 @@
+## HDMI Audio Support
+
 The audio board is an addon for existing RGBtoHDMI boards and provides HDMI audio support.  
 It is designed to be soldered on top of the existing CPLD board using just 8 solder points for power and data and 3 solder pads for the audio and ground.  
 The board is so thin that the resulting combination will still fit inside the plastic case.
