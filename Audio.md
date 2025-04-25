@@ -7,6 +7,10 @@ The board is so thin that the resulting combination will still fit inside the pl
 Currently the audio board is only available assembled from the suppliers listed below (or will be shortly):
 * [[Assembled boards for sale]]
 
+The latest beta software that supports audio can be downloaded here:  
+https://github.com/IanSB/RGBtoHDMI/releases  
+This also has a WAV player so you can check if audio will work on your monitor without having the capture board fitted.  
+
 Photo of the upgrade board:  
 [[images/audio/audio-board-issue2.jpg]]  
 
