@@ -85,17 +85,17 @@ Put a layer of insulating tape on the Pi zero PCB before soldering the board to 
   
 [[images/audio/audio-pi-zero.jpg]]  
 
-## 2GPIO and 1GPIO modes
+## Two GPIO and One GPIO modes
 Due to lack of spare GPIOs, the audio makes use of two GPIOs that are already allocated to other functions: LED2 and FFOSD.  
 LED2 is the second LED by the reset button and when audio is enabled it will glow at approx 50%
 
-Normally this 2GPIO mode is used to pass the audio data but the use of FFOSD means that this Gotek overlay feature can't be used when the audio board is fitted.
+Normally this Two GPIO mode is used to pass the audio data but the use of FFOSD means that this Gotek overlay feature can't be used when the audio board is fitted.
 
-However the board can be switched into 1GPIO mode where it only uses the LED2 input thus freeing FFOSD for for use with the Gotek.  
+However the board can be switched into One GPIO mode where it only uses the LED2 input thus freeing FFOSD for for use with the Gotek.  
 This mode is more CPU intensive and requires core overclocking so it is not the default.  
-To change into 1GPIO mode, cut the pcb bridges on jumpers JP2 (1-2), JP3 (2-3), JP4 (2-3) and JP5 (2-3)  
+To change into One GPIO mode, cut the pcb bridges on jumpers JP2 (1-2), JP3 (2-3), JP4 (2-3) and JP5 (2-3) with a sharp knife. The best way is to dig the bridge out with the point of a craft type knife.  
 Then make solder bridges on JP3 (1-2), JP4 (1-2) and JP5 (1-2) leaving JP2 open with no bridges at all. 
-See below: (These changes are auto detected by the software.)   
+See below: (These changes are auto detected by the software and the connection type will be displayed on power up or in the system summary menu.)   
 
 [[images/audio/1gpio-mode.jpg]]  
 
