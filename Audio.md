@@ -18,21 +18,17 @@ If the 3.5mm cable mounted socket wire was supplied with your board, the colours
 (black = Ground, red = left and white = right.
 Note that mono audio should be fed to the left input only.
 Route the cable out of the case with the video cable or connector. You might have to use a file to enlarge the existing hole if necessary.
-   
 
+[[images/audio/standard-cpld.jpg]] 
 
-[[images/audio/standard-cpld.jpg]]  
-
+Photo of 3.5mm stereo cable tail optionally available from some suppliers 
+[[images/audio/3-5mm-cable.jpg]] 
 
 ## Mono / Lumacode CPLD board
 To fit the audio board to the mono/lumacode CPLD board, you must first open or cut the solder jumpers labelled JP7 and JP8 on the underside of the board:  
 Note that some boards were supplied with those jumpers open, some boards were supplied with them solder bridged, some were supplied with them bridged by default on the PCB and some might have been bridged on the PCB then had a solder blob on top so make sure that those jumpers are actually opened.
 
-
-
-
 [[images/audio/mono-bottom.jpg]]  
-
 
 Then fit the board to the top of the CPLD as described above for the standard CPLD but connect the audio to the 3.5mm socket pins using short jumper wires as shown in the photo:  
 The signals on the 3.5mm TRRS connector will then be as follows:    
@@ -44,27 +40,16 @@ Ring2: Right Audio
 Under normal circumstances mono audio would be used in which case a normal 3.5mm stereo jack to phono cable can be used with this board with video on the tip and mono audio on the ring with the right audio input being ignored.
 [[images/audio/jack-to-rca.jpg]]  
 
-
-
 ## c0pperdragon Amiga board
 The board can also be fitted to Amiga internal upgrade boards such as c0pperdragon's adapter:  
 Solder the board as indicated in the photos and wire up the left and right solder pads to the Amiga's audio connectors.
 [[images/audio/amiga-bottom.jpg]]  
 
-
-
-
 Top view:  
 [[images/audio/amiga-top.jpg]]  
 
-
-
-
 Fitted in the Amiga:  
 [[images/audio/amiga-fitted.jpg]] 
-
-
-
 
 Connection to pick up audio:   
 [[images/audio/amiga-audio.jpg]]
@@ -76,7 +61,6 @@ If it is not possible to fit the upgrade board due to clearance or other issues,
 Put a layer of insulating tape on the Pi zero PCB before soldering the board to avoid any shorts.
   
 [[images/audio/audio-pi-zero.jpg]]  
-
 
 ## 2GPIO and 1GPIO modes
 Due to lack of spare GPIOs, the audio makes use of two GPIOs that are already allocated to other functions: LED2 and FFOSD.  
