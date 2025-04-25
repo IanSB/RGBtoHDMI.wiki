@@ -55,7 +55,9 @@ Then fit the board to the top of the CPLD as described above for the standard CP
 The signals on the 3.5mm TRRS connector will then be as follows:    
 Tip: Video  
 Ring1: Left or Mono Audio  
-Ring2: Right Audio  
+Ring2: Right Audio
+
+Some mono/lumacode boards were supplied with a captive cable rather than a 3.5mm TRRS socket. For those boards use the standard CPLD way of connecting with a separate cable.  
 
 [[images/audio/mono-top.jpg]]  
 Under normal circumstances mono audio would be used in which case a normal 3.5mm stereo jack to phono cable can be used with this board with video on the tip and mono audio on the ring with the right audio input being ignored.
