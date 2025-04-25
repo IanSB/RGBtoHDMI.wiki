@@ -33,10 +33,10 @@ Note that some boards were supplied with those jumpers open, some boards were su
 
 
 Then fit the board to the top of the CPLD as described above for the standard CPLD but connect the audio to the 3.5mm socket pins using short jumper wires as shown in the photo:  
-The signals on the 3.5mm TRRS connector will then be as follows:  
-Tip: Video
-Ring1: Left or Mono Audio
-Ring2: Right Audio
+The signals on the 3.5mm TRRS connector will then be as follows:    
+Tip: Video  
+Ring1: Left or Mono Audio  
+Ring2: Right Audio  
 
 [[images/audio/mono-top.jpg]]  
 Under normal circumstances mono audio would be used in which case a normal 3.5mm stereo jack to phono cable can be used with this board with video on the tip and mono audio on the ring with the right audio input being ignored.
