@@ -47,7 +47,7 @@ Route the cable out of the case with the video cable or connector. You might hav
 [[images/audio/standard-cpld.jpg]] 
 
 Photo of 3.5mm stereo cable tail optionally available from some suppliers.  
-Note that the colours for left/tip (red) and right/ring (white) on this particular wire are reversed from those typically used so make sure you follow the above example when assembling with this particular cable. Other cables may have more typical colours. If you get the colours reversed it will swap left and right and then the "mono" setting in the audio menu will not work although "mono (right)" would work instead.
+Note that the colours for left/tip (red) and right/ring (white) on this particular wire are reversed from those typically used so make sure you follow the above example when assembling with this particular cable. Other cables may have more typical colours. If you get the colours reversed it will swap left and right and then the "mono" setting in the audio menu might not work if mono audio was only fed to the left channel although "mono (right)" would then work instead.
 [[images/audio/3-5mm-cable.jpg]] 
 
 ## Mono / Lumacode CPLD board fitting
