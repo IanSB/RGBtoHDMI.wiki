@@ -46,11 +46,12 @@ Route the cable out of the case with the video cable or connector. You might hav
 
 [[images/audio/standard-cpld.jpg]] 
 
-Photo of 3.5mm stereo cable tail optionally available from some suppliers 
+Photo of 3.5mm stereo cable tail optionally available from some suppliers.  
+Note that the colours for left/tip (red) and right/ring (white) on this particular wire are reversed from those typically used so make sure you follow the above example when assembling with this particular cable. Other cables may have more typical colours. If you get the colours reversed it will swap left and right and then the "mono" setting in the audio menu will not work although "mono (right)" would work instead.
 [[images/audio/3-5mm-cable.jpg]] 
 
 ## Mono / Lumacode CPLD board fitting
-Some mono/lumacode boards were supplied with a captive video cable soldered on to the pcb rather than a 3.5mm TRRS socket. For those boards use the standard CPLD way of connecting with a separate cable as described above or remove the captive cable and install a TRRS socket.  
+Some mono/lumacode boards were supplied with a captive video cable soldered on to the pcb rather than a 3.5mm TRRS socket. For those boards use the standard CPLD way of connecting with a separate cable as described above or remove the captive cable and install a TRRS socket (type PJ322).  
 
 To fit the audio board to the mono/lumacode CPLD board when a TRRS socket is fitted, you must first open or cut the solder jumpers labelled JP7 and JP8 on the underside of the board:  
 Note that some boards were supplied with those jumpers open, some boards were supplied with them solder bridged (use desolding braid), some were supplied with them bridged by default with PCB tracks (which have to be cut) and some might have been bridged on the PCB then had a solder blob on top (use desoldering braid and then cut the PCB tracks) so make sure that those jumpers are actually opened.
