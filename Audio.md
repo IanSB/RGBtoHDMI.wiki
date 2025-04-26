@@ -101,7 +101,7 @@ Normally this Two GPIO mode is used to pass the audio data but the use of FFOSD 
 
 However the board can be switched into One GPIO mode where it only uses the LED2 input thus freeing FFOSD for for use with the Gotek.  
 This mode is more CPU intensive and requires core overclocking so it is not the default.  
-To change into One GPIO mode, cut the pcb bridges on jumpers JP2 (1-2), JP3 (2-3), JP4 (2-3) and JP5 (2-3) with a sharp knife. The best way is to dig the bridge out with the point of a craft type knife.  
+To change into One GPIO mode, cut the pcb bridges on jumpers JP2 (1-2), JP3 (2-3), JP4 (2-3) and JP5 (2-3) with a sharp knife. The best way is to dig the bridge out with the point of a craft type knife or possibly use a Dremel with a small grinding bit.  
 Then make solder bridges on JP3 (1-2), JP4 (1-2) and JP5 (1-2) leaving JP2 open with no bridges at all. 
 See below: (These changes are auto detected by the software and the connection type will be displayed on power up or in the system summary menu.)   
 
