@@ -41,7 +41,7 @@ Then solder the remaining 7 holes.
 Finally thread your audio cable through the hole in the CPLD board as indicated and solder it to the three solder pads (Left, Ground and Right).
 If the 3.5mm cable mounted socket wire was supplied with your board, the colours are as shown in the photo
 (black = Ground, red = left (tip) and white = right (ring).
-Note that mono audio should be fed to the left input only.
+Note that mono audio is taken from left input only to be fed to both speakers although you can connect the signal to both inputs.
 Route the cable out of the case with the video cable or connector. You might have to use a file to enlarge the existing hole if necessary.
 
 [[images/audio/standard-cpld.jpg]] 
