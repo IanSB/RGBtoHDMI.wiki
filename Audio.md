@@ -55,7 +55,7 @@ Some mono/lumacode boards were supplied with a captive video cable soldered on t
 
 To fit the audio board to the mono/lumacode CPLD board when a TRRS socket is fitted, you must first open or cut the solder jumpers labelled JP7 and JP8 on the underside of the board:  
 Note that some boards were supplied with those jumpers open, some boards were supplied with them solder bridged (use desolding braid), some were supplied with them bridged by default with PCB tracks (which have to be cut) and some might have been bridged on the PCB then had a solder blob on top (use desoldering braid and then cut the PCB tracks) so make sure that those jumpers are actually opened.
-When cutting the PCB track bridged jumpers it is better to try and dig them out with the point of a craft knife rather than slicing which could lead to other tracks getting cut if you slip. Another alternative to cut pcb bridges might be to use a Dremel.
+When cutting the PCB track bridged jumpers it is better to try and dig them out with the point of a craft knife rather than slicing which could lead to other tracks getting cut if you slip. Another alternative to cut pcb bridges might be to use a Dremel with a small grinding bit.
 
 [[images/audio/mono-bottom.jpg]]  
 
