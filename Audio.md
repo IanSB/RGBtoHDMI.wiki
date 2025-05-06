@@ -40,7 +40,7 @@ The audio board should be fitted to the standard CPLD board as follows:
 This is not required on the later issue 5, 6 or 7 pre-assembled boards as they use surface mount resistor networks.  
 * First place the board over the CPLD as shown in the photo and solder one hole.   
 * Then press on the large black chip on the audio board while re-melting the solder on that hole which will ensure that the audio board is lying flat on top of the large CPLD chip.  
-* Then solder the remaining 7 holes.  
+* Then solder the remaining 7 holes. Make sure that solder has flowed through the holes and run down the pins to ensure good contact. If this doesn't happen you can end up with just a 'cap' of solder which makes intermittent contact with the pin. You can check this by viewing the side edge of the board.    
 * Finally thread your audio cable through the hole in the CPLD board as indicated and solder it to the three solder pads (Left, Ground and Right).
 
 If the 3.5mm cable mounted socket wire was supplied with your board, the colours are as shown in the photo
