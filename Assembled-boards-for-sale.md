@@ -7,7 +7,7 @@ A portion of the proceeds from these sales helps to support further development 
 
 ## UK
 
-Boards and assembled units are available from here:  
+Boards and assembled units including the new audio board are available from here:  
 
 https://cjemicros.co.uk/micros/prices/categories/rgbtohdmi.shtml#DB-IB-R2H
 
@@ -17,7 +17,6 @@ https://www.ebay.co.uk/sch/i.html?_nkw=cpld&_fss=1&_saslop=1&_sasl=four-d-pi-sho
 NOTE for EU residents:
 If your order is under 150 euro, ebay will automatically add VAT at the rate for your country to the price and no further tax or fees should be payable on delivery.
 
-Additional options including analog etc will be added in the next couple of weeks  
 
 ## USA
 Assembled boards are available in the USA from here:
@@ -26,11 +25,16 @@ https://retrohackshack.com/product/rgbtohdmi/
 
 Buyers outside the USA may be charged import taxes and fees on delivery
 
+Audio boards should be available shortly
 
 ## EU
-Lumacode boards are available here:
+Lumacode boards and several RGBtoHDMI variants including the special simplified mono/lumacode version and the standard CPLD+analog boards are available here:  
 
 https://www.c0pperdragon.com/
+
+Audio boards should be available shortly
+
+Note the CPLD+analog board combination can be used for lumacode as well as normal analog RGB computers
 
 More details of lumacode here:
 https://github.com/c0pperdragon/LumaCode/wiki

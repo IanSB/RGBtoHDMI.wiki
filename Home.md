@@ -1,4 +1,4 @@
-# RGB to HDMI
+# RGB to HDMI using a Raspberry Pi Zero. Now with [[Audio]]. 
 
 ## Introduction
 
