@@ -19,20 +19,16 @@ If your order is under 150 euro, ebay will automatically add VAT at the rate for
 
 
 ## USA
-Assembled boards are available in the USA from here:
+Assembled boards including the new audio board are available in the USA from here:
 
 https://retrohackshack.com/product/rgbtohdmi/  
 
 Buyers outside the USA may be charged import taxes and fees on delivery
 
-Audio boards should be available shortly
-
 ## EU
-Lumacode boards and several RGBtoHDMI variants including the special simplified mono/lumacode version and the standard CPLD+analog boards are available here:  
+Lumacode boards and several RGBtoHDMI variants including the new audio board, the special simplified mono/lumacode version and the standard CPLD+analog boards are available here:  
 
 https://www.c0pperdragon.com/
-
-Audio boards should be available shortly
 
 Note the CPLD+analog board combination can be used for lumacode as well as normal analog RGB computers
 
