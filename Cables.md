@@ -108,7 +108,7 @@ Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 | Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 8 | B |
 | Pin 16  +5V | Pin 12  +5V | | |
 
-Note previously the MZ700 cable used composite sync on Pin 3 of the 8 way DIN connected to HSYNC but that won't work on the MZ800.  
+Note previously the MZ700 cable used composite sync on Pin 3 of the 8 way DIN connected to HSYNC but that won't work on the MZ800 as it was omitted on that system.  
 This new arrangement using separate sync will work on all the above Sharp computers (The intensity input is only used by the MZ800 profile and is ignored by the other profiles)
 
 ## Intellivision (4 bit TTL)
