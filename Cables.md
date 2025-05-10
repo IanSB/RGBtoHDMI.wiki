@@ -398,15 +398,17 @@ Spectrum 128 can be used with the analog board by connecting three 1N4148 diodes
 
 Note the 5 way 240° DIN has different pin numbering to the 5 way 180° DIN
 
-## Sharp MZ700 (3 bit RGB TTL)
+## Sharp MZ700 + MZ1500 (3 bit RGB TTL)
 | RGBtoHDMI 6 way IDC | 8 way DIN | Notes |
 | --------- | ------------- | ----- |
 | Pin 1  GND | Pin 2 | |
-| Pin 2  SYNC | Pin 3 | |
+| Pin 2  SYNC | Pin 3 | composite sync |
 | Pin 3  BLUE | Pin 8 | |
 | Pin 4  GREEN | Pin 7 | |
 | Pin 5  RED | Pin 6 | |
 | Pin 6  +5V| N/C | |
+
+Note this cable will not work with the MZ800 because that is RGBI and dropped composite sync from the connector
 
 ## Tandy color computer 3 (Analog RGB)
 | RGBtoHDMI 6 way IDC | 10 way IDC | Notes |
