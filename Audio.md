@@ -71,7 +71,7 @@ Ring2: Right Audio
 
 [[images/audio/mono-top.jpg]]  
 Under normal circumstances mono audio would be used as all computers currently supported by this version are mono so a normal 3.5mm stereo jack to phono cable can be used with this board with video on the tip and mono audio on the ring with the right audio input being ignored.
-[[images/audio/jack-to-rca.jpg]]
+[[images/audio/jack-to-rca2.jpg]]
 If you require stereo audio then use a 3.5mm TRSS jack to three phono cable instead which will give you video + left and right audio.  
 
 ## c0pperdragon Amiga board fitting
