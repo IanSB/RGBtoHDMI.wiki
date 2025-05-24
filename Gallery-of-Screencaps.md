@@ -168,6 +168,15 @@ UK101:
 [32 Line Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/uk101-32.png)
 [[images/gallery/uk101-32.png]]  
 
+Nascom 2:
+
+[Bootscreen:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/nascom_a.png)
+[[images/gallery/nascom_a.png]]
+
+[Basic cold start:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/nascom_b.png)
+[[images/gallery/nascom_b.png]]  
+
+
 Commodore Amiga:  
 
 [Interlaced Desktop:](https://raw.githubusercontent.com/wiki/hoglet67/RGBtoHDMI/images/gallery/amiga1.png)
