@@ -342,6 +342,20 @@ The largest RGB resistor values (12k) are connected to RGBtoHDMI R0, G0, B0
 
 Use an STE diagnostic cartridge or program to display RGB colour gradients which should show if the connections are correct  
 
+## Amiga 48 pin Denise chip pickup (12 bit RGB TTL)  
+
+This shows the external version of Amiga RGBtoHDMI using the Denise pickup board:
+
+This Denise chip is plugged into this board and then that is plugged into the Denise socket:  
+[[images/cables/amiga1.jpg]] 
+
+You can either run a 16 way cable directly to the external 12 bit RGBtoHDMI or use two separate cables with a cable mounted socket as shown below:  
+[[images/cables/amiga2.jpg]] 
+
+THis shows the cable plugged into the external 12 bit RGBtoHDMI:  
+[[images/cables/amiga3.jpg]] 
+
+
 # 6 way IDC (Analog interface or 3 bit TTL buffer) to computer connections
 Note: The TTL computers will also work with the analog interface
 ## BBC micro / Master 128 / Electron (3 bit RGB TTL)
