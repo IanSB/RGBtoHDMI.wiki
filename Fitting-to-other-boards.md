@@ -2,8 +2,10 @@ Some user supplied photos of fitting to other boards:
 
 # A600 PiggyBackNot V3  
 This A600 Amiga board has a design error that grounds the LED2 output of the Pi zero on Pin 22  
-To fit the audio board to this version, solder to the back of the Pi zero and then cut off pin 22 on the other side of the pi zero so that it doesn't make contact with the board when plugged in.  
-Do not remove the pin entirely as the stub on the rear side is required to make contact with the audio board:
+
+To fit the audio board to this version, solder to the back of the Pi zero and then cut off pin 22 on the other side of the pi zero so that it doesn't make contact with the board when plugged in. Do not remove the pin entirely as the stub on the rear side is required to make contact with the audio board.  
+
+NOTE: The A600 will output mono if no cable is inserted in the external audio output so plug two RCA plugs into the audio outputs to force stereo.
 
 [[images/audio/a600-1.jpg]] 
 [[images/audio/a600-2.jpg]] 
