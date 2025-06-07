@@ -1,0 +1,19 @@
+Some user supplied photos of fitting to other boards:
+
+# A600 PiggyBackNot V3  
+This A600 Amiga board has a design error that grounds the LED2 output of the Pi zero on Pin 22  
+To fit the audio board to this version, solder to the back of the Pi zero and then cut off pin 22 on the other side of the pi zero so that it doesn't make contact with the board when plugged in.  
+Do not remove the pin entirely as the stub on the rear side is required to make contact with the audio board:
+
+[[images/audio/a600-1.jpg]] 
+[[images/audio/a600-2.jpg]] 
+
+# LinuxJedi A500 "LONG BOY"  
+[[images/audio/longboyfront.jpeg]] 
+[[images/audio/longboyrear.jpg]] 
+
+# Solarmon CDTV  
+
+Note there may be an issue with audio levels which could require resistors to reduce the levels from the CDTV  
+This is currently under investigation.  
+[[images/audio/cdtvv2.jpg]] 
