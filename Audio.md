@@ -76,7 +76,9 @@ If you require stereo audio then use a 3.5mm TRSS jack to three phono cable inst
 
 ## c0pperdragon Amiga board fitting
 The board can also be fitted to Amiga internal upgrade boards such as c0pperdragon's adapter:  
-Solder the board as indicated in the photos (Pin 1 of the 40 way connector to the hole by "J1") and wire up the left and right solder pads to the Amiga's audio connectors.
+Solder the board as indicated in the photos (Pin 1 of the 40 way connector to the hole by "J1") and wire up the left and right solder pads to the Amiga's audio connectors.  
+NOTE: There is also a "Reversed" version of c0pperdragon's board where the Pi zero sits above the RGBtoHDMI board rather than to one side and you cannot fit the audio board in this way. Instead use the upside down Pi zero fitting option detailed below.
+ 
 [[images/audio/amiga-bottom.jpg]]  
 
 Top view:  
