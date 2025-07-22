@@ -144,10 +144,10 @@ This new arrangement using separate sync will work on all the above Sharp comput
 | Pin 7  GND | Pin 3  GND | Pin 1 | |
 | Pin 8  green2 | Pin 4  green2 | Pin 6| Intensity in CGA / MDA |
 | Pin 9  red2 | Pin 5  red2 | Pin 2| |
-| Pin 10  blue2 | Pin 6  blue2 | Pin 7| |
+| Pin 10  blue2 | Pin 6  blue2 | Pin 7| Video in MDA |
 | Pin 11  RED3 | Pin 7  RED3 | Pin 3 | |
 | Pin 12  HSYNC | Pin 8  HSYNC | Pin 8 | |
-| Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 4 | Video in MDA |
+| Pin 13  GREEN3 | Pin 9  GREEN3 | Pin 4 | |
 | Pin 14  VSYNC | Pin 10  VSYNC | Pin 9 | |
 | Pin 15  BLUE3 | Pin 11  BLUE3 | Pin 5 | |
 | Pin 16  +5V | Pin 12  +5V | N/C | |
