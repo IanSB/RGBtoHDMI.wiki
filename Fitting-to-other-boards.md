@@ -17,7 +17,8 @@ NOTE: The A600 will output mono if no cable is inserted in the external audio ou
 # LinuxJedi A2000 (Fletch Edition)  
 
 The audio is available on pins 3,4 of CN203 and the Audio Ground is located on pins 34 and 36 of CN207.  
-Some wires are routed through vias and are NOT connected to the vias electrically.  
+Some wires are routed through vias and are NOT connected to the vias electrically.
+When soldering wires to the gold plated fingers, try sticking some Kapton tape to the fingers leaving a just small area at the top exposed which can help to prevent the solder from wicking along the entire finger.    
 Board Front.    
 [[images/audio/a2000-1.jpg]]  
 Pin 34 on left connector is Audio Ground, Pin 4 on right connector is right audio.  
